@@ -1,0 +1,148 @@
+"""Boards with clean public JSON APIs: SmartRecruiters, Greenhouse, Lever, Breezy, Oracle, UKG."""
+from __future__ import annotations
+
+from .. import http
+from ..models import Job, SourceError
+
+
+def _wrap(name, fn):
+    try:
+        return fn()
+    except SourceError:
+        raise
+    except Exception as e:  # noqa: BLE001
+        raise SourceError(f"{name}: {e}") from e
+
+
+# ---------- SmartRecruiters ----------
+def smartrecruiters(cfg: dict, queries: list[str]) -> list[Job]:
+    company = cfg["company"]
+
+    def run():
+        out, offset = [], 0
+        while True:
+            r = http.get(f"https://api.smartrecruiters.com/v1/companies/{company}/postings",
+                         params={"limit": 100, "offset": offset})
+            d = r.json()
+            for p in d.get("content", []):
+                loc = p.get("location") or {}
+                out.append(Job(
+                    employer=cfg["name"], title=p.get("name", ""),
+                    url=f"https://jobs.smartrecruiters.com/{company}/{p.get('id')}",
+                    location=", ".join(x for x in [loc.get("city"), loc.get("region"),
+                                                   loc.get("country", "").upper()] if x),
+                    posted=(p.get("releasedDate") or "")[:10], req_id=str(p.get("id")),
+                    source="smartrecruiters"))
+            offset += 100
+            if offset >= d.get("totalFound", 0):
+                return out
+    return _wrap(f"SmartRecruiters {company}", run)
+
+
+# ---------- Greenhouse ----------
+def greenhouse(cfg: dict, queries: list[str]) -> list[Job]:
+    board = cfg["board"]
+
+    def run():
+        r = http.get(f"https://boards-api.greenhouse.io/v1/boards/{board}/jobs")
+        return [Job(employer=cfg["name"], title=j.get("title", ""), url=j.get("absolute_url", ""),
+                    location=(j.get("location") or {}).get("name", ""),
+                    posted=(j.get("updated_at") or "")[:10], req_id=str(j.get("id")),
+                    source="greenhouse")
+                for j in r.json().get("jobs", [])]
+    return _wrap(f"Greenhouse {board}", run)
+
+
+# ---------- Lever ----------
+def lever(cfg: dict, queries: list[str]) -> list[Job]:
+    company = cfg["company"]
+
+    def run():
+        r = http.get(f"https://api.lever.co/v0/postings/{company}", params={"mode": "json"})
+        return [Job(employer=cfg["name"], title=j.get("text", ""), url=j.get("hostedUrl", ""),
+                    location=(j.get("categories") or {}).get("location", ""),
+                    req_id=j.get("id", ""), source="lever")
+                for j in r.json()]
+    return _wrap(f"Lever {company}", run)
+
+
+# ---------- Breezy HR ----------
+def breezy(cfg: dict, queries: list[str]) -> list[Job]:
+    company = cfg["company"]
+
+    def run():
+        r = http.get(f"https://{company}.breezy.hr/json")
+        out = []
+        for j in r.json():
+            loc = j.get("location") or {}
+            locname = loc.get("name") or ", ".join(
+                x for x in [loc.get("city"), (loc.get("state") or {}).get("id")
+                            if isinstance(loc.get("state"), dict) else loc.get("state")] if x)
+            out.append(Job(employer=cfg["name"], title=j.get("name", ""), url=j.get("url", ""),
+                           location=locname or "", posted=(j.get("published_date") or "")[:10],
+                           req_id=j.get("id", ""), source="breezy"))
+        return out
+    return _wrap(f"Breezy {company}", run)
+
+
+# ---------- Oracle Recruiting Cloud ----------
+def oracle(cfg: dict, queries: list[str]) -> list[Job]:
+    host = cfg["host"].replace("https://", "").strip("/")
+    site = cfg["site"]
+    lang = cfg.get("lang", "en")
+
+    def run():
+        out: dict[str, Job] = {}
+        for q in queries:
+            finder = (f"findReqs;siteNumber={site},facetsList=LOCATIONS,keyword=\"{q}\","
+                      "limit=100,sortBy=POSTING_DATES_DESC")
+            r = http.get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions",
+                         params={"onlyData": "true", "expand": "requisitionList.secondaryLocations",
+                                 "finder": finder},
+                         headers={"Accept": "application/json"})
+            for item in r.json().get("items", []):
+                for j in item.get("requisitionList", []):
+                    jid = str(j.get("Id"))
+                    locs = [j.get("PrimaryLocation", "")] + [
+                        s.get("Name", "") for s in (j.get("secondaryLocations") or [])]
+                    out[jid] = Job(
+                        employer=cfg["name"], title=j.get("Title", ""),
+                        url=f"https://{host}/hcmUI/CandidateExperience/{lang}/sites/{site}/job/{jid}",
+                        location=" | ".join(x for x in locs if x),
+                        posted=j.get("PostedDate", ""), req_id=jid, source="oracle")
+        return list(out.values())
+    return _wrap(f"Oracle {host}/{site}", run)
+
+
+# ---------- UKG / UltiPro ----------
+def ultipro(cfg: dict, queries: list[str]) -> list[Job]:
+    tenant, board = cfg["tenant"], cfg["board"]
+    base = f"https://recruiting.ultipro.com/{tenant}/JobBoard/{board}"
+
+    def run():
+        out: dict[str, Job] = {}
+        for q in queries:
+            body = {"opportunitySearch": {"Top": 100, "Skip": 0, "QueryString": q,
+                                          "OrderBy": [{"Value": "postedDateDesc",
+                                                       "PropertyName": "PostedDate",
+                                                       "Ascending": False}],
+                                          "Filters": []},
+                    "matchCriteria": {"PreferredJobs": [], "Educations": [],
+                                      "LicenseAndCertifications": [], "Skills": [],
+                                      "hasNoLicenses": False, "SkippedSkills": []}}
+            r = http.post(f"{base}/JobBoardView/LoadSearchResults", json=body)
+            for o in r.json().get("opportunities", []):
+                oid = o.get("Id")
+                locs = []
+                for loc in o.get("Locations", []) or []:
+                    a = loc.get("Address") or {}
+                    st = (a.get("State") or {}).get("Code", "")
+                    locs.append(", ".join(x for x in [a.get("City"), st] if x)
+                                or loc.get("LocalizedDescription", ""))
+                out[oid] = Job(employer=cfg["name"], title=o.get("Title", ""),
+                               url=f"{base}/OpportunityDetail?opportunityId={oid}",
+                               location=" | ".join(x for x in locs if x),
+                               posted=(o.get("PostedDate") or "")[:10],
+                               req_id=o.get("RequisitionNumber") or oid, source="ultipro")
+        return list(out.values())
+    return _wrap(f"UKG {tenant}/{board}", run)

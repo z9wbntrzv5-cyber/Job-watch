@@ -1,0 +1,412 @@
+# ---------------------------------------------------------------
+#  Employers to watch.
+#
+#  type: how to read their job board. Supported:
+#    workday         host + site            (e.g. ercot.wd1.myworkdayjobs.com / ercot_careers)
+#    successfactors  base                   (SAP SuccessFactors career sites, URLs like /job/City-Title-ST-12345/123/)
+#    radancy         base                   (career sites with /search-jobs/, URLs ending in /job)
+#    smartrecruiters company
+#    greenhouse      board
+#    lever           company
+#    breezy          company                (company.breezy.hr)
+#    oracle          host + site            (Oracle Recruiting Cloud, *.oraclecloud.com, site like CX_1)
+#    ultipro         tenant + board         (UKG / UltiPro: recruiting.ultipro.com/TENANT/JobBoard/BOARD)
+#    icims           host                   (careers-xyz.icims.com)
+#    governmentjobs  agency                 (NEOGOV: governmentjobs.com/careers/AGENCY)
+#    auto            urls / domain          (finds which system the employer uses on the first run)
+#    generic         url                    (last resort: reads job links straight off a page)
+#
+#  grid_only: true  -> ISOs, RCs and transmission-only companies, where any "operator" title counts.
+#  verified: true   -> the board address was checked when this list was written (Dec 2026).
+#                      Unverified entries are fine; check the dashboard's "Source health" table after
+#                      the first run and fix any that show errors or zero jobs for weeks.
+# ---------------------------------------------------------------
+
+employers:
+
+  # ===== ISOs / RTOs / Reliability Coordinators =====
+  - name: ERCOT
+    type: workday
+    host: ercot.wd1.myworkdayjobs.com
+    site: ercot_careers
+    grid_only: true
+    verified: true
+
+  - name: California ISO (incl. RC West)
+    type: smartrecruiters
+    company: CaliforniaISO
+    grid_only: true
+    verified: true
+
+  - name: NYISO
+    type: greenhouse
+    board: nyiso
+    grid_only: true
+    verified: true
+
+  - name: MISO
+    type: radancy
+    base: https://careers.misoenergy.org
+    grid_only: true
+    verified: true
+
+  - name: ISO New England
+    type: generic
+    url: https://www.iso-ne.com/about/careers/open-positions
+    link_pattern: '/about/careers/open-positions/[a-z0-9-]+'
+    default_location: Holyoke, MA
+    grid_only: true
+    verified: true
+
+  - name: PJM Interconnection
+    type: auto
+    urls:
+      - https://www.pjm.com/about-pjm/careers/open-positions
+    grid_only: true
+
+  - name: Southwest Power Pool
+    type: auto
+    urls:
+      - https://www.spp.org/careers/
+    grid_only: true
+
+  # ===== Transmission-focused companies =====
+  - name: VELCO (Vermont transmission)
+    type: breezy
+    company: velco
+    grid_only: true
+    verified: true
+
+  - name: Tri-State Generation & Transmission
+    type: radancy
+    base: https://careers.tristate.coop
+    verified: true
+
+  - name: American Transmission Co (ATC)
+    type: auto
+    domain: atcllc.com
+    grid_only: true
+
+  - name: ITC Holdings
+    type: auto
+    domain: itc-holdings.com
+    grid_only: true
+
+  - name: Georgia System Operations Corp (GSOC)
+    type: auto
+    domain: gasoc.com
+    grid_only: true
+
+  # ===== West / Mountain (ski-heavy) =====
+  - name: PacifiCorp (Rocky Mountain Power / Pacific Power)
+    type: successfactors
+    base: https://careers.pacificorp.com
+
+  - name: Idaho Power
+    type: auto
+    urls:
+      - https://www.idahopower.com/about-us/careers/
+    domain: idahopower.com
+
+  - name: Xcel Energy
+    type: auto
+    urls:
+      - https://jobs.xcelenergy.com/
+    domain: xcelenergy.com
+
+  - name: Puget Sound Energy
+    type: successfactors
+    base: https://jobs.pse.com
+    verified: true
+
+  - name: Avista
+    type: auto
+    domain: myavista.com
+
+  - name: Portland General Electric
+    type: auto
+    domain: portlandgeneral.com
+
+  - name: NV Energy
+    type: auto
+    domain: nvenergy.com
+
+  - name: BHE Montana / BHE Renewables
+    type: auto
+    domain: bherenewables.com
+
+  - name: NorthWestern Energy
+    type: auto
+    domain: northwesternenergy.com
+
+  - name: Black Hills Energy
+    type: auto
+    domain: blackhillsenergy.com
+
+  - name: Colorado Springs Utilities
+    type: auto
+    domain: csu.org
+
+  - name: Platte River Power Authority
+    type: auto
+    domain: prpa.org
+
+  - name: United Power (CO co-op)
+    type: auto
+    domain: unitedpower.com
+
+  - name: Arizona Public Service (APS)
+    type: successfactors
+    base: https://careers.aps.com
+    verified: true
+
+  - name: Salt River Project (SRP)
+    type: successfactors
+    base: https://careers.srpnet.com
+    verified: true
+
+  - name: Tucson Electric Power
+    type: auto
+    domain: tep.com
+
+  - name: PNM / TXNM Energy
+    type: auto
+    domain: txnmenergy.com
+
+  - name: El Paso Electric
+    type: auto
+    domain: epelectric.com
+
+  - name: Snohomish County PUD
+    type: auto
+    domain: snopud.com
+
+  - name: Chelan County PUD
+    type: auto
+    domain: chelanpud.org
+
+  - name: Grant County PUD
+    type: auto
+    domain: grantpud.org
+
+  - name: Seattle City Light
+    type: governmentjobs
+    agency: seattle
+    verified: true
+
+  - name: Tacoma Public Utilities
+    type: auto
+    domain: mytpu.org
+
+  - name: City of Redding (REU)
+    type: governmentjobs
+    agency: reddingca
+    verified: true
+
+  - name: SMUD (Sacramento)
+    type: auto
+    domain: smud.org
+
+  - name: PG&E
+    type: auto
+    domain: pge.com
+
+  - name: Southern California Edison
+    type: auto
+    domain: edison.com
+
+  - name: Deseret Power
+    type: auto
+    domain: deseretpower.com
+
+  - name: Basin Electric
+    type: auto
+    domain: basinelectric.com
+
+  # ===== Northeast (ski-heavy) =====
+  - name: Eversource
+    type: workday
+    host: eversource.wd1.myworkdayjobs.com
+    site: ExternalSite
+    verified: true
+
+  - name: National Grid (US)
+    type: successfactors
+    base: https://jobs-ats.nationalgrid.com
+    verified: true
+
+  - name: Green Mountain Power
+    type: auto
+    domain: greenmountainpower.com
+
+  - name: Avangrid (CMP / NYSEG / RG&E / UI)
+    type: auto
+    domain: avangrid.com
+
+  - name: Versant Power (Maine)
+    type: auto
+    domain: versantpower.com
+
+  - name: Central Hudson
+    type: auto
+    domain: cenhud.com
+
+  - name: New York Power Authority
+    type: auto
+    domain: nypa.gov
+
+  - name: Con Edison / O&R
+    type: auto
+    domain: coned.com
+
+  - name: Unitil
+    type: auto
+    domain: unitil.com
+
+  - name: Liberty Utilities
+    type: auto
+    domain: libertyenergyandwater.com
+
+  - name: PPL Electric
+    type: auto
+    domain: pplweb.com
+
+  - name: FirstEnergy
+    type: auto
+    domain: firstenergycorp.com
+
+  - name: Exelon (PECO / BGE / ComEd / Pepco)
+    type: auto
+    domain: exeloncorp.com
+
+  # ===== Midwest (ski hills everywhere up north) =====
+  - name: AES (AES Indiana / AES Ohio)
+    type: workday
+    host: aes.wd1.myworkdayjobs.com
+    site: AES_US
+    verified: true
+
+  - name: AEP
+    type: workday
+    host: aep.wd1.myworkdayjobs.com
+    site: AEPCareerSite
+    verified: true
+
+  - name: NiSource (NIPSCO)
+    type: workday
+    host: nisource.wd1.myworkdayjobs.com
+    site: NiSource
+    verified: true
+
+  - name: Great River Energy
+    type: auto
+    domain: greatriverenergy.com
+
+  - name: Minnesota Power (ALLETE)
+    type: auto
+    domain: allete.com
+
+  - name: Otter Tail Power
+    type: auto
+    domain: otpco.com
+
+  - name: Alliant Energy
+    type: auto
+    domain: alliantenergy.com
+
+  - name: WEC Energy Group
+    type: auto
+    domain: wecenergygroup.com
+
+  - name: DTE Energy
+    type: auto
+    domain: dteenergy.com
+
+  - name: Consumers Energy
+    type: auto
+    domain: consumersenergy.com
+
+  - name: MidAmerican Energy
+    type: auto
+    domain: midamericanenergy.com
+
+  - name: Ameren
+    type: auto
+    domain: ameren.com
+
+  - name: Evergy
+    type: auto
+    domain: evergy.com
+
+  - name: Associated Electric Cooperative (AECI)
+    type: workday
+    host: aeci.wd1.myworkdayjobs.com
+    site: AECI
+    verified: true
+
+  - name: City Utilities of Springfield MO
+    type: workday
+    host: cityutilities.wd5.myworkdayjobs.com
+    site: Careers
+    verified: true
+
+  # ===== Southeast / South (few ski areas, but kept for the "all jobs" view) =====
+  - name: TVA
+    type: auto
+    domain: tva.com
+
+  - name: Duke Energy
+    type: auto
+    domain: duke-energy.com
+
+  - name: Dominion Energy
+    type: auto
+    domain: dominionenergy.com
+
+  - name: Southern Company
+    type: auto
+    domain: southerncompany.com
+
+  - name: Entergy
+    type: auto
+    domain: entergy.com
+
+  - name: Oncor
+    type: auto
+    domain: oncor.com
+
+  - name: CenterPoint Energy
+    type: auto
+    domain: centerpointenergy.com
+
+  - name: LCRA
+    type: auto
+    domain: lcra.org
+
+# ---------------------------------------------------------------
+#  Wide-net sources: national boards that cover many smaller employers at once
+#  (federal power marketing administrations, city utilities, electric co-ops).
+# ---------------------------------------------------------------
+sweeps:
+  - name: USAJobs (BPA, WAPA, SWPA, SEPA, Army Corps)
+    type: usajobs
+    keywords:
+      - power system dispatcher
+      - power system operator
+      - transmission system dispatcher
+      - public utilities specialist dispatcher
+    # Needs free API key: set USAJOBS_API_KEY and USAJOBS_EMAIL secrets. Skipped if missing.
+
+  - name: GovernmentJobs.com (city & public utilities)
+    type: governmentjobs_search
+    keywords:
+      - electric system operator
+      - power dispatcher
+      - system dispatcher electric
+      - transmission operator
+
+  - name: careers.electric.coop (NRECA co-op job board)
+    type: electric_coop
+    keywords:
+      - system operator
+      - dispatcher

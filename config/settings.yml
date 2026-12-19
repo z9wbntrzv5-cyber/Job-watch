@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------
+#  NERC control-room job watcher - main settings
+#  Edit this file on GitHub (pencil icon) and commit; the next run uses it.
+# ---------------------------------------------------------------
+
+# Which job titles count. Matching is case-insensitive and uses regular expressions.
+roles:
+  # A title that matches any of these is always kept.
+  strong:
+    - '\bsystems? operat'               # system(s) operator / operations
+    - '\btransmission (system )?operat'
+    - '\bdistribution (system )?operat'
+    - '\bgrid operat'
+    - '\breliability (coordinator|operator)'
+    - '\bbalancing (authority|operator|area)'
+    - '\binterchange (operator|coordinator)'
+    - '\b(power|system|transmission|distribution|generation|electric|energy|load) dispatch'
+    - '\bdispatcher\b.*\b(power|electric|system|transmission|distribution)'
+    - '\bcontrol (center|centre|room) operat'
+    - '\b(ecc|ncso|rc|ba|top)\b.*\boperator'
+    - '\bload serving operator'
+    - '\boperations? (trainee|associate)\b.*\b(grid|power|system|control)'
+    - '\bpower grid operations'
+    - '\boperator[- ]in[- ]training'
+    - '\bsystem control(ler)?\b'
+    - '\breal[- ]time (operator|desk|operations)'
+    - '\bday[- ]ahead (balancing )?operator'
+    - '\bshift supervisor\b.*\b(grid|system|control|operations)'
+    - '\btransmission system (coordinator|supervisor)'
+    - '\boutage coordinat'
+    - '\bnerc\b'
+  # At employers marked `grid_only: true` (ISOs, RCs, transmission-only companies),
+  # these broader words also count, because almost every operator job there is a control-room job.
+  broad_at_grid_only:
+    - '\boperator\b'
+    - '\bdispatcher\b'
+    - '\bcoordinator\b.*\b(operations|reliability|outage)'
+  # A title that matches any of these is dropped, even if it matched above.
+  exclude:
+    - '\b(water|wastewater|sewer|treatment plant)\b'
+    - '\bgas (system|control|controller|operator)'
+    - '\b(heavy )?equipment operator'
+    - '\b(crane|forklift|hydrovac|machine|cell|truck|backhoe|loader|hauler) operator'
+    - '\bcall center\b'
+    - '\bintern(ship)?\b'
+    - '\b(911|emergency communications|police|fire|ambulance|transit|bus|rail|railway)\b'
+    - '\bnuclear\b'
+    - '\b(director|vice president|vp|chief|president)\b'
+  # Set to false to also drop power-plant control room operator jobs.
+  include_power_plant_control_rooms: true
+
+# Ski-area setting. Each job gets a "nearest ski area" and an estimated drive time.
+ski:
+  max_drive_hours: 3.0          # "ski friendly" means at or under this
+  # Drive time is estimated from straight-line distance: miles * road_factor / avg_mph.
+  road_factor: 1.3
+  avg_mph: 55
+
+# US only: jobs whose location is clearly outside the US are dropped.
+us_only: true
+
+# Alerts. Secrets (email password, ntfy topic) go in GitHub Secrets, never in this file.
+alerts:
+  # On the very first run every current posting is "new"; this sends one summary instead of hundreds.
+  first_run_summary_only: true
+  email:
+    enabled: true
+    only_ski_friendly: false    # true = only email jobs within max_drive_hours of a ski area
+  push:
+    enabled: true
+    only_ski_friendly: false    # true = only push ski-friendly jobs to your phone
+    max_individual: 5           # more new jobs than this in one run -> one summary push
+
+# How long to keep a job on the dashboard after it disappears from the employer's site.
+keep_closed_days: 14
+
+# Be polite to employer sites.
+http:
+  timeout_seconds: 25
+  delay_between_requests_seconds: 1.0
+  user_agent: "nerc-job-watch/1.0 (personal job alert; GitHub Actions)"
