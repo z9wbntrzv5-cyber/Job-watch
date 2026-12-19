@@ -1,0 +1,1357 @@
+{
+ "jobs": {
+  "00f1a7aabbd36347": {
+   "active": true,
+   "employer": "PG&E",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 37.8044,
+    "lon": -122.2708,
+    "nearest_ski": "Dodge Ridge (CA)",
+    "non_us": false,
+    "place": "Oakland, CA",
+    "places": [
+     "Oakland, CA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 3.1,
+    "ski_in_range": [],
+    "ski_miles": 129
+   },
+   "id": "00f1a7aabbd36347",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Oakland, CA, US, 94612",
+   "matched": "\\bnerc\\b",
+   "posted": "Dec 19, 2026",
+   "req_id": "1396213900",
+   "source": "successfactors",
+   "source_name": "PG&E",
+   "title": "Expert Power Systems/NERC Regulatory Compliance Specialist - Location Flexible",
+   "url": "https://careers.pge.com/job/Oakland-Expert-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396213900/"
+  },
+  "0397701a955a4dd8": {
+   "active": true,
+   "employer": "Dominion Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 33.9657,
+    "lon": -81.074,
+    "nearest_ski": "Sapphire Valley (NC)",
+    "non_us": false,
+    "place": "Cayce, SC",
+    "places": [
+     "Cayce, SC"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 3.2,
+    "ski_in_range": [],
+    "ski_miles": 135
+   },
+   "id": "0397701a955a4dd8",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "CAYCE, SC, US, 29033",
+   "matched": "\\bsystems? operat",
+   "posted": "Dec 17, 2026",
+   "req_id": "1459696400",
+   "source": "successfactors",
+   "source_name": "Dominion Energy",
+   "title": "Associate System Operator (DESC)/System Operator (DESC)",
+   "url": "https://careers.dominionenergy.com/job/CAYCE-Associate-System-Operator-%28DESC%29System-Operator-%28DESC%29-SC-29033/1459696400/"
+  },
+  "042dba6c9fe32705": {
+   "active": true,
+   "employer": "City of Janesville Wisconsin",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 42.6828,
+    "lon": -89.0187,
+    "nearest_ski": "Wilmot Mountain (WI)",
+    "non_us": false,
+    "place": "Janesville, WI",
+    "places": [
+     "Janesville, WI"
+    ],
+    "remote": false,
+    "ski_count_in_range": 9,
+    "ski_friendly": true,
+    "ski_hours": 1.0,
+    "ski_in_range": [
+     "Wilmot Mountain (WI)",
+     "Tyrol Basin (WI)",
+     "Devil's Head (WI)",
+     "Cascade Mountain (WI)",
+     "Villa Olivia (IL)",
+     "Sunburst (WI)"
+    ],
+    "ski_miles": 44
+   },
+   "id": "042dba6c9fe32705",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Janesville, WI, WI, US",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-11-16",
+   "req_id": "5552035",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "Collection System Operator",
+   "url": "https://www.governmentjobs.com/jobs/5552035-0/collection-system-operator"
+  },
+  "132aaffd8dd1de55": {
+   "active": true,
+   "employer": "City of Lake Worth Beach",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 26.6171,
+    "lon": -80.0723,
+    "nearest_ski": "Sapphire Valley (NC)",
+    "non_us": false,
+    "place": "Lake Worth, FL",
+    "places": [
+     "Lake Worth, FL"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 14.5,
+    "ski_in_range": [],
+    "ski_miles": 612
+   },
+   "id": "132aaffd8dd1de55",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Lake Worth, FL, FL, US",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-11-24",
+   "req_id": "153957",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "SYSTEM OPERATIONS MANAGER",
+   "url": "https://www.governmentjobs.com/jobs/153957-1/system-operations-manager"
+  },
+  "14cfdc357f3e730e": {
+   "active": true,
+   "employer": "NV Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 41.6267,
+    "lon": -93.7122,
+    "nearest_ski": "Seven Oaks (IA)",
+    "non_us": false,
+    "place": "Urbandale, IA",
+    "places": [
+     "Urbandale, IA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Seven Oaks (IA)",
+     "Mt. Crescent (IA)"
+    ],
+    "ski_miles": 30
+   },
+   "id": "14cfdc357f3e730e",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Urbandale, IA, United States",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-11-30",
+   "req_id": "10005851",
+   "source": "oracle",
+   "source_name": "NV Energy",
+   "title": "System Operations Technician",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005851"
+  },
+  "267990c25734ac59": {
+   "active": true,
+   "employer": "Sitka, City and Borough of (AK)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 57.0532,
+    "lon": -135.3309,
+    "nearest_ski": "Eaglecrest (AK)",
+    "non_us": false,
+    "place": "Sitka, AK",
+    "places": [
+     "Sitka, AK"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Eaglecrest (AK)"
+    ],
+    "ski_miles": 89
+   },
+   "id": "267990c25734ac59",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Sitka, AK, AK, US",
+   "matched": "\\b(power|system|transmission|distribution|generation|electric|energy|load) dispatch",
+   "posted": "2026-11-25",
+   "req_id": "5562221",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "Relief Power Plant Operator/System Dispatcher",
+   "url": "https://www.governmentjobs.com/jobs/5562221-0/relief-power-plant-operator-system-dispatcher"
+  },
+  "27dd0e2d525c576b": {
+   "active": true,
+   "employer": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 40.297,
+    "lon": -111.7467,
+    "nearest_ski": "Sundance (UT)",
+    "non_us": false,
+    "place": "Vineyard, UT",
+    "places": [
+     "Vineyard, UT"
+    ],
+    "remote": false,
+    "ski_count_in_range": 12,
+    "ski_friendly": true,
+    "ski_hours": 0.3,
+    "ski_in_range": [
+     "Sundance (UT)",
+     "Snowbird (UT)",
+     "Alta (UT)",
+     "Brighton (UT)",
+     "Solitude (UT)",
+     "Deer Valley (UT)"
+    ],
+    "ski_miles": 11
+   },
+   "id": "27dd0e2d525c576b",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "VINEYARD, UT, US, 84042",
+   "matched": "\\bcontrol (center|centre|room) operat",
+   "posted": "Dec 9, 2026",
+   "req_id": "1457039000",
+   "source": "successfactors",
+   "source_name": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
+   "title": "Control Room Operator",
+   "url": "https://careers.pacificorp.com/job/VINEYARD-Control-Room-Operator-UT-84042/1457039000/"
+  },
+  "319a61cb5afe8306": {
+   "active": true,
+   "employer": "BHE Montana / BHE Renewables",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 41.6267,
+    "lon": -93.7122,
+    "nearest_ski": "Seven Oaks (IA)",
+    "non_us": false,
+    "place": "Urbandale, IA",
+    "places": [
+     "Urbandale, IA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Seven Oaks (IA)",
+     "Mt. Crescent (IA)"
+    ],
+    "ski_miles": 30
+   },
+   "id": "319a61cb5afe8306",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Urbandale, IA, United States",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-11-30",
+   "req_id": "10005851",
+   "source": "oracle",
+   "source_name": "BHE Montana / BHE Renewables",
+   "title": "System Operations Technician",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005851"
+  },
+  "48c38bd5a484e99e": {
+   "active": true,
+   "employer": "Arizona Public Service (APS)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 33.4484,
+    "lon": -112.074,
+    "nearest_ski": "Mt. Lemmon (AZ)",
+    "non_us": false,
+    "place": "Phoenix, AZ",
+    "places": [
+     "Phoenix, AZ"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 2.4,
+    "ski_in_range": [
+     "Mt. Lemmon (AZ)"
+    ],
+    "ski_miles": 102
+   },
+   "id": "48c38bd5a484e99e",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "PHOENIX, AZ, US, 85021-1808",
+   "matched": "\\btransmission (system )?operat",
+   "posted": "Dec 14, 2026",
+   "req_id": "1411543200",
+   "source": "successfactors",
+   "source_name": "Arizona Public Service (APS)",
+   "title": "ECC Transmission Operator Trainee",
+   "url": "https://careers.aps.com/job/PHOENIX-ECC-Transmission-Operator-Trainee-AZ-85021-1808/1411543200/"
+  },
+  "5b1834beb7293e94": {
+   "active": true,
+   "employer": "City of San Mateo",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 37.563,
+    "lon": -122.3255,
+    "nearest_ski": "Dodge Ridge (CA)",
+    "non_us": false,
+    "place": "San Mateo, CA",
+    "places": [
+     "San Mateo, CA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 3.2,
+    "ski_in_range": [],
+    "ski_miles": 137
+   },
+   "id": "5b1834beb7293e94",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "San Mateo, CA, CA, US",
+   "matched": "\\boperator[- ]in[- ]training",
+   "posted": "2026-12-09",
+   "req_id": "154573",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "WWTP Operator in Training, Operator I, and Operator II",
+   "url": "https://www.governmentjobs.com/jobs/154573-1/wwtp-operator-in-training-operator-i-and-operator-ii"
+  },
+  "5b42fb279eac6157": {
+   "active": true,
+   "employer": "BHE Montana / BHE Renewables",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 39.5296,
+    "lon": -119.8138,
+    "nearest_ski": "Mt. Rose (NV)",
+    "non_us": false,
+    "place": "Reno, NV",
+    "places": [
+     "Reno, NV"
+    ],
+    "remote": false,
+    "ski_count_in_range": 12,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Mt. Rose (NV)",
+     "Diamond Peak (NV)",
+     "Northstar (CA)",
+     "Boreal (CA)",
+     "Sugar Bowl (CA)",
+     "Palisades Tahoe (CA)"
+    ],
+    "ski_miles": 15
+   },
+   "id": "5b42fb279eac6157",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Reno, NV, United States",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-10-13",
+   "req_id": "10005166",
+   "source": "oracle",
+   "source_name": "BHE Montana / BHE Renewables",
+   "title": "Sr Trainer - System Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166"
+  },
+  "6034360e969c2b73": {
+   "active": true,
+   "employer": "NV Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 41.6267,
+    "lon": -93.7122,
+    "nearest_ski": "Seven Oaks (IA)",
+    "non_us": false,
+    "place": "Urbandale, IA",
+    "places": [
+     "Urbandale, IA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Seven Oaks (IA)",
+     "Mt. Crescent (IA)"
+    ],
+    "ski_miles": 30
+   },
+   "id": "6034360e969c2b73",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Urbandale, IA, United States",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "2026-11-19",
+   "req_id": "10006104",
+   "source": "oracle",
+   "source_name": "NV Energy",
+   "title": "Assoc/Distribution Operator",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104"
+  },
+  "65bbb30cf2480be9": {
+   "active": true,
+   "employer": "Southern Company",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 33.5207,
+    "lon": -86.8025,
+    "nearest_ski": "Ober Mountain (TN)",
+    "non_us": false,
+    "place": "Birmingham, AL",
+    "places": [
+     "Birmingham, AL"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 5.6,
+    "ski_in_range": [],
+    "ski_miles": 238
+   },
+   "id": "65bbb30cf2480be9",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Birmingham, AL, United States",
+   "matched": "\\bgrid operat",
+   "posted": "2026-12-14",
+   "req_id": "23177",
+   "source": "oracle",
+   "source_name": "Southern Company",
+   "title": "Research Engineer \u2013 Grid Operations",
+   "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/23177"
+  },
+  "74559ee657538dee": {
+   "active": true,
+   "employer": "NV Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 36.175,
+    "lon": -115.1372,
+    "nearest_ski": "Lee Canyon (NV)",
+    "non_us": false,
+    "place": "Las Vegas, NV",
+    "places": [
+     "Las Vegas, NV"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Lee Canyon (NV)"
+    ],
+    "ski_miles": 32
+   },
+   "id": "74559ee657538dee",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Las Vegas, NV, United States",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "2026-11-10",
+   "req_id": "10004373",
+   "source": "oracle",
+   "source_name": "NV Energy",
+   "title": "Manager, Transmission & Distribution Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004373"
+  },
+  "75d2c8d2966b53ef": {
+   "active": true,
+   "employer": "Wallingford, Town of (CT)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "non_us": false,
+    "places": [],
+    "remote": false
+   },
+   "id": "75d2c8d2966b53ef",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Wallingford, US",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-12-15",
+   "req_id": "5581438",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "System Operator/Dispatcher",
+   "url": "https://www.governmentjobs.com/jobs/5581438-0/system-operator-dispatcher"
+  },
+  "80a5efc15efe3062": {
+   "active": true,
+   "employer": "Arizona Public Service (APS)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 33.4484,
+    "lon": -112.074,
+    "nearest_ski": "Mt. Lemmon (AZ)",
+    "non_us": false,
+    "place": "Phoenix, AZ",
+    "places": [
+     "Phoenix, AZ"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 2.4,
+    "ski_in_range": [
+     "Mt. Lemmon (AZ)"
+    ],
+    "ski_miles": 102
+   },
+   "id": "80a5efc15efe3062",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "PHOENIX, AZ, US, 85021-1808",
+   "matched": "\\btransmission (system )?operat",
+   "posted": "Dec 17, 2026",
+   "req_id": "1459600900",
+   "source": "successfactors",
+   "source_name": "Arizona Public Service (APS)",
+   "title": "Transmission Operations Engineer II",
+   "url": "https://careers.aps.com/job/PHOENIX-Transmission-Operations-Engineer-II-AZ-85021-1808/1459600900/"
+  },
+  "80ff5462a81cab32": {
+   "active": true,
+   "employer": "BHE Montana / BHE Renewables",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 36.175,
+    "lon": -115.1372,
+    "nearest_ski": "Lee Canyon (NV)",
+    "non_us": false,
+    "place": "Las Vegas, NV",
+    "places": [
+     "Las Vegas, NV"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Lee Canyon (NV)"
+    ],
+    "ski_miles": 32
+   },
+   "id": "80ff5462a81cab32",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Las Vegas, NV, United States",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "2026-11-10",
+   "req_id": "10004373",
+   "source": "oracle",
+   "source_name": "BHE Montana / BHE Renewables",
+   "title": "Manager, Transmission & Distribution Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004373"
+  },
+  "8e48207382c515bc": {
+   "active": true,
+   "employer": "Arizona Public Service (APS)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 33.4484,
+    "lon": -112.074,
+    "nearest_ski": "Mt. Lemmon (AZ)",
+    "non_us": false,
+    "place": "Phoenix, AZ",
+    "places": [
+     "Phoenix, AZ"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 2.4,
+    "ski_in_range": [
+     "Mt. Lemmon (AZ)"
+    ],
+    "ski_miles": 102
+   },
+   "id": "8e48207382c515bc",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "PHOENIX, AZ, US, 85021-1808",
+   "matched": "\\bsystems? operat",
+   "posted": "Dec 7, 2026",
+   "req_id": "1456439400",
+   "source": "successfactors",
+   "source_name": "Arizona Public Service (APS)",
+   "title": "Security Systems Operator",
+   "url": "https://careers.aps.com/job/PHOENIX-Security-Systems-Operator-AZ-85021-1808/1456439400/"
+  },
+  "8e9d95a9ed8ba644": {
+   "active": true,
+   "employer": "Dominion Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 37.5538,
+    "lon": -77.4603,
+    "nearest_ski": "Wintergreen (VA)",
+    "non_us": false,
+    "place": "Richmond, VA",
+    "places": [
+     "Richmond, VA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 3,
+    "ski_friendly": true,
+    "ski_hours": 2.0,
+    "ski_in_range": [
+     "Wintergreen (VA)",
+     "Massanutten (VA)",
+     "Bryce Resort (VA)"
+    ],
+    "ski_miles": 85
+   },
+   "id": "8e9d95a9ed8ba644",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "RICHMOND, VA, US, 23227",
+   "matched": "\\bsystems? operat",
+   "posted": "Nov 26, 2026",
+   "req_id": "1416792300",
+   "source": "successfactors",
+   "source_name": "Dominion Energy",
+   "title": "Assoc Transmission System Operator",
+   "url": "https://careers.dominionenergy.com/job/RICHMOND-Assoc-Transmission-System-Operator-VA-23227/1416792300/"
+  },
+  "8f9fa56efa306423": {
+   "active": true,
+   "employer": "DTE Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 38.6785,
+    "lon": -121.7733,
+    "nearest_ski": "Sugar Bowl (CA)",
+    "non_us": false,
+    "place": "Woodland, CA",
+    "places": [
+     "Woodland, CA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 12,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Sugar Bowl (CA)",
+     "Boreal (CA)",
+     "Palisades Tahoe (CA)",
+     "Homewood (CA)",
+     "Sierra-at-Tahoe (CA)",
+     "Kirkwood (CA)"
+    ],
+    "ski_miles": 89
+   },
+   "id": "8f9fa56efa306423",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Woodland, CA, US",
+   "matched": "\\bcontrol (center|centre|room) operat",
+   "posted": "",
+   "req_id": "1421446400",
+   "source": "successfactors",
+   "source_name": "DTE Energy",
+   "title": "Control Room Operator",
+   "url": "https://careers.dteenergy.com/job/Woodland-Control-Room-Operator-CA-95695/1421446400/"
+  },
+  "9126dbb0d820fadd": {
+   "active": true,
+   "employer": "Snohomish County PUD",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 47.979,
+    "lon": -122.2021,
+    "nearest_ski": "Summit at Snoqualmie (WA)",
+    "non_us": false,
+    "place": "Everett, WA",
+    "places": [
+     "Everett, WA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 8,
+    "ski_friendly": true,
+    "ski_hours": 1.3,
+    "ski_in_range": [
+     "Summit at Snoqualmie (WA)",
+     "Stevens Pass (WA)",
+     "Mt. Baker (WA)",
+     "Crystal Mountain (WA)",
+     "Echo Valley (WA)",
+     "Mission Ridge (WA)"
+    ],
+    "ski_miles": 53
+   },
+   "id": "9126dbb0d820fadd",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Everett, WA, US",
+   "matched": "\\bsystems? operat",
+   "posted": "Nov 24, 2026",
+   "req_id": "1453276600",
+   "source": "successfactors",
+   "source_name": "Snohomish County PUD",
+   "title": "System Operator I or II (2)",
+   "url": "https://careers.snopud.com/job/Everett-System-Operator-I-or-II-%282%29-WA-98201/1453276600/"
+  },
+  "9b932e5a415b8555": {
+   "active": true,
+   "employer": "ITC Holdings",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 42.4806,
+    "lon": -83.4755,
+    "nearest_ski": "Pine Knob (MI)",
+    "non_us": false,
+    "place": "Novi, MI",
+    "places": [
+     "Novi, MI"
+    ],
+    "remote": false,
+    "ski_count_in_range": 4,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Pine Knob (MI)",
+     "Mt. Holly (MI)",
+     "Bittersweet (MI)",
+     "Cannonsburg (MI)"
+    ],
+    "ski_miles": 19
+   },
+   "id": "9b932e5a415b8555",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Novi, MI, United States",
+   "matched": "grid-only employer: \\boperator\\b",
+   "posted": "2026-12-18",
+   "req_id": "501252",
+   "source": "oracle",
+   "source_name": "ITC Holdings",
+   "title": "Security Command Operator",
+   "url": "https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ITCHOLDINGS/job/501252"
+  },
+  "a34c7c7c8ea56e7f": {
+   "active": true,
+   "employer": "Dominion Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 33.9657,
+    "lon": -81.074,
+    "nearest_ski": "Sapphire Valley (NC)",
+    "non_us": false,
+    "place": "Cayce, SC",
+    "places": [
+     "Cayce, SC"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 3.2,
+    "ski_in_range": [],
+    "ski_miles": 135
+   },
+   "id": "a34c7c7c8ea56e7f",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "CAYCE, SC, US, 29033",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "Dec 1, 2026",
+   "req_id": "1454855700",
+   "source": "successfactors",
+   "source_name": "Dominion Energy",
+   "title": "Associate Distribution Operator / Distribution Operator (DESC)",
+   "url": "https://careers.dominionenergy.com/job/CAYCE-Associate-Distribution-Operator-Distribution-Operator-%28DESC%29-SC-29033/1454855700/"
+  },
+  "a6b19af8159bdf6f": {
+   "active": true,
+   "employer": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 40.7608,
+    "lon": -111.8911,
+    "nearest_ski": "Snowbird (UT)",
+    "non_us": false,
+    "place": "Salt Lake City, UT",
+    "places": [
+     "Salt Lake City, UT"
+    ],
+    "remote": false,
+    "ski_count_in_range": 12,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Snowbird (UT)",
+     "Alta (UT)",
+     "Solitude (UT)",
+     "Brighton (UT)",
+     "Park City (UT)",
+     "Deer Valley (UT)"
+    ],
+    "ski_miles": 17
+   },
+   "id": "a6b19af8159bdf6f",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "SALT LAKE CITY, UT, US, 84116",
+   "matched": "\\bcontrol (center|centre|room) operat",
+   "posted": "Nov 27, 2026",
+   "req_id": "1444974600",
+   "source": "successfactors",
+   "source_name": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
+   "title": "Control Room Operator - Multi Unit",
+   "url": "https://careers.pacificorp.com/job/SALT-LAKE-CITY-Control-Room-Operator-Multi-Unit-UT-84116/1444974600/"
+  },
+  "ad6e03d3e96c0384": {
+   "active": true,
+   "employer": "Imperial Irrigation District",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 32.792,
+    "lon": -115.5631,
+    "nearest_ski": "Big Bear Mountain (CA)",
+    "non_us": false,
+    "place": "El Centro, CA",
+    "places": [
+     "El Centro, CA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 3.0,
+    "ski_in_range": [
+     "Big Bear Mountain (CA)"
+    ],
+    "ski_miles": 126
+   },
+   "id": "ad6e03d3e96c0384",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "El Centro, CA (System Operations Center), CA, US",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-10-30",
+   "req_id": "5535266",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "Distribution System Operator",
+   "url": "https://www.governmentjobs.com/jobs/5535266-0/distribution-system-operator"
+  },
+  "b1de8ee84fc231cb": {
+   "active": true,
+   "employer": "Dominion Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 37.5538,
+    "lon": -77.4603,
+    "nearest_ski": "Wintergreen (VA)",
+    "non_us": false,
+    "place": "Richmond, VA",
+    "places": [
+     "Richmond, VA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 3,
+    "ski_friendly": true,
+    "ski_hours": 2.0,
+    "ski_in_range": [
+     "Wintergreen (VA)",
+     "Massanutten (VA)",
+     "Bryce Resort (VA)"
+    ],
+    "ski_miles": 85
+   },
+   "id": "b1de8ee84fc231cb",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "RICHMOND, VA, US, 23219",
+   "matched": "\\boutage coordinat",
+   "posted": "Dec 17, 2026",
+   "req_id": "1414093500",
+   "source": "successfactors",
+   "source_name": "Dominion Energy",
+   "title": "Power Generation Outage Coordinator",
+   "url": "https://careers.dominionenergy.com/job/RICHMOND-Power-Generation-Outage-Coordinator-VA-23219/1414093500/"
+  },
+  "b22567259b63e45d": {
+   "active": true,
+   "employer": "NV Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 39.5296,
+    "lon": -119.8138,
+    "nearest_ski": "Mt. Rose (NV)",
+    "non_us": false,
+    "place": "Reno, NV",
+    "places": [
+     "Reno, NV"
+    ],
+    "remote": false,
+    "ski_count_in_range": 12,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Mt. Rose (NV)",
+     "Diamond Peak (NV)",
+     "Northstar (CA)",
+     "Boreal (CA)",
+     "Sugar Bowl (CA)",
+     "Palisades Tahoe (CA)"
+    ],
+    "ski_miles": 15
+   },
+   "id": "b22567259b63e45d",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Reno, NV, United States",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-10-13",
+   "req_id": "10005166",
+   "source": "oracle",
+   "source_name": "NV Energy",
+   "title": "Sr Trainer - System Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166"
+  },
+  "bdd943b8804efbc2": {
+   "active": true,
+   "employer": "BHE Montana / BHE Renewables",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 41.6267,
+    "lon": -93.7122,
+    "nearest_ski": "Seven Oaks (IA)",
+    "non_us": false,
+    "place": "Urbandale, IA",
+    "places": [
+     "Urbandale, IA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Seven Oaks (IA)",
+     "Mt. Crescent (IA)"
+    ],
+    "ski_miles": 30
+   },
+   "id": "bdd943b8804efbc2",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Urbandale, IA, United States",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "2026-11-19",
+   "req_id": "10006104",
+   "source": "oracle",
+   "source_name": "BHE Montana / BHE Renewables",
+   "title": "Assoc/Distribution Operator",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104"
+  },
+  "c33deee43e15cd6e": {
+   "active": true,
+   "employer": "NYISO",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 42.6426,
+    "lon": -73.7429,
+    "nearest_ski": "Jiminy Peak (MA)",
+    "non_us": false,
+    "place": "Rensselaer, NY",
+    "places": [
+     "Rensselaer, NY"
+    ],
+    "remote": false,
+    "ski_count_in_range": 43,
+    "ski_friendly": true,
+    "ski_hours": 0.6,
+    "ski_in_range": [
+     "Jiminy Peak (MA)",
+     "Bousquet (MA)",
+     "Catamount (NY)",
+     "Windham Mountain (NY)",
+     "Butternut (MA)",
+     "Hunter Mountain (NY)"
+    ],
+    "ski_miles": 24
+   },
+   "id": "c33deee43e15cd6e",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Rensselaer, New York, United States",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-12-10",
+   "req_id": "5236770007",
+   "source": "greenhouse",
+   "source_name": "NYISO",
+   "title": "Manager, System Operator Training",
+   "url": "https://job-boards.greenhouse.io/nyiso/jobs/5236770007"
+  },
+  "c4bff13fe39e523e": {
+   "active": true,
+   "employer": "Dominion Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 37.5538,
+    "lon": -77.4603,
+    "nearest_ski": "Wintergreen (VA)",
+    "non_us": false,
+    "place": "Richmond, VA",
+    "places": [
+     "Richmond, VA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 3,
+    "ski_friendly": true,
+    "ski_hours": 2.0,
+    "ski_in_range": [
+     "Wintergreen (VA)",
+     "Massanutten (VA)",
+     "Bryce Resort (VA)"
+    ],
+    "ski_miles": 85
+   },
+   "id": "c4bff13fe39e523e",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "RICHMOND, VA, US, 23219",
+   "matched": "\\bnerc\\b",
+   "posted": "Dec 9, 2026",
+   "req_id": "1457121000",
+   "source": "successfactors",
+   "source_name": "Dominion Energy",
+   "title": "NERC Reliability Compliance Consultant",
+   "url": "https://careers.dominionenergy.com/job/RICHMOND-NERC-Reliability-Compliance-Consultant-VA-23219/1457121000/"
+  },
+  "c518bb5cd8802a8a": {
+   "active": true,
+   "employer": "PG&E",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 37.978,
+    "lon": -122.0311,
+    "nearest_ski": "Bear Valley (CA)",
+    "non_us": false,
+    "place": "Concord, CA",
+    "places": [
+     "Concord, CA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 5,
+    "ski_friendly": true,
+    "ski_hours": 2.7,
+    "ski_in_range": [
+     "Bear Valley (CA)",
+     "Dodge Ridge (CA)",
+     "Kirkwood (CA)",
+     "Sierra-at-Tahoe (CA)",
+     "Homewood (CA)"
+    ],
+    "ski_miles": 113
+   },
+   "id": "c518bb5cd8802a8a",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Concord, CA, US, 94518",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "Dec 16, 2026",
+   "req_id": "1459277100",
+   "source": "successfactors",
+   "source_name": "PG&E",
+   "title": "Associate Electric Distribution Operations Engineer",
+   "url": "https://careers.pge.com/job/Concord-Associate-Electric-Distribution-Operations-Engineer-CA-94518/1459277100/"
+  },
+  "c658ee8e29862072": {
+   "active": true,
+   "employer": "Arizona Public Service (APS)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 33.4484,
+    "lon": -112.074,
+    "nearest_ski": "Mt. Lemmon (AZ)",
+    "non_us": false,
+    "place": "Phoenix, AZ",
+    "places": [
+     "Phoenix, AZ"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 2.4,
+    "ski_in_range": [
+     "Mt. Lemmon (AZ)"
+    ],
+    "ski_miles": 102
+   },
+   "id": "c658ee8e29862072",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "PHOENIX, AZ, US, 85021-1808",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "Dec 18, 2026",
+   "req_id": "1452069300",
+   "source": "successfactors",
+   "source_name": "Arizona Public Service (APS)",
+   "title": "Engineer II - Distribution Operations Engineering",
+   "url": "https://careers.aps.com/job/PHOENIX-Engineer-II-Distribution-Operations-Engineering-AZ-85021-1808/1452069300/"
+  },
+  "d028aba39712b4c1": {
+   "active": true,
+   "employer": "Entergy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 30.4433,
+    "lon": -91.1875,
+    "nearest_ski": "Hidden Valley (MO)",
+    "non_us": false,
+    "place": "Baton Rouge, LA",
+    "places": [
+     "Baton Rouge, LA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 13.2,
+    "ski_in_range": [],
+    "ski_miles": 559
+   },
+   "id": "d028aba39712b4c1",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Baton Rouge, Louisiana, United States",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "",
+   "req_id": "1446632300",
+   "source": "successfactors",
+   "source_name": "Entergy",
+   "title": "Distribution Operator I-Sr",
+   "url": "https://jobs.entergy.com/job/Baton-Rouge-Distribution-Operator-I-Sr-Loui/1446632300/"
+  },
+  "d186a15eedc00690": {
+   "active": true,
+   "employer": "National Grid (US)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "non_us": false,
+    "places": [
+     "This Position Is Located In Northboro, MA"
+    ],
+    "remote": false
+   },
+   "id": "d186a15eedc00690",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "This position is located in Northboro, MA",
+   "matched": "\\bcontrol (center|centre|room) operat",
+   "posted": "",
+   "req_id": "1459346700",
+   "source": "successfactors",
+   "source_name": "National Grid (US)",
+   "title": "Security Control Center Operator",
+   "url": "https://jobs-ats.nationalgrid.com/job/Northboro-Security-Control-Center-Operator-MA-01532/1459346700/"
+  },
+  "e5f2acbd428b91ca": {
+   "active": true,
+   "employer": "BHE Montana / BHE Renewables",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 41.3265,
+    "lon": -77.7508,
+    "nearest_ski": "Ski Sawmill (PA)",
+    "non_us": false,
+    "place": "Renovo, PA",
+    "places": [
+     "Renovo, PA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 21,
+    "ski_friendly": true,
+    "ski_hours": 0.6,
+    "ski_in_range": [
+     "Ski Sawmill (PA)",
+     "Tussey Mountain (PA)",
+     "Swain (NY)",
+     "Holiday Valley (NY)",
+     "Blue Knob (PA)",
+     "Roundtop (PA)"
+    ],
+    "ski_miles": 26
+   },
+   "id": "e5f2acbd428b91ca",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Renovo, PA, United States",
+   "matched": "\\btransmission (system )?operat",
+   "posted": "2026-11-16",
+   "req_id": "10006044",
+   "source": "oracle",
+   "source_name": "BHE Montana / BHE Renewables",
+   "title": "Supv, Gas Transmission Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044"
+  },
+  "ea05106f7138f84c": {
+   "active": true,
+   "employer": "PG&E",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 37.8044,
+    "lon": -122.2708,
+    "nearest_ski": "Dodge Ridge (CA)",
+    "non_us": false,
+    "place": "Oakland, CA",
+    "places": [
+     "Oakland, CA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 3.1,
+    "ski_in_range": [],
+    "ski_miles": 129
+   },
+   "id": "ea05106f7138f84c",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Oakland, CA, US, 94612",
+   "matched": "\\bnerc\\b",
+   "posted": "Dec 12, 2026",
+   "req_id": "1396214300",
+   "source": "successfactors",
+   "source_name": "PG&E",
+   "title": "Senior Power Systems/NERC Regulatory Compliance Specialist - Location Flexible",
+   "url": "https://careers.pge.com/job/Oakland-Senior-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396214300/"
+  },
+  "ef91b417f5fec5a2": {
+   "active": true,
+   "employer": "City of Redding (REU)",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 40.5865,
+    "lon": -122.3917,
+    "nearest_ski": "Mt. Shasta Ski Park (CA)",
+    "non_us": false,
+    "place": "Redding, CA",
+    "places": [
+     "Redding, CA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 1.2,
+    "ski_in_range": [
+     "Mt. Shasta Ski Park (CA)",
+     "Mt. Ashland (OR)"
+    ],
+    "ski_miles": 52
+   },
+   "id": "ef91b417f5fec5a2",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Redding, CA, CA, US",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-04-03",
+   "req_id": "5296423",
+   "source": "governmentjobs",
+   "source_name": "City of Redding (REU)",
+   "title": "Electric Utility Senior System Operator - Transmission and Distribution (NERC Certification Rate)",
+   "url": "https://www.governmentjobs.com/careers/reddingca/jobs/5296423/electric-utility-senior-system-operator-transmission-and-distribution-nerc-cer"
+  },
+  "f6519b494f3f3181": {
+   "active": true,
+   "employer": "Dominion Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 32.8546,
+    "lon": -79.9748,
+    "nearest_ski": "Sapphire Valley (NC)",
+    "non_us": false,
+    "place": "North Charleston, SC",
+    "places": [
+     "North Charleston, SC"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 5.5,
+    "ski_in_range": [],
+    "ski_miles": 233
+   },
+   "id": "f6519b494f3f3181",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "NORTH CHARLESTON, SC, US, 29406",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "Dec 1, 2026",
+   "req_id": "1454857400",
+   "source": "successfactors",
+   "source_name": "Dominion Energy",
+   "title": "Associate Distribution Operator/Distribution Operator (DESC)",
+   "url": "https://careers.dominionenergy.com/job/NORTH-CHARLESTON-Associate-Distribution-OperatorDistribution-Operator-%28DESC%29-SC-29406/1454857400/"
+  },
+  "f869c81589c2dca4": {
+   "active": true,
+   "employer": "Oakdale Irrigation District",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 37.7666,
+    "lon": -120.8471,
+    "nearest_ski": "Dodge Ridge (CA)",
+    "non_us": false,
+    "place": "Oakdale, CA",
+    "places": [
+     "Oakdale, CA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 15,
+    "ski_friendly": true,
+    "ski_hours": 1.3,
+    "ski_in_range": [
+     "Dodge Ridge (CA)",
+     "Bear Valley (CA)",
+     "Kirkwood (CA)",
+     "Sierra-at-Tahoe (CA)",
+     "Heavenly (CA)",
+     "June Mountain (CA)"
+    ],
+    "ski_miles": 57
+   },
+   "id": "f869c81589c2dca4",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Oakdale, CA, CA, US",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-12-18",
+   "req_id": "5585656",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "Distribution System Operator",
+   "url": "https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator"
+  },
+  "ff3bcbd24786428f": {
+   "active": true,
+   "employer": "NV Energy",
+   "first_seen": "2026-12-19T15:15:03",
+   "geo": {
+    "lat": 41.3265,
+    "lon": -77.7508,
+    "nearest_ski": "Ski Sawmill (PA)",
+    "non_us": false,
+    "place": "Renovo, PA",
+    "places": [
+     "Renovo, PA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 21,
+    "ski_friendly": true,
+    "ski_hours": 0.6,
+    "ski_in_range": [
+     "Ski Sawmill (PA)",
+     "Tussey Mountain (PA)",
+     "Swain (NY)",
+     "Holiday Valley (NY)",
+     "Blue Knob (PA)",
+     "Roundtop (PA)"
+    ],
+    "ski_miles": 26
+   },
+   "id": "ff3bcbd24786428f",
+   "last_seen": "2026-12-19T15:15:03",
+   "location": "Renovo, PA, United States",
+   "matched": "\\btransmission (system )?operat",
+   "posted": "2026-11-16",
+   "req_id": "10006044",
+   "source": "oracle",
+   "source_name": "NV Energy",
+   "title": "Supv, Gas Transmission Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044"
+  }
+ },
+ "last_run": "2026-12-19T15:15:03",
+ "runs": 1
+}

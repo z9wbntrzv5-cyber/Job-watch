@@ -1,0 +1,344 @@
+{
+ "Alliant Energy": {
+  "at": "2026-12-19T15:29:59",
+  "cfg": null
+ },
+ "Ameren": {
+  "at": "2026-12-19T15:30:48",
+  "cfg": null
+ },
+ "American Transmission Co (ATC)": {
+  "at": "2026-12-19T15:15:29",
+  "cfg": {
+   "host": "atcllc.wd5.myworkdayjobs.com",
+   "site": "atcllc",
+   "type": "workday"
+  }
+ },
+ "Avangrid (CMP / NYSEG / RG&E / UI)": {
+  "at": "2026-12-19T15:23:56",
+  "cfg": null
+ },
+ "Avista": {
+  "at": "2026-12-19T15:17:06",
+  "cfg": {
+   "board": "362abf68-95c3-4b17-a39d-76a6efe5ff18",
+   "tenant": "AVI1000AMAST",
+   "type": "ultipro"
+  }
+ },
+ "BHE Montana / BHE Renewables": {
+  "at": "2026-12-19T15:17:23",
+  "cfg": {
+   "host": "fa-essf-saasfaprod1.fa.ocs.oraclecloud.com",
+   "lang": "en",
+   "site": "CX_1",
+   "type": "oracle"
+  }
+ },
+ "Basin Electric": {
+  "at": "2026-12-19T15:20:35",
+  "cfg": {
+   "base": "https://careers.basinelectric.com",
+   "type": "successfactors"
+  }
+ },
+ "Black Hills Energy": {
+  "at": "2026-12-19T15:17:55",
+  "cfg": null
+ },
+ "CenterPoint Energy": {
+  "at": "2026-12-19T15:32:10",
+  "cfg": {
+   "base": "https://careers.centerpointenergy.com",
+   "type": "successfactors"
+  }
+ },
+ "Central Hudson": {
+  "at": "2026-12-19T15:24:18",
+  "cfg": null
+ },
+ "Chelan County PUD": {
+  "at": "2026-12-19T15:19:35",
+  "cfg": null
+ },
+ "Colorado Springs Utilities": {
+  "at": "2026-12-19T15:18:03",
+  "cfg": null
+ },
+ "Con Edison / O&R": {
+  "at": "2026-12-19T15:24:31",
+  "cfg": {
+   "host": "ejcu.fa.us6.oraclecloud.com",
+   "lang": "en",
+   "site": "CX_1033",
+   "type": "oracle"
+  }
+ },
+ "Consumers Energy": {
+  "at": "2026-12-19T15:30:18",
+  "cfg": {
+   "base": "https://careers.consumersenergy.com",
+   "type": "successfactors"
+  }
+ },
+ "DTE Energy": {
+  "at": "2026-12-19T15:30:07",
+  "cfg": {
+   "base": "https://careers.dteenergy.com",
+   "type": "successfactors"
+  }
+ },
+ "Deseret Power": {
+  "at": "2026-12-19T15:20:34",
+  "cfg": null
+ },
+ "Dominion Energy": {
+  "at": "2026-12-19T15:31:23",
+  "cfg": {
+   "base": "https://careers.dominionenergy.com",
+   "type": "successfactors"
+  }
+ },
+ "Duke Energy": {
+  "at": "2026-12-19T15:31:19",
+  "cfg": {
+   "host": "dukeenergy.wd1.myworkdayjobs.com",
+   "site": "search",
+   "type": "workday"
+  }
+ },
+ "El Paso Electric": {
+  "at": "2026-12-19T15:19:14",
+  "cfg": null
+ },
+ "Entergy": {
+  "at": "2026-12-19T15:31:44",
+  "cfg": {
+   "base": "https://jobs.entergy.com",
+   "type": "successfactors"
+  }
+ },
+ "Evergy": {
+  "at": "2026-12-19T15:31:02",
+  "cfg": null
+ },
+ "Exelon (PECO / BGE / ComEd / Pepco)": {
+  "at": "2026-12-19T15:29:09",
+  "cfg": null
+ },
+ "FirstEnergy": {
+  "at": "2026-12-19T15:26:38",
+  "cfg": null
+ },
+ "Georgia System Operations Corp (GSOC)": {
+  "at": "2026-12-19T15:16:39",
+  "cfg": null
+ },
+ "Grant County PUD": {
+  "at": "2026-12-19T15:19:38",
+  "cfg": {
+   "board": "ab2dad24-7911-4792-a444-fc8e7f128834",
+   "tenant": "PUB1006PUBL",
+   "type": "ultipro"
+  }
+ },
+ "Great River Energy": {
+  "at": "2026-12-19T15:29:32",
+  "cfg": null
+ },
+ "Green Mountain Power": {
+  "at": "2026-12-19T15:21:26",
+  "cfg": null
+ },
+ "ITC Holdings": {
+  "at": "2026-12-19T15:16:22",
+  "cfg": {
+   "host": "edqo.fa.us2.oraclecloud.com",
+   "lang": "en",
+   "site": "ITCHOLDINGS",
+   "type": "oracle"
+  }
+ },
+ "Idaho Power": {
+  "at": "2026-12-19T15:16:46",
+  "cfg": {
+   "host": "idahopowercompany.wd1.myworkdayjobs.com",
+   "site": "External",
+   "type": "workday"
+  }
+ },
+ "LCRA": {
+  "at": "2026-12-19T15:38:21",
+  "cfg": null
+ },
+ "Liberty Utilities": {
+  "at": "2026-12-19T15:24:52",
+  "cfg": {
+   "base": "https://jobs.libertyenergyandwater.com",
+   "type": "successfactors"
+  }
+ },
+ "MidAmerican Energy": {
+  "at": "2026-12-19T15:30:38",
+  "cfg": null
+ },
+ "Minnesota Power (ALLETE)": {
+  "at": "2026-12-19T15:29:47",
+  "cfg": null
+ },
+ "NV Energy": {
+  "at": "2026-12-19T15:17:16",
+  "cfg": {
+   "host": "fa-essf-saasfaprod1.fa.ocs.oraclecloud.com",
+   "lang": "en",
+   "site": "CX_1",
+   "type": "oracle"
+  }
+ },
+ "New York Power Authority": {
+  "at": "2026-12-19T15:24:19",
+  "cfg": {
+   "base": "https://careers.nypa.gov",
+   "type": "successfactors"
+  }
+ },
+ "NorthWestern Energy": {
+  "at": "2026-12-19T15:17:41",
+  "cfg": null
+ },
+ "Oncor": {
+  "at": "2026-12-19T15:32:08",
+  "cfg": {
+   "board": "de43ded3-2d19-4562-a2bc-bc2c9b595f44",
+   "tenant": "ONC1003OEDC",
+   "type": "ultipro"
+  }
+ },
+ "Otter Tail Power": {
+  "at": "2026-12-19T15:29:50",
+  "cfg": {
+   "board": "4ccffa1c-fd6d-4414-9251-11d4fd5e00a3",
+   "tenant": "OTT1000OTTR",
+   "type": "ultipro"
+  }
+ },
+ "PG&E": {
+  "at": "2026-12-19T15:20:01",
+  "cfg": {
+   "base": "https://careers.pge.com",
+   "type": "successfactors"
+  }
+ },
+ "PJM Interconnection": {
+  "at": "2026-12-19T15:15:17",
+  "cfg": {
+   "host": "pjm.wd5.myworkdayjobs.com",
+   "site": "pjmcareers",
+   "type": "workday"
+  }
+ },
+ "PNM / TXNM Energy": {
+  "at": "2026-12-19T15:19:06",
+  "cfg": null
+ },
+ "PPL Electric": {
+  "at": "2026-12-19T15:26:20",
+  "cfg": {
+   "host": "careers-pplweb.icims.com",
+   "type": "icims"
+  }
+ },
+ "Platte River Power Authority": {
+  "at": "2026-12-19T15:18:17",
+  "cfg": null
+ },
+ "Portland General Electric": {
+  "at": "2026-12-19T15:17:11",
+  "cfg": {
+   "host": "portlandgeneral.wd5.myworkdayjobs.com",
+   "site": "pgn",
+   "type": "workday"
+  }
+ },
+ "SMUD (Sacramento)": {
+  "at": "2026-12-19T15:19:55",
+  "cfg": {
+   "base": "https://careers.smud.org",
+   "type": "successfactors"
+  }
+ },
+ "Snohomish County PUD": {
+  "at": "2026-12-19T15:19:15",
+  "cfg": {
+   "base": "https://careers.snopud.com",
+   "type": "successfactors"
+  }
+ },
+ "Southern California Edison": {
+  "at": "2026-12-19T15:20:16",
+  "cfg": {
+   "base": "https://career8.successfactors.com",
+   "type": "successfactors"
+  }
+ },
+ "Southern Company": {
+  "at": "2026-12-19T15:31:38",
+  "cfg": {
+   "host": "emje.fa.us6.oraclecloud.com",
+   "lang": "en",
+   "site": "SouthernCompanyJobs",
+   "type": "oracle"
+  }
+ },
+ "Southwest Power Pool": {
+  "at": "2026-12-19T15:15:21",
+  "cfg": {
+   "board": "bc99b5f0-ed6b-436e-b545-2196af0704de",
+   "tenant": "SOU1052SPPI",
+   "type": "ultipro"
+  }
+ },
+ "TVA": {
+  "at": "2026-12-19T15:31:16",
+  "cfg": null
+ },
+ "Tacoma Public Utilities": {
+  "at": "2026-12-19T15:19:46",
+  "cfg": {
+   "agency": "tacoma",
+   "type": "governmentjobs"
+  }
+ },
+ "Tucson Electric Power": {
+  "at": "2026-12-19T15:18:58",
+  "cfg": null
+ },
+ "United Power (CO co-op)": {
+  "at": "2026-12-19T15:18:31",
+  "cfg": null
+ },
+ "Unitil": {
+  "at": "2026-12-19T15:24:50",
+  "cfg": null
+ },
+ "Versant Power (Maine)": {
+  "at": "2026-12-19T15:24:10",
+  "cfg": null
+ },
+ "WEC Energy Group": {
+  "at": "2026-12-19T15:30:00",
+  "cfg": {
+   "base": "https://careers.wecenergygroup.com",
+   "type": "successfactors"
+  }
+ },
+ "Xcel Energy": {
+  "at": "2026-12-19T15:16:51",
+  "cfg": {
+   "host": "xcelenergy.wd1.myworkdayjobs.com",
+   "site": "External",
+   "type": "workday"
+  }
+ }
+}

@@ -1,0 +1,723 @@
+[
+ {
+  "error": "Workday ercot.wd1.myworkdayjobs.com/ercot_careers: HTTPSConnectionPool(host='ercot.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ercot/ercot_careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "ERCOT",
+  "status": "error",
+  "type": "workday"
+ },
+ {
+  "fetched": 8,
+  "last_ok": "2026-12-19T15:15:07",
+  "matched": 0,
+  "name": "California ISO (incl. RC West)",
+  "status": "ok",
+  "type": "smartrecruiters"
+ },
+ {
+  "fetched": 15,
+  "last_ok": "2026-12-19T15:15:08",
+  "matched": 1,
+  "name": "NYISO",
+  "status": "ok",
+  "type": "greenhouse"
+ },
+ {
+  "error": "Radancy https://careers.misoenergy.org: 404 Client Error: Not Found for url: https://careers.misoenergy.org/search-jobs/operator/",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "MISO",
+  "status": "error",
+  "type": "radancy"
+ },
+ {
+  "fetched": 0,
+  "last_ok": "2026-12-19T15:15:13",
+  "matched": 0,
+  "name": "ISO New England",
+  "status": "ok",
+  "type": "generic"
+ },
+ {
+  "error": "Workday pjm.wd5.myworkdayjobs.com/pjmcareers: HTTPSConnectionPool(host='pjm.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pjm/pjmcareers/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "PJM Interconnection",
+  "resolved": "auto-detected: type=workday, host=pjm.wd5.myworkdayjobs.com, site=pjmcareers",
+  "status": "error",
+  "type": "auto -> workday"
+ },
+ {
+  "error": "UKG SOU1052SPPI/bc99b5f0-ed6b-436e-b545-2196af0704de: 404 Client Error: Not Found for url: https://recruiting.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/JobBoardView/LoadSearchResults",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Southwest Power Pool",
+  "resolved": "auto-detected: type=ultipro, tenant=SOU1052SPPI, board=bc99b5f0-ed6b-436e-b545-2196af0704de",
+  "status": "error",
+  "type": "auto -> ultipro"
+ },
+ {
+  "error": "Breezy velco: 404 Client Error: Not Found for url: https://velco.breezy.hr/json",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "VELCO (Vermont transmission)",
+  "status": "error",
+  "type": "breezy"
+ },
+ {
+  "error": "Radancy https://careers.tristate.coop: 404 Client Error: Not Found for url: https://careers.tristate.coop/search-jobs/operator/",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Tri-State Generation & Transmission",
+  "status": "error",
+  "type": "radancy"
+ },
+ {
+  "error": "Workday atcllc.wd5.myworkdayjobs.com/atcllc: HTTPSConnectionPool(host='atcllc.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/atcllc/atcllc/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "American Transmission Co (ATC)",
+  "resolved": "auto-detected: type=workday, host=atcllc.wd5.myworkdayjobs.com, site=atcllc",
+  "status": "error",
+  "type": "auto -> workday"
+ },
+ {
+  "fetched": 14,
+  "last_ok": "2026-12-19T15:16:26",
+  "matched": 1,
+  "name": "ITC Holdings",
+  "resolved": "auto-detected: type=oracle, host=edqo.fa.us2.oraclecloud.com, lang=en, site=ITCHOLDINGS",
+  "status": "ok",
+  "type": "auto -> oracle"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Georgia System Operations Corp (GSOC)",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "fetched": 72,
+  "last_ok": "2026-12-19T15:16:45",
+  "matched": 2,
+  "name": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
+  "status": "ok",
+  "type": "successfactors"
+ },
+ {
+  "error": "Workday idahopowercompany.wd1.myworkdayjobs.com/External: HTTPSConnectionPool(host='idahopowercompany.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/idahopowercompany/External/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Idaho Power",
+  "resolved": "auto-detected: type=workday, host=idahopowercompany.wd1.myworkdayjobs.com, site=External",
+  "status": "error",
+  "type": "auto -> workday"
+ },
+ {
+  "error": "Workday xcelenergy.wd1.myworkdayjobs.com/External: HTTPSConnectionPool(host='xcelenergy.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/xcelenergy/External/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Xcel Energy",
+  "resolved": "auto-detected: type=workday, host=xcelenergy.wd1.myworkdayjobs.com, site=External",
+  "status": "error",
+  "type": "auto -> workday"
+ },
+ {
+  "fetched": 35,
+  "last_ok": "2026-12-19T15:17:00",
+  "matched": 0,
+  "name": "Puget Sound Energy",
+  "status": "ok",
+  "type": "successfactors"
+ },
+ {
+  "error": "UKG AVI1000AMAST/362abf68-95c3-4b17-a39d-76a6efe5ff18: 404 Client Error: Not Found for url: https://recruiting.ultipro.com/AVI1000AMAST/JobBoard/362abf68-95c3-4b17-a39d-76a6efe5ff18/JobBoardView/LoadSearchResults",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Avista",
+  "resolved": "auto-detected: type=ultipro, tenant=AVI1000AMAST, board=362abf68-95c3-4b17-a39d-76a6efe5ff18",
+  "status": "error",
+  "type": "auto -> ultipro"
+ },
+ {
+  "error": "Workday portlandgeneral.wd5.myworkdayjobs.com/pgn: HTTPSConnectionPool(host='portlandgeneral.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/portlandgeneral/pgn/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Portland General Electric",
+  "resolved": "auto-detected: type=workday, host=portlandgeneral.wd5.myworkdayjobs.com, site=pgn",
+  "status": "error",
+  "type": "auto -> workday"
+ },
+ {
+  "fetched": 120,
+  "last_ok": "2026-12-19T15:17:20",
+  "matched": 5,
+  "name": "NV Energy",
+  "resolved": "auto-detected: type=oracle, host=fa-essf-saasfaprod1.fa.ocs.oraclecloud.com, lang=en, site=CX_1",
+  "status": "ok",
+  "type": "auto -> oracle"
+ },
+ {
+  "fetched": 120,
+  "last_ok": "2026-12-19T15:17:27",
+  "matched": 5,
+  "name": "BHE Montana / BHE Renewables",
+  "resolved": "auto-detected: type=oracle, host=fa-essf-saasfaprod1.fa.ocs.oraclecloud.com, lang=en, site=CX_1",
+  "status": "ok",
+  "type": "auto -> oracle"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "NorthWestern Energy",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Black Hills Energy",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Colorado Springs Utilities",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Platte River Power Authority",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "United Power (CO co-op)",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "fetched": 50,
+  "last_ok": "2026-12-19T15:18:44",
+  "matched": 4,
+  "name": "Arizona Public Service (APS)",
+  "status": "ok",
+  "type": "successfactors"
+ },
+ {
+  "fetched": 9,
+  "last_ok": "2026-12-19T15:18:50",
+  "matched": 0,
+  "name": "Salt River Project (SRP)",
+  "status": "ok",
+  "type": "successfactors"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Tucson Electric Power",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "PNM / TXNM Energy",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "El Paso Electric",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "fetched": 15,
+  "last_ok": "2026-12-19T15:19:21",
+  "matched": 1,
+  "name": "Snohomish County PUD",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.snopud.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Chelan County PUD",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "UKG PUB1006PUBL/ab2dad24-7911-4792-a444-fc8e7f128834: 404 Client Error: Not Found for url: https://recruiting.ultipro.com/PUB1006PUBL/JobBoard/ab2dad24-7911-4792-a444-fc8e7f128834/JobBoardView/LoadSearchResults",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Grant County PUD",
+  "resolved": "auto-detected: type=ultipro, tenant=PUB1006PUBL, board=ab2dad24-7911-4792-a444-fc8e7f128834",
+  "status": "error",
+  "type": "auto -> ultipro"
+ },
+ {
+  "fetched": 16,
+  "last_ok": "2026-12-19T15:19:43",
+  "matched": 0,
+  "name": "Seattle City Light",
+  "status": "ok",
+  "type": "governmentjobs"
+ },
+ {
+  "fetched": 19,
+  "last_ok": "2026-12-19T15:19:50",
+  "matched": 0,
+  "name": "Tacoma Public Utilities",
+  "resolved": "auto-detected: type=governmentjobs, agency=tacoma",
+  "status": "ok",
+  "type": "auto -> governmentjobs"
+ },
+ {
+  "fetched": 20,
+  "last_ok": "2026-12-19T15:19:54",
+  "matched": 1,
+  "name": "City of Redding (REU)",
+  "status": "ok",
+  "type": "governmentjobs"
+ },
+ {
+  "fetched": 11,
+  "last_ok": "2026-12-19T15:20:00",
+  "matched": 0,
+  "name": "SMUD (Sacramento)",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.smud.org",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "fetched": 84,
+  "last_ok": "2026-12-19T15:20:11",
+  "matched": 3,
+  "name": "PG&E",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.pge.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "error": "SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referencedate&sortDirection=desc&startrow=0",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Southern California Edison",
+  "resolved": "auto-detected: type=successfactors, base=https://career8.successfactors.com",
+  "status": "error",
+  "type": "auto -> successfactors"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Deseret Power",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "fetched": 24,
+  "last_ok": "2026-12-19T15:20:43",
+  "matched": 0,
+  "name": "Basin Electric",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.basinelectric.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "error": "Workday eversource.wd1.myworkdayjobs.com/ExternalSite: HTTPSConnectionPool(host='eversource.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/eversource/ExternalSite/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Eversource",
+  "status": "error",
+  "type": "workday"
+ },
+ {
+  "fetched": 163,
+  "last_ok": "2026-12-19T15:21:12",
+  "matched": 1,
+  "name": "National Grid (US)",
+  "status": "ok",
+  "type": "successfactors"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Green Mountain Power",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Avangrid (CMP / NYSEG / RG&E / UI)",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Versant Power (Maine)",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Central Hudson",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "fetched": 102,
+  "last_ok": "2026-12-19T15:24:28",
+  "matched": 0,
+  "name": "New York Power Authority",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.nypa.gov",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "fetched": 61,
+  "last_ok": "2026-12-19T15:24:37",
+  "matched": 0,
+  "name": "Con Edison / O&R",
+  "resolved": "auto-detected: type=oracle, host=ejcu.fa.us6.oraclecloud.com, lang=en, site=CX_1033",
+  "status": "ok",
+  "type": "auto -> oracle"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Unitil",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "fetched": 87,
+  "last_ok": "2026-12-19T15:25:06",
+  "matched": 0,
+  "name": "Liberty Utilities",
+  "resolved": "auto-detected: type=successfactors, base=https://jobs.libertyenergyandwater.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "error": "iCIMS careers-pplweb.icims.com: 405 Client Error: Not Allowed for url: https://careers-pplweb.icims.com/jobs/search?ss=1&searchKeyword=operator&in_iframe=1&pr=0",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "PPL Electric",
+  "resolved": "auto-detected: type=icims, host=careers-pplweb.icims.com",
+  "status": "error",
+  "type": "auto -> icims"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "FirstEnergy",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Exelon (PECO / BGE / ComEd / Pepco)",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "Workday aes.wd1.myworkdayjobs.com/AES_US: HTTPSConnectionPool(host='aes.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/aes/AES_US/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "AES (AES Indiana / AES Ohio)",
+  "status": "error",
+  "type": "workday"
+ },
+ {
+  "error": "Workday aep.wd1.myworkdayjobs.com/AEPCareerSite: HTTPSConnectionPool(host='aep.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/aep/AEPCareerSite/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "AEP",
+  "status": "error",
+  "type": "workday"
+ },
+ {
+  "error": "Workday nisource.wd1.myworkdayjobs.com/NiSource: HTTPSConnectionPool(host='nisource.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nisource/NiSource/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "NiSource (NIPSCO)",
+  "status": "error",
+  "type": "workday"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Great River Energy",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Minnesota Power (ALLETE)",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "UKG OTT1000OTTR/4ccffa1c-fd6d-4414-9251-11d4fd5e00a3: 404 Client Error: Not Found for url: https://recruiting.ultipro.com/OTT1000OTTR/JobBoard/4ccffa1c-fd6d-4414-9251-11d4fd5e00a3/JobBoardView/LoadSearchResults",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Otter Tail Power",
+  "resolved": "auto-detected: type=ultipro, tenant=OTT1000OTTR, board=4ccffa1c-fd6d-4414-9251-11d4fd5e00a3",
+  "status": "error",
+  "type": "auto -> ultipro"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Alliant Energy",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "fetched": 37,
+  "last_ok": "2026-12-19T15:30:06",
+  "matched": 0,
+  "name": "WEC Energy Group",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.wecenergygroup.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "fetched": 80,
+  "last_ok": "2026-12-19T15:30:17",
+  "matched": 1,
+  "name": "DTE Energy",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.dteenergy.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "fetched": 25,
+  "last_ok": "2026-12-19T15:30:24",
+  "matched": 0,
+  "name": "Consumers Energy",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.consumersenergy.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "MidAmerican Energy",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Ameren",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Evergy",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "Workday aeci.wd1.myworkdayjobs.com/AECI: HTTPSConnectionPool(host='aeci.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/aeci/AECI/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Associated Electric Cooperative (AECI)",
+  "status": "error",
+  "type": "workday"
+ },
+ {
+  "error": "Workday cityutilities.wd5.myworkdayjobs.com/Careers: HTTPSConnectionPool(host='cityutilities.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cityutilities/Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "City Utilities of Springfield MO",
+  "status": "error",
+  "type": "workday"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "TVA",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "Workday dukeenergy.wd1.myworkdayjobs.com/search: HTTPSConnectionPool(host='dukeenergy.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/dukeenergy/search/jobs (Caused by ResponseError('too many 429 error responses'))",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Duke Energy",
+  "resolved": "auto-detected: type=workday, host=dukeenergy.wd1.myworkdayjobs.com, site=search",
+  "status": "error",
+  "type": "auto -> workday"
+ },
+ {
+  "fetched": 75,
+  "last_ok": "2026-12-19T15:31:33",
+  "matched": 6,
+  "name": "Dominion Energy",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.dominionenergy.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "fetched": 85,
+  "last_ok": "2026-12-19T15:31:42",
+  "matched": 1,
+  "name": "Southern Company",
+  "resolved": "auto-detected: type=oracle, host=emje.fa.us6.oraclecloud.com, lang=en, site=SouthernCompanyJobs",
+  "status": "ok",
+  "type": "auto -> oracle"
+ },
+ {
+  "fetched": 215,
+  "last_ok": "2026-12-19T15:32:05",
+  "matched": 1,
+  "name": "Entergy",
+  "resolved": "auto-detected: type=successfactors, base=https://jobs.entergy.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "error": "UKG ONC1003OEDC/de43ded3-2d19-4562-a2bc-bc2c9b595f44: 404 Client Error: Not Found for url: https://recruiting.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/JobBoardView/LoadSearchResults",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "Oncor",
+  "resolved": "auto-detected: type=ultipro, tenant=ONC1003OEDC, board=de43ded3-2d19-4562-a2bc-bc2c9b595f44",
+  "status": "error",
+  "type": "auto -> ultipro"
+ },
+ {
+  "fetched": 24,
+  "last_ok": "2026-12-19T15:32:16",
+  "matched": 0,
+  "name": "CenterPoint Energy",
+  "resolved": "auto-detected: type=successfactors, base=https://careers.centerpointenergy.com",
+  "status": "ok",
+  "type": "auto -> successfactors"
+ },
+ {
+  "error": "could not find a job board automatically - add the board details by hand",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "LCRA",
+  "status": "unresolved",
+  "type": "auto"
+ },
+ {
+  "error": "USAJOBS_API_KEY / USAJOBS_EMAIL secrets not set",
+  "fetched": 0,
+  "last_ok": "",
+  "matched": 0,
+  "name": "USAJobs (BPA, WAPA, SWPA, SEPA, Army Corps)",
+  "status": "skipped",
+  "type": "usajobs"
+ },
+ {
+  "fetched": 87,
+  "last_ok": "2026-12-19T15:38:30",
+  "matched": 7,
+  "name": "GovernmentJobs.com (city & public utilities)",
+  "status": "ok",
+  "type": "governmentjobs_search"
+ },
+ {
+  "fetched": 0,
+  "last_ok": "2026-12-19T15:38:32",
+  "matched": 0,
+  "name": "careers.electric.coop (NRECA co-op job board)",
+  "status": "ok",
+  "type": "electric_coop"
+ }
+]
