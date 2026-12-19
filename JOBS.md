@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-19T16:47:32 UTC. 81 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-19T20:45:30 UTC. 81 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Nearest ski area | First seen |
 |---|---|---|---|---|---|
@@ -68,12 +68,12 @@ Last run: 2026-12-19T16:47:32 UTC. 81 open jobs, 63 within 3 h of a ski area. Sk
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | Dodge Ridge (CA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
 | ~12.3 h | [ERCOT System Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/ERCOT-System-Operations-Training-Instructor_R2530-1) | ERCOT | Austin, TX | Ski Apache (NM) | 2026-12-19 |
-| ~10.6 h | [Distribution Dispatcher Associate-Distribution Dispatcher Sr.](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Shreveport-LA/Distribution-Dispatcher-Associate-Distribution-Dispatcher-Sr_R21710) | AEP | Shreveport, LA | Hidden Valley (MO) | 2026-12-19 |
 | ~12.3 h | [Senior Grid Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Senior-Grid-Operations-Training-Instructor_R2564-1) | ERCOT | Austin, TX | Ski Apache (NM) | 2026-12-19 |
+| ~12.5 h | [Power System Engineer - Grid Operations Modeling](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Taylor-TX/Power-System-Engineer---Grid-Operations-Modeling_R2580) | ERCOT | Taylor, TX | Ski Apache (NM) | 2026-12-19 |
+| ~10.6 h | [Distribution Dispatcher Associate-Distribution Dispatcher Sr.](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Shreveport-LA/Distribution-Dispatcher-Associate-Distribution-Dispatcher-Sr_R21710) | AEP | Shreveport, LA | Hidden Valley (MO) | 2026-12-19 |
 | ? | [Real-Time Operations Engineer Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-El-Disp-Cont-Ctr/Real-Time-Operations-Engineer-Job-Family_R00944267) | NiSource (NIPSCO) | Hammond IN-El Disp Cont Ctr |  | 2026-12-19 |
 | ~4.0 h | [Power System Operator/Dispatcher](https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/Power-System-Operator-Dispatcher_R26_444-1) | City Utilities of Springfield MO | Springfield, MO | Hidden Valley (MO) | 2026-12-19 |
 | ~3.8 h | [Utility Distribution Operations Manager](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Hobbs-NM-88240/Utility-Distribution-Operations-Manager_JR117878-1) | Xcel Energy | Hobbs, NM, 88240 / Seminole Service Center | Ski Apache (NM) | 2026-12-19 |
-| ~12.5 h | [Power System Engineer - Grid Operations Modeling](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Taylor-TX/Power-System-Engineer---Grid-Operations-Modeling_R2580) | ERCOT | Taylor, TX | Ski Apache (NM) | 2026-12-19 |
 | ~3.1 h | [Expert Power Systems/NERC Regulatory Compliance Specialist - Location Flexible](https://careers.pge.com/job/Oakland-Expert-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396213900/) | PG&E | Oakland, CA, US, 94612 | Dodge Ridge (CA) | 2026-12-19 |
 | ~3.2 h | [Associate System Operator (DESC)/System Operator (DESC)](https://careers.dominionenergy.com/job/CAYCE-Associate-System-Operator-%28DESC%29System-Operator-%28DESC%29-SC-29033/1459696400/) | Dominion Energy | CAYCE, SC, US, 29033 | Sapphire Valley (NC) | 2026-12-19 |
 | ~14.5 h | [SYSTEM OPERATIONS MANAGER](https://www.governmentjobs.com/jobs/153957-1/system-operations-manager) | City of Lake Worth Beach | Lake Worth, FL, FL, US | Sapphire Valley (NC) | 2026-12-19 |
@@ -93,7 +93,11 @@ Last run: 2026-12-19T16:47:32 UTC. 81 open jobs, 63 within 3 h of a ski area. Sk
 | Southwest Power Pool | error | UKG SOU1052SPPI/bc99b5f0-ed6b-436e-b545-2196af0704de: board page showed no openings |
 | Avista | error | UKG AVI1000AMAST/362abf68-95c3-4b17-a39d-76a6efe5ff18: board page showed no openings |
 | Grant County PUD | error | UKG PUB1006PUBL/ab2dad24-7911-4792-a444-fc8e7f128834: board page showed no openings |
+| Seattle City Light | error | governmentjobs seattle: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&keywords |
+| Tacoma Public Utilities | error | governmentjobs tacoma: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&keywords=o |
+| City of Redding (REU) | error | governmentjobs reddingca: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=reddingca&keyw |
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
 | PPL Electric | error | iCIMS careers-pplweb.icims.com: 405 Client Error: Not Allowed for url: https://careers-pplweb.icims.com/jobs/search?ss=1&searchKeyword=operator&in_iframe=1&pr=0 |
 | Otter Tail Power | error | UKG OTT1000OTTR/4ccffa1c-fd6d-4414-9251-11d4fd5e00a3: board page showed no openings |
 | Oncor | error | UKG ONC1003OEDC/de43ded3-2d19-4562-a2bc-bc2c9b595f44: board page showed no openings |
+| GovernmentJobs.com (city & public utilities) | error | governmentjobs search: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=electric+system+operator&page= |
