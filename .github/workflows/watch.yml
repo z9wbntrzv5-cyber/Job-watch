@@ -35,6 +35,9 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Install headless browser (for Workday, UKG and other script-heavy job sites)
+        run: python -m playwright install --with-deps chromium
+
       - name: Check job boards
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
