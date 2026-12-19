@@ -21,7 +21,7 @@
     "ski_miles": 129
    },
    "id": "00f1a7aabbd36347",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Oakland, CA, US, 94612",
    "matched": "\\bnerc\\b",
    "posted": "Dec 19, 2026",
@@ -30,6 +30,44 @@
    "source_name": "PG&E",
    "title": "Expert Power Systems/NERC Regulatory Compliance Specialist - Location Flexible",
    "url": "https://careers.pge.com/job/Oakland-Expert-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396213900/"
+  },
+  "02157cf04ffaa8d8": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.2973,
+    "lon": -71.0745,
+    "nearest_ski": "Blue Hills (MA)",
+    "non_us": false,
+    "place": "Dorchester, MA",
+    "places": [
+     "Dorchester, MA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 31,
+    "ski_friendly": true,
+    "ski_hours": 0.1,
+    "ski_in_range": [
+     "Blue Hills (MA)",
+     "Nashoba Valley (MA)",
+     "Wachusett (MA)",
+     "Yawgoo Valley (RI)",
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)"
+    ],
+    "ski_miles": 6
+   },
+   "id": "02157cf04ffaa8d8",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Dorchester, MA",
+   "matched": "\\bgrid operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R-031606",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Engineer- Grid Operations Technology (Hybrid Schedule)",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031606"
   },
   "0397701a955a4dd8": {
    "active": true,
@@ -52,7 +90,7 @@
     "ski_miles": 135
    },
    "id": "0397701a955a4dd8",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "CAYCE, SC, US, 29033",
    "matched": "\\bsystems? operat",
    "posted": "Dec 17, 2026",
@@ -61,6 +99,44 @@
    "source_name": "Dominion Energy",
    "title": "Associate System Operator (DESC)/System Operator (DESC)",
    "url": "https://careers.dominionenergy.com/job/CAYCE-Associate-System-Operator-%28DESC%29System-Operator-%28DESC%29-SC-29033/1459696400/"
+  },
+  "03d10a2630e47ba9": {
+   "active": true,
+   "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.5296,
+    "lon": -119.8138,
+    "nearest_ski": "Mt. Rose (NV)",
+    "non_us": false,
+    "place": "Reno, NV",
+    "places": [
+     "Reno, NV"
+    ],
+    "remote": false,
+    "ski_count_in_range": 12,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Mt. Rose (NV)",
+     "Diamond Peak (NV)",
+     "Northstar (CA)",
+     "Boreal (CA)",
+     "Sugar Bowl (CA)",
+     "Palisades Tahoe (CA)"
+    ],
+    "ski_miles": 15
+   },
+   "id": "03d10a2630e47ba9",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Reno, NV, United States",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-10-13",
+   "req_id": "10005166",
+   "source": "oracle",
+   "source_name": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "title": "Sr Trainer - System Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166"
   },
   "042dba6c9fe32705": {
    "active": true,
@@ -90,7 +166,7 @@
     "ski_miles": 44
    },
    "id": "042dba6c9fe32705",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Janesville, WI, WI, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-11-16",
@@ -99,6 +175,154 @@
    "source_name": "GovernmentJobs.com (city & public utilities)",
    "title": "Collection System Operator",
    "url": "https://www.governmentjobs.com/jobs/5552035-0/collection-system-operator"
+  },
+  "05655894f1bfc8e7": {
+   "active": true,
+   "employer": "ERCOT",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "nearest_ski": "Ski Apache (NM)",
+    "non_us": false,
+    "place": "Austin, TX",
+    "places": [
+     "Austin, TX"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 12.3,
+    "ski_in_range": [],
+    "ski_miles": 519
+   },
+   "id": "05655894f1bfc8e7",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Austin, TX",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 17 Days Ago",
+   "req_id": "R2530",
+   "source": "workday",
+   "source_name": "ERCOT",
+   "title": "ERCOT System Operations Training Instructor",
+   "url": "https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/ERCOT-System-Operations-Training-Instructor_R2530-1"
+  },
+  "060f515edb8a6d07": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.9956,
+    "lon": -71.4548,
+    "nearest_ski": "Crotched Mountain (NH)",
+    "non_us": false,
+    "place": "Manchester, NH",
+    "places": [
+     "Manchester, NH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 42,
+    "ski_friendly": true,
+    "ski_hours": 0.5,
+    "ski_in_range": [
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)",
+     "Nashoba Valley (MA)",
+     "Gunstock (NH)",
+     "Ragged Mountain (NH)",
+     "Mount Sunapee (NH)"
+    ],
+    "ski_miles": 21
+   },
+   "id": "060f515edb8a6d07",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Manchester, NH",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 26 Days Ago",
+   "req_id": "R-031612",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Associate System Operator",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-System-Operator_R-031612"
+  },
+  "076e3a70dda194a5": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.9956,
+    "lon": -71.4548,
+    "nearest_ski": "Crotched Mountain (NH)",
+    "non_us": false,
+    "place": "Manchester, NH",
+    "places": [
+     "Manchester, NH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 42,
+    "ski_friendly": true,
+    "ski_hours": 0.5,
+    "ski_in_range": [
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)",
+     "Nashoba Valley (MA)",
+     "Gunstock (NH)",
+     "Ragged Mountain (NH)",
+     "Mount Sunapee (NH)"
+    ],
+    "ski_miles": 21
+   },
+   "id": "076e3a70dda194a5",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Manchester, NH",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 3 Days Ago",
+   "req_id": "R-032815",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Associate System Operator",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-System-Operator_R-032815"
+  },
+  "11a07fe8ff6b3158": {
+   "active": true,
+   "employer": "Xcel Energy",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 44.98,
+    "lon": -93.2638,
+    "nearest_ski": "Hyland Hills (MN)",
+    "non_us": false,
+    "place": "Minneapolis, MN",
+    "places": [
+     "Lubbock, TX",
+     "Eau Claire, WI",
+     "Denver, CO",
+     "Minneapolis, MN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 10,
+    "ski_friendly": true,
+    "ski_hours": 0.3,
+    "ski_in_range": [
+     "Hyland Hills (MN)",
+     "Buck Hill (MN)",
+     "Afton Alps (MN)",
+     "Welch Village (MN)",
+     "Trollhaugen (WI)",
+     "Wild Mountain (MN)"
+    ],
+    "ski_miles": 12
+   },
+   "id": "11a07fe8ff6b3158",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Lubbock, TX, 79407 | Eau Claire, WI, 54702 | Denver, CO, 80223 | Minneapolis, MN, 55418",
+   "matched": "\\bgrid operat",
+   "posted": "Posted 9 Days Ago",
+   "req_id": "JR117793",
+   "source": "workday",
+   "source_name": "Xcel Energy",
+   "title": "Grid Operations Engineer - Electric Distribution (Entry, Staff, Senior, Principal)",
+   "url": "https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Lubbock-TX-79407/Grid-Operations-Engineer---Electric-Distribution--Entry--Staff--Senior--Principal-_JR117793-1"
   },
   "132aaffd8dd1de55": {
    "active": true,
@@ -121,7 +345,7 @@
     "ski_miles": 612
    },
    "id": "132aaffd8dd1de55",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Lake Worth, FL, FL, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-11-24",
@@ -165,6 +389,178 @@
    "title": "System Operations Technician",
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005851"
   },
+  "1cfff38214bc1316": {
+   "active": true,
+   "employer": "MISO",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.9784,
+    "lon": -86.118,
+    "nearest_ski": "Perfect North (IN)",
+    "non_us": false,
+    "place": "Carmel, IN",
+    "places": [
+     "Carmel, IN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Perfect North (IN)",
+     "Paoli Peaks (IN)"
+    ],
+    "ski_miles": 87
+   },
+   "id": "1cfff38214bc1316",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Carmel, IN",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-10-22",
+   "req_id": "SENIO002843",
+   "source": "ultipro",
+   "source_name": "MISO",
+   "title": "Senior Reliability Coordinator - NERC Certified System Operator (NCSO)",
+   "url": "https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=d82467e0-20ed-4747-9979-10ab42395c43"
+  },
+  "1dce94f5bd9feeeb": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.2973,
+    "lon": -71.0745,
+    "nearest_ski": "Blue Hills (MA)",
+    "non_us": false,
+    "place": "Dorchester, MA",
+    "places": [
+     "Dorchester, MA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 31,
+    "ski_friendly": true,
+    "ski_hours": 0.1,
+    "ski_in_range": [
+     "Blue Hills (MA)",
+     "Nashoba Valley (MA)",
+     "Wachusett (MA)",
+     "Yawgoo Valley (RI)",
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)"
+    ],
+    "ski_miles": 6
+   },
+   "id": "1dce94f5bd9feeeb",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Dorchester, MA",
+   "matched": "\\bgrid operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R-031625",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Senior Engineer- Grid Operations Technology (Hybrid Schedule)",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Senior-Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031625"
+  },
+  "1e7f27704cd84b85": {
+   "active": true,
+   "employer": "AES (AES Indiana / AES Ohio)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.7589,
+    "lon": -84.1916,
+    "nearest_ski": "Mad River Mountain (OH)",
+    "non_us": false,
+    "place": "Dayton, OH",
+    "places": [
+     "Dayton, OH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 3,
+    "ski_friendly": true,
+    "ski_hours": 1.1,
+    "ski_in_range": [
+     "Mad River Mountain (OH)",
+     "Perfect North (IN)",
+     "Snow Trails (OH)"
+    ],
+    "ski_miles": 47
+   },
+   "id": "1e7f27704cd84b85",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "US, Dayton, OH",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "Posted 8 Days Ago",
+   "req_id": "R1065733",
+   "source": "workday",
+   "source_name": "AES (AES Indiana / AES Ohio)",
+   "title": "Distribution Operator",
+   "url": "https://aes.wd1.myworkdayjobs.com/en-US/AES_US/job/US-Dayton-OH/Distribution-Operator_R1065733-1"
+  },
+  "1ebe04eed2e4ac65": {
+   "active": true,
+   "employer": "AEP",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 32.5251,
+    "lon": -93.7502,
+    "nearest_ski": "Hidden Valley (MO)",
+    "non_us": false,
+    "place": "Shreveport, LA",
+    "places": [
+     "Shreveport, LA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 10.6,
+    "ski_in_range": [],
+    "ski_miles": 449
+   },
+   "id": "1ebe04eed2e4ac65",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Shreveport, LA",
+   "matched": "\\b(power|system|transmission|distribution|generation|electric|energy|load) dispatch",
+   "posted": "Posted 12 Days Ago",
+   "req_id": "R21710",
+   "source": "workday",
+   "source_name": "AEP",
+   "title": "Distribution Dispatcher Associate-Distribution Dispatcher Sr.",
+   "url": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Shreveport-LA/Distribution-Dispatcher-Associate-Distribution-Dispatcher-Sr_R21710"
+  },
+  "242807b99e8c5540": {
+   "active": true,
+   "employer": "MISO",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.9784,
+    "lon": -86.118,
+    "nearest_ski": "Perfect North (IN)",
+    "non_us": false,
+    "place": "Carmel, IN",
+    "places": [
+     "Carmel, IN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Perfect North (IN)",
+     "Paoli Peaks (IN)"
+    ],
+    "ski_miles": 87
+   },
+   "id": "242807b99e8c5540",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Carmel, IN",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-10-22",
+   "req_id": "RELIA002842",
+   "source": "ultipro",
+   "source_name": "MISO",
+   "title": "Reliability Coordinator - NERC Certified System Operator (NCSO)",
+   "url": "https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=043b3042-5b11-4340-aa41-8d93148def3b"
+  },
   "267990c25734ac59": {
    "active": true,
    "employer": "Sitka, City and Borough of (AK)",
@@ -188,7 +584,7 @@
     "ski_miles": 89
    },
    "id": "267990c25734ac59",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Sitka, AK, AK, US",
    "matched": "\\b(power|system|transmission|distribution|generation|electric|energy|load) dispatch",
    "posted": "2026-11-25",
@@ -226,7 +622,7 @@
     "ski_miles": 11
    },
    "id": "27dd0e2d525c576b",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "VINEYARD, UT, US, 84042",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "Dec 9, 2026",
@@ -235,6 +631,73 @@
    "source_name": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
    "title": "Control Room Operator",
    "url": "https://careers.pacificorp.com/job/VINEYARD-Control-Room-Operator-UT-84042/1457039000/"
+  },
+  "2cce586b2c98fa5c": {
+   "active": true,
+   "employer": "Ppm Technical Services, Inc",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.2249,
+    "lon": -121.7817,
+    "nearest_ski": "Mt. Ashland (OR)",
+    "non_us": false,
+    "place": "Klamath Falls, OR",
+    "places": [
+     "Klamath Falls, OR"
+    ],
+    "remote": false,
+    "ski_count_in_range": 4,
+    "ski_friendly": true,
+    "ski_hours": 1.2,
+    "ski_in_range": [
+     "Mt. Ashland (OR)",
+     "Mt. Shasta Ski Park (CA)",
+     "Willamette Pass (OR)",
+     "Mt. Bachelor (OR)"
+    ],
+    "ski_miles": 49
+   },
+   "id": "2cce586b2c98fa5c",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Klamath Falls, OR",
+   "matched": "\\bcontrol (center|centre|room) operat",
+   "posted": "Wed, 30 Sep 2026",
+   "req_id": "https://getintoenergy.jobs/1A547FBC4A894F069744BAABE8FE65B825",
+   "source": "directemployers_rss",
+   "source_name": "Get Into Energy (energy-industry job feed; covers Avangrid, Black Hills, GRE, DTE and many more)",
+   "title": "Senior Control Room Operator - Operations Plant Technician",
+   "url": "https://getintoenergy.jobs/1A547FBC4A894F069744BAABE8FE65B825"
+  },
+  "2e21a7b8c7f8118f": {
+   "active": true,
+   "employer": "ERCOT",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 30.2672,
+    "lon": -97.7431,
+    "nearest_ski": "Ski Apache (NM)",
+    "non_us": false,
+    "place": "Austin, TX",
+    "places": [
+     "Austin, TX"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 12.3,
+    "ski_in_range": [],
+    "ski_miles": 519
+   },
+   "id": "2e21a7b8c7f8118f",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Austin, TX",
+   "matched": "\\bgrid operat",
+   "posted": "Posted 16 Days Ago",
+   "req_id": "R2564",
+   "source": "workday",
+   "source_name": "ERCOT",
+   "title": "Senior Grid Operations Training Instructor",
+   "url": "https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Senior-Grid-Operations-Training-Instructor_R2564-1"
   },
   "319a61cb5afe8306": {
    "active": true,
@@ -270,6 +733,26 @@
    "title": "System Operations Technician",
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005851"
   },
+  "4883e5b4353ae1a3": {
+   "active": true,
+   "employer": "NiSource (NIPSCO)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "non_us": false,
+    "places": [],
+    "remote": false
+   },
+   "id": "4883e5b4353ae1a3",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Hammond IN-El Disp Cont Ctr",
+   "matched": "\\breal[- ]time (operator|desk|operations)",
+   "posted": "Posted 2 Days Ago",
+   "req_id": "R00944267",
+   "source": "workday",
+   "source_name": "NiSource (NIPSCO)",
+   "title": "Real-Time Operations Engineer Job Family",
+   "url": "https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-El-Disp-Cont-Ctr/Real-Time-Operations-Engineer-Job-Family_R00944267"
+  },
   "48c38bd5a484e99e": {
    "active": true,
    "employer": "Arizona Public Service (APS)",
@@ -293,7 +776,7 @@
     "ski_miles": 102
    },
    "id": "48c38bd5a484e99e",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\btransmission (system )?operat",
    "posted": "Dec 14, 2026",
@@ -302,6 +785,116 @@
    "source_name": "Arizona Public Service (APS)",
    "title": "ECC Transmission Operator Trainee",
    "url": "https://careers.aps.com/job/PHOENIX-ECC-Transmission-Operator-Trainee-AZ-85021-1808/1411543200/"
+  },
+  "4d0bc71e7257430d": {
+   "active": true,
+   "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 41.6267,
+    "lon": -93.7122,
+    "nearest_ski": "Seven Oaks (IA)",
+    "non_us": false,
+    "place": "Urbandale, IA",
+    "places": [
+     "Urbandale, IA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Seven Oaks (IA)",
+     "Mt. Crescent (IA)"
+    ],
+    "ski_miles": 30
+   },
+   "id": "4d0bc71e7257430d",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Urbandale, IA, United States",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-11-30",
+   "req_id": "10005851",
+   "source": "oracle",
+   "source_name": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "title": "System Operations Technician",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005851"
+  },
+  "4e7c63d23b4ecb7f": {
+   "active": true,
+   "employer": "Xcel Energy",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 44.98,
+    "lon": -93.2638,
+    "nearest_ski": "Hyland Hills (MN)",
+    "non_us": false,
+    "place": "Minneapolis, MN",
+    "places": [
+     "Minneapolis, MN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 10,
+    "ski_friendly": true,
+    "ski_hours": 0.3,
+    "ski_in_range": [
+     "Hyland Hills (MN)",
+     "Buck Hill (MN)",
+     "Afton Alps (MN)",
+     "Welch Village (MN)",
+     "Trollhaugen (WI)",
+     "Wild Mountain (MN)"
+    ],
+    "ski_miles": 12
+   },
+   "id": "4e7c63d23b4ecb7f",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Minneapolis, MN, 55418",
+   "matched": "\\btransmission (system )?operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "JR117432",
+   "source": "workday",
+   "source_name": "Xcel Energy",
+   "title": "Transmission Operations Planning Engineer (Entry, Staff, Senior, Principal)",
+   "url": "https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Minneapolis-MN-55418/Transmission-Operations-Planning-Engineer--Entry--Staff--Senior--Principal-_JR117432-2"
+  },
+  "5566b45d2a991533": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.2973,
+    "lon": -71.0745,
+    "nearest_ski": "Blue Hills (MA)",
+    "non_us": false,
+    "place": "Dorchester, MA",
+    "places": [
+     "Dorchester, MA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 31,
+    "ski_friendly": true,
+    "ski_hours": 0.1,
+    "ski_in_range": [
+     "Blue Hills (MA)",
+     "Nashoba Valley (MA)",
+     "Wachusett (MA)",
+     "Yawgoo Valley (RI)",
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)"
+    ],
+    "ski_miles": 6
+   },
+   "id": "5566b45d2a991533",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Dorchester, MA",
+   "matched": "\\bshift supervisor\\b.*\\b(grid|system|control|operations)",
+   "posted": "Posted 12 Days Ago",
+   "req_id": "R-032364",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Shift Supervisor, Electric Field Operations",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Shift-Supervisor--Electric-Field-Operations_R-032364"
   },
   "5b1834beb7293e94": {
    "active": true,
@@ -324,7 +917,7 @@
     "ski_miles": 137
    },
    "id": "5b1834beb7293e94",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "San Mateo, CA, CA, US",
    "matched": "\\boperator[- ]in[- ]training",
    "posted": "2026-12-09",
@@ -427,7 +1020,7 @@
     "ski_miles": 238
    },
    "id": "65bbb30cf2480be9",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Birmingham, AL, United States",
    "matched": "\\bgrid operat",
    "posted": "2026-12-14",
@@ -436,6 +1029,113 @@
    "source_name": "Southern Company",
    "title": "Research Engineer \u2013 Grid Operations",
    "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/23177"
+  },
+  "668f8a4b164eb5cc": {
+   "active": true,
+   "employer": "MISO",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.9784,
+    "lon": -86.118,
+    "nearest_ski": "Perfect North (IN)",
+    "non_us": false,
+    "place": "Carmel, IN",
+    "places": [
+     "Carmel, IN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Perfect North (IN)",
+     "Paoli Peaks (IN)"
+    ],
+    "ski_miles": 87
+   },
+   "id": "668f8a4b164eb5cc",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Carmel, IN",
+   "matched": "\\bday[- ]ahead (balancing )?operator",
+   "posted": "2026-12-03",
+   "req_id": "SENIO002891",
+   "source": "ultipro",
+   "source_name": "MISO",
+   "title": "Senior Day Ahead Operator",
+   "url": "https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=7430d8df-d944-447a-9058-c2bbe0d315bc"
+  },
+  "6d8477389dd35260": {
+   "active": true,
+   "employer": "AEP",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 40.0192,
+    "lon": -82.8793,
+    "nearest_ski": "Mad River Mountain (OH)",
+    "non_us": false,
+    "place": "Gahanna, OH",
+    "places": [
+     "Gahanna, OH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 5,
+    "ski_friendly": true,
+    "ski_hours": 1.1,
+    "ski_in_range": [
+     "Mad River Mountain (OH)",
+     "Snow Trails (OH)",
+     "Boston Mills (OH)",
+     "Oglebay (WV)",
+     "Perfect North (IN)"
+    ],
+    "ski_miles": 48
+   },
+   "id": "6d8477389dd35260",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Gahanna, OH",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 15 Days Ago",
+   "req_id": "R21467",
+   "source": "workday",
+   "source_name": "AEP",
+   "title": "Electric System Operator",
+   "url": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Gahanna-OH/Electric-System-Operator_R21467-1"
+  },
+  "701f11877db61fcc": {
+   "active": true,
+   "employer": "AEP",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 40.0812,
+    "lon": -82.8088,
+    "nearest_ski": "Snow Trails (OH)",
+    "non_us": false,
+    "place": "New Albany, OH",
+    "places": [
+     "New Albany, OH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 4,
+    "ski_friendly": true,
+    "ski_hours": 1.1,
+    "ski_in_range": [
+     "Snow Trails (OH)",
+     "Mad River Mountain (OH)",
+     "Boston Mills (OH)",
+     "Oglebay (WV)"
+    ],
+    "ski_miles": 45
+   },
+   "id": "701f11877db61fcc",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "New Albany, OH",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 4 Days Ago",
+   "req_id": "R20995",
+   "source": "workday",
+   "source_name": "AEP",
+   "title": "Distribution System Operations Real-Time Reliability Coordinator",
+   "url": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/Coordinator_R20995"
   },
   "74559ee657538dee": {
    "active": true,
@@ -470,6 +1170,39 @@
    "title": "Manager, Transmission & Distribution Operations",
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004373"
   },
+  "748a66124a950e57": {
+   "active": true,
+   "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 36.175,
+    "lon": -115.1372,
+    "nearest_ski": "Lee Canyon (NV)",
+    "non_us": false,
+    "place": "Las Vegas, NV",
+    "places": [
+     "Las Vegas, NV"
+    ],
+    "remote": false,
+    "ski_count_in_range": 1,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Lee Canyon (NV)"
+    ],
+    "ski_miles": 32
+   },
+   "id": "748a66124a950e57",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Las Vegas, NV, United States",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "2026-11-10",
+   "req_id": "10004373",
+   "source": "oracle",
+   "source_name": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "title": "Manager, Transmission & Distribution Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004373"
+  },
   "75d2c8d2966b53ef": {
    "active": true,
    "employer": "Wallingford, Town of (CT)",
@@ -480,7 +1213,7 @@
     "remote": false
    },
    "id": "75d2c8d2966b53ef",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Wallingford, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-12-15",
@@ -513,7 +1246,7 @@
     "ski_miles": 102
    },
    "id": "80a5efc15efe3062",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\btransmission (system )?operat",
    "posted": "Dec 17, 2026",
@@ -556,6 +1289,156 @@
    "title": "Manager, Transmission & Distribution Operations",
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004373"
   },
+  "855b192282ca8874": {
+   "active": true,
+   "employer": "AES (AES Indiana / AES Ohio)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 40.7608,
+    "lon": -111.8911,
+    "nearest_ski": "Snowbird (UT)",
+    "non_us": false,
+    "place": "Salt Lake City, UT",
+    "places": [
+     "Indianapolis, IN",
+     "Dayton, OH",
+     "Arlington, VA",
+     "Salt Lake City, UT",
+     "Louisville, CO"
+    ],
+    "remote": false,
+    "ski_count_in_range": 12,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Snowbird (UT)",
+     "Alta (UT)",
+     "Solitude (UT)",
+     "Brighton (UT)",
+     "Park City (UT)",
+     "Deer Valley (UT)"
+    ],
+    "ski_miles": 17
+   },
+   "id": "855b192282ca8874",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "US, Indianapolis, IN | US, Dayton, OH | US, Arlington, VA | US, Salt Lake City, UT | US, Louisville, CO",
+   "matched": "\\bnerc\\b",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R1063478",
+   "source": "workday",
+   "source_name": "AES (AES Indiana / AES Ohio)",
+   "title": "NERC Operations Sr Analyst, Central",
+   "url": "https://aes.wd1.myworkdayjobs.com/en-US/AES_US/job/US-Indianapolis-IN/NERC-Operations-Sr-Analyst--Central_R1063478-1"
+  },
+  "87803311146f8dfb": {
+   "active": true,
+   "employer": "AEP",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 40.0812,
+    "lon": -82.8088,
+    "nearest_ski": "Snow Trails (OH)",
+    "non_us": false,
+    "place": "New Albany, OH",
+    "places": [
+     "New Albany, OH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 4,
+    "ski_friendly": true,
+    "ski_hours": 1.1,
+    "ski_in_range": [
+     "Snow Trails (OH)",
+     "Mad River Mountain (OH)",
+     "Boston Mills (OH)",
+     "Oglebay (WV)"
+    ],
+    "ski_miles": 45
+   },
+   "id": "87803311146f8dfb",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "New Albany, OH",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 8 Days Ago",
+   "req_id": "R19434",
+   "source": "workday",
+   "source_name": "AEP",
+   "title": "Energy Delivery System Operator Assc/ System operator/ Sytem operator Sr",
+   "url": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/Eng-Del-System-Operator-Assc_R19434-1"
+  },
+  "8b271f402a6c3c5b": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 41.8526,
+    "lon": -72.6437,
+    "nearest_ski": "Ski Sundown (CT)",
+    "non_us": false,
+    "place": "Windsor, CT",
+    "places": [
+     "Windsor, CT"
+    ],
+    "remote": false,
+    "ski_count_in_range": 33,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Ski Sundown (CT)",
+     "Mount Southington (CT)",
+     "Powder Ridge (CT)",
+     "Mohawk Mountain (CT)",
+     "Butternut (MA)",
+     "Catamount (NY)"
+    ],
+    "ski_miles": 16
+   },
+   "id": "8b271f402a6c3c5b",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Windsor, CT",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R-031095",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Distribution System Operator",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-031095-1"
+  },
+  "8b931e0ace0d1807": {
+   "active": true,
+   "employer": "MISO",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.9784,
+    "lon": -86.118,
+    "nearest_ski": "Perfect North (IN)",
+    "non_us": false,
+    "place": "Carmel, IN",
+    "places": [
+     "Carmel, IN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Perfect North (IN)",
+     "Paoli Peaks (IN)"
+    ],
+    "ski_miles": 87
+   },
+   "id": "8b931e0ace0d1807",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Carmel, IN",
+   "matched": "grid-only employer: \\boperator\\b",
+   "posted": "2026-12-14",
+   "req_id": "OPERA002829",
+   "source": "ultipro",
+   "source_name": "MISO",
+   "title": "Operator Readiness Advisor",
+   "url": "https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=5386dbd3-76dc-4ee4-8980-1f8291398db2"
+  },
   "8e48207382c515bc": {
    "active": true,
    "employer": "Arizona Public Service (APS)",
@@ -579,7 +1462,7 @@
     "ski_miles": 102
    },
    "id": "8e48207382c515bc",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\bsystems? operat",
    "posted": "Dec 7, 2026",
@@ -614,7 +1497,7 @@
     "ski_miles": 85
    },
    "id": "8e9d95a9ed8ba644",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "RICHMOND, VA, US, 23227",
    "matched": "\\bsystems? operat",
    "posted": "Nov 26, 2026",
@@ -652,7 +1535,7 @@
     "ski_miles": 89
    },
    "id": "8f9fa56efa306423",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Woodland, CA, US",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "",
@@ -690,7 +1573,7 @@
     "ski_miles": 53
    },
    "id": "9126dbb0d820fadd",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Everett, WA, US",
    "matched": "\\bsystems? operat",
    "posted": "Nov 24, 2026",
@@ -699,6 +1582,71 @@
    "source_name": "Snohomish County PUD",
    "title": "System Operator I or II (2)",
    "url": "https://careers.snopud.com/job/Everett-System-Operator-I-or-II-%282%29-WA-98201/1453276600/"
+  },
+  "933a64c6e7a76da5": {
+   "active": true,
+   "employer": "City Utilities of Springfield MO",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 37.2153,
+    "lon": -93.2982,
+    "nearest_ski": "Hidden Valley (MO)",
+    "non_us": false,
+    "place": "Springfield, MO",
+    "places": [
+     "Springfield, MO"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 4.0,
+    "ski_in_range": [],
+    "ski_miles": 169
+   },
+   "id": "933a64c6e7a76da5",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Springfield, MO",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R26_444",
+   "source": "workday",
+   "source_name": "City Utilities of Springfield MO",
+   "title": "Power System Operator/Dispatcher",
+   "url": "https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/Power-System-Operator-Dispatcher_R26_444-1"
+  },
+  "9a300ab0e722adbe": {
+   "active": true,
+   "employer": "MISO",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.9784,
+    "lon": -86.118,
+    "nearest_ski": "Perfect North (IN)",
+    "non_us": false,
+    "place": "Carmel, IN",
+    "places": [
+     "Carmel, IN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Perfect North (IN)",
+     "Paoli Peaks (IN)"
+    ],
+    "ski_miles": 87
+   },
+   "id": "9a300ab0e722adbe",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Carmel, IN",
+   "matched": "\\breliability (coordinator|operator)",
+   "posted": "2026-11-10",
+   "req_id": "SENIO002869",
+   "source": "ultipro",
+   "source_name": "MISO",
+   "title": "Senior/Principal Reliability Coordinator Operator Training Liaison",
+   "url": "https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=d690574f-e7b1-4d10-a3ec-9139bfcf1bc8"
   },
   "9b932e5a415b8555": {
    "active": true,
@@ -726,7 +1674,7 @@
     "ski_miles": 19
    },
    "id": "9b932e5a415b8555",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Novi, MI, United States",
    "matched": "grid-only employer: \\boperator\\b",
    "posted": "2026-12-18",
@@ -735,6 +1683,84 @@
    "source_name": "ITC Holdings",
    "title": "Security Command Operator",
    "url": "https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ITCHOLDINGS/job/501252"
+  },
+  "a07a636261e6006f": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.214,
+    "lon": -71.2245,
+    "nearest_ski": "Blue Hills (MA)",
+    "non_us": false,
+    "place": "Westwood, MA",
+    "places": [
+     "Manchester, NH",
+     "Westwood, MA",
+     "Berlin, CT"
+    ],
+    "remote": false,
+    "ski_count_in_range": 26,
+    "ski_friendly": true,
+    "ski_hours": 0.1,
+    "ski_in_range": [
+     "Blue Hills (MA)",
+     "Nashoba Valley (MA)",
+     "Wachusett (MA)",
+     "Yawgoo Valley (RI)",
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)"
+    ],
+    "ski_miles": 6
+   },
+   "id": "a07a636261e6006f",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Manchester, NH | Westwood, MA | Berlin, CT",
+   "matched": "\\bgrid operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R-032112",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Engineer, Grid Operations Technology (Hybrid)",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Engineer--Grid-Operations-Technology--Hybrid-_R-032112"
+  },
+  "a1de9422477fa5d0": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.9956,
+    "lon": -71.4548,
+    "nearest_ski": "Crotched Mountain (NH)",
+    "non_us": false,
+    "place": "Manchester, NH",
+    "places": [
+     "Manchester, NH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 42,
+    "ski_friendly": true,
+    "ski_hours": 0.5,
+    "ski_in_range": [
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)",
+     "Nashoba Valley (MA)",
+     "Gunstock (NH)",
+     "Ragged Mountain (NH)",
+     "Mount Sunapee (NH)"
+    ],
+    "ski_miles": 21
+   },
+   "id": "a1de9422477fa5d0",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Manchester, NH",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 25 Days Ago",
+   "req_id": "R-029059",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Supervisor, NH System Operations",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Supervisor--NH-System-Operations_R-029059"
   },
   "a34c7c7c8ea56e7f": {
    "active": true,
@@ -757,7 +1783,7 @@
     "ski_miles": 135
    },
    "id": "a34c7c7c8ea56e7f",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "CAYCE, SC, US, 29033",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Dec 1, 2026",
@@ -795,7 +1821,7 @@
     "ski_miles": 17
    },
    "id": "a6b19af8159bdf6f",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "SALT LAKE CITY, UT, US, 84116",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "Nov 27, 2026",
@@ -804,6 +1830,44 @@
    "source_name": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
    "title": "Control Room Operator - Multi Unit",
    "url": "https://careers.pacificorp.com/job/SALT-LAKE-CITY-Control-Room-Operator-Multi-Unit-UT-84116/1444974600/"
+  },
+  "ad5907c28548445b": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.9956,
+    "lon": -71.4548,
+    "nearest_ski": "Crotched Mountain (NH)",
+    "non_us": false,
+    "place": "Manchester, NH",
+    "places": [
+     "Manchester, NH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 42,
+    "ski_friendly": true,
+    "ski_hours": 0.5,
+    "ski_in_range": [
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)",
+     "Nashoba Valley (MA)",
+     "Gunstock (NH)",
+     "Ragged Mountain (NH)",
+     "Mount Sunapee (NH)"
+    ],
+    "ski_miles": 21
+   },
+   "id": "ad5907c28548445b",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Manchester, NH",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R-031594",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Associate Distribution System Operator",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-Distribution-System-Operator_R-031594"
   },
   "ad6e03d3e96c0384": {
    "active": true,
@@ -828,7 +1892,7 @@
     "ski_miles": 126
    },
    "id": "ad6e03d3e96c0384",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "El Centro, CA (System Operations Center), CA, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-10-30",
@@ -863,7 +1927,7 @@
     "ski_miles": 85
    },
    "id": "b1de8ee84fc231cb",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "RICHMOND, VA, US, 23219",
    "matched": "\\boutage coordinat",
    "posted": "Dec 17, 2026",
@@ -910,6 +1974,40 @@
    "source_name": "NV Energy",
    "title": "Sr Trainer - System Operations",
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166"
+  },
+  "bb07fe0cf118ba44": {
+   "active": true,
+   "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 41.6267,
+    "lon": -93.7122,
+    "nearest_ski": "Seven Oaks (IA)",
+    "non_us": false,
+    "place": "Urbandale, IA",
+    "places": [
+     "Urbandale, IA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Seven Oaks (IA)",
+     "Mt. Crescent (IA)"
+    ],
+    "ski_miles": 30
+   },
+   "id": "bb07fe0cf118ba44",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Urbandale, IA, United States",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "2026-11-19",
+   "req_id": "10006104",
+   "source": "oracle",
+   "source_name": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "title": "Assoc/Distribution Operator",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104"
   },
   "bdd943b8804efbc2": {
    "active": true,
@@ -973,7 +2071,7 @@
     "ski_miles": 24
    },
    "id": "c33deee43e15cd6e",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Rensselaer, New York, United States",
    "matched": "\\bsystems? operat",
    "posted": "2026-12-10",
@@ -1008,7 +2106,7 @@
     "ski_miles": 85
    },
    "id": "c4bff13fe39e523e",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "RICHMOND, VA, US, 23219",
    "matched": "\\bnerc\\b",
    "posted": "Dec 9, 2026",
@@ -1045,7 +2143,7 @@
     "ski_miles": 113
    },
    "id": "c518bb5cd8802a8a",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Concord, CA, US, 94518",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Dec 16, 2026",
@@ -1078,7 +2176,7 @@
     "ski_miles": 102
    },
    "id": "c658ee8e29862072",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Dec 18, 2026",
@@ -1087,6 +2185,75 @@
    "source_name": "Arizona Public Service (APS)",
    "title": "Engineer II - Distribution Operations Engineering",
    "url": "https://careers.aps.com/job/PHOENIX-Engineer-II-Distribution-Operations-Engineering-AZ-85021-1808/1452069300/"
+  },
+  "c94e0edad063ee4e": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 41.8526,
+    "lon": -72.6437,
+    "nearest_ski": "Ski Sundown (CT)",
+    "non_us": false,
+    "place": "Windsor, CT",
+    "places": [
+     "Windsor, CT"
+    ],
+    "remote": false,
+    "ski_count_in_range": 33,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Ski Sundown (CT)",
+     "Mount Southington (CT)",
+     "Powder Ridge (CT)",
+     "Mohawk Mountain (CT)",
+     "Butternut (MA)",
+     "Catamount (NY)"
+    ],
+    "ski_miles": 16
+   },
+   "id": "c94e0edad063ee4e",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Windsor, CT",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 5 Days Ago",
+   "req_id": "R-032812",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Supervisor, System Operations Center",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Supervisor--System-Operations-Center_R-032812"
+  },
+  "ce2f7b50bb57e389": {
+   "active": true,
+   "employer": "Xcel Energy",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 32.7026,
+    "lon": -103.136,
+    "nearest_ski": "Ski Apache (NM)",
+    "non_us": false,
+    "place": "Hobbs, NM",
+    "places": [
+     "Hobbs, NM"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 3.8,
+    "ski_in_range": [],
+    "ski_miles": 161
+   },
+   "id": "ce2f7b50bb57e389",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Hobbs, NM, 88240 | Seminole Service Center",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "Posted 16 Days Ago",
+   "req_id": "JR117878",
+   "source": "workday",
+   "source_name": "Xcel Energy",
+   "title": "Utility Distribution Operations Manager",
+   "url": "https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Hobbs-NM-88240/Utility-Distribution-Operations-Manager_JR117878-1"
   },
   "d028aba39712b4c1": {
    "active": true,
@@ -1109,7 +2276,7 @@
     "ski_miles": 559
    },
    "id": "d028aba39712b4c1",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Baton Rouge, Louisiana, United States",
    "matched": "\\bdistribution (system )?operat",
    "posted": "",
@@ -1131,7 +2298,7 @@
     "remote": false
    },
    "id": "d186a15eedc00690",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "This position is located in Northboro, MA",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "",
@@ -1140,6 +2307,44 @@
    "source_name": "National Grid (US)",
    "title": "Security Control Center Operator",
    "url": "https://jobs-ats.nationalgrid.com/job/Northboro-Security-Control-Center-Operator-MA-01532/1459346700/"
+  },
+  "d3b195af0c80d7c8": {
+   "active": true,
+   "employer": "Eversource",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 42.9956,
+    "lon": -71.4548,
+    "nearest_ski": "Crotched Mountain (NH)",
+    "non_us": false,
+    "place": "Manchester, NH",
+    "places": [
+     "Manchester, NH"
+    ],
+    "remote": false,
+    "ski_count_in_range": 42,
+    "ski_friendly": true,
+    "ski_hours": 0.5,
+    "ski_in_range": [
+     "Crotched Mountain (NH)",
+     "Pats Peak (NH)",
+     "Nashoba Valley (MA)",
+     "Gunstock (NH)",
+     "Ragged Mountain (NH)",
+     "Mount Sunapee (NH)"
+    ],
+    "ski_miles": 21
+   },
+   "id": "d3b195af0c80d7c8",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Manchester, NH",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R-031676",
+   "source": "workday",
+   "source_name": "Eversource",
+   "title": "Senior Distribution System Operator",
+   "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Senior-Distribution-System-Operator_R-031676"
   },
   "e5f2acbd428b91ca": {
    "active": true,
@@ -1200,7 +2405,7 @@
     "ski_miles": 129
    },
    "id": "ea05106f7138f84c",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Oakland, CA, US, 94612",
    "matched": "\\bnerc\\b",
    "posted": "Dec 12, 2026",
@@ -1209,6 +2414,48 @@
    "source_name": "PG&E",
    "title": "Senior Power Systems/NERC Regulatory Compliance Specialist - Location Flexible",
    "url": "https://careers.pge.com/job/Oakland-Senior-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396214300/"
+  },
+  "ec990f9a3a4d4e27": {
+   "active": true,
+   "employer": "AES (AES Indiana / AES Ohio)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 40.7608,
+    "lon": -111.8911,
+    "nearest_ski": "Snowbird (UT)",
+    "non_us": false,
+    "place": "Salt Lake City, UT",
+    "places": [
+     "Indianapolis, IN",
+     "Dayton, OH",
+     "Arlington, VA",
+     "Salt Lake City, UT",
+     "Louisville, CO"
+    ],
+    "remote": false,
+    "ski_count_in_range": 12,
+    "ski_friendly": true,
+    "ski_hours": 0.4,
+    "ski_in_range": [
+     "Snowbird (UT)",
+     "Alta (UT)",
+     "Solitude (UT)",
+     "Brighton (UT)",
+     "Park City (UT)",
+     "Deer Valley (UT)"
+    ],
+    "ski_miles": 17
+   },
+   "id": "ec990f9a3a4d4e27",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "US, Indianapolis, IN | US, Dayton, OH | US, Arlington, VA | US, Salt Lake City, UT | US, Louisville, CO",
+   "matched": "\\bnerc\\b",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "R1063477",
+   "source": "workday",
+   "source_name": "AES (AES Indiana / AES Ohio)",
+   "title": "NERC Operations Sr Analyst, East",
+   "url": "https://aes.wd1.myworkdayjobs.com/en-US/AES_US/job/US-Indianapolis-IN/NERC-Operations-Sr-Analyst--East_R1063477"
   },
   "ef91b417f5fec5a2": {
    "active": true,
@@ -1234,7 +2481,7 @@
     "ski_miles": 52
    },
    "id": "ef91b417f5fec5a2",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Redding, CA, CA, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-04-03",
@@ -1243,6 +2490,185 @@
    "source_name": "City of Redding (REU)",
    "title": "Electric Utility Senior System Operator - Transmission and Distribution (NERC Certification Rate)",
    "url": "https://www.governmentjobs.com/careers/reddingca/jobs/5296423/electric-utility-senior-system-operator-transmission-and-distribution-nerc-cer"
+  },
+  "efdfb5a4bb3ae8f5": {
+   "active": true,
+   "employer": "MISO",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.9784,
+    "lon": -86.118,
+    "nearest_ski": "Perfect North (IN)",
+    "non_us": false,
+    "place": "Carmel, IN",
+    "places": [
+     "Carmel, IN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Perfect North (IN)",
+     "Paoli Peaks (IN)"
+    ],
+    "ski_miles": 87
+   },
+   "id": "efdfb5a4bb3ae8f5",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Carmel, IN",
+   "matched": "grid-only employer: \\boperator\\b",
+   "posted": "2026-12-14",
+   "req_id": "SENIO002831",
+   "source": "ultipro",
+   "source_name": "MISO",
+   "title": "Senior Operator Readiness Advisor",
+   "url": "https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=37bb5dc4-0eba-4dbb-9bc6-5f361113e323"
+  },
+  "f4bf8c684150bcb2": {
+   "active": true,
+   "employer": "PJM Interconnection",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 40.1279,
+    "lon": -75.4318,
+    "nearest_ski": "Spring Mountain (PA)",
+    "non_us": false,
+    "place": "Audubon, PA",
+    "places": [
+     "Audubon, PA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 13,
+    "ski_friendly": true,
+    "ski_hours": 0.2,
+    "ski_in_range": [
+     "Spring Mountain (PA)",
+     "Bear Creek (PA)",
+     "Blue Mountain (PA)",
+     "Camelback (PA)",
+     "Shawnee Mountain (PA)",
+     "Jack Frost (PA)"
+    ],
+    "ski_miles": 10
+   },
+   "id": "f4bf8c684150bcb2",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Audubon, PA",
+   "matched": "\\bsystems? operat",
+   "posted": "Posted 30+ Days Ago",
+   "req_id": "REQ-2026-4288",
+   "source": "workday",
+   "source_name": "PJM Interconnection",
+   "title": "(Sr.) Lead System Operator Trainer I (II)",
+   "url": "https://pjm.wd5.myworkdayjobs.com/en-US/pjmcareers/job/Audubon-PA/XMLNAME--Sr--Lead-System-Operator-Trainer-I--II-_REQ-2026-4288"
+  },
+  "f510efb19b262592": {
+   "active": true,
+   "employer": "Tri-State Generation & Transmission",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.8366,
+    "lon": -105.0372,
+    "nearest_ski": "Echo Mountain (CO)",
+    "non_us": false,
+    "place": "Westminster, CO",
+    "places": [
+     "Westminster, CO"
+    ],
+    "remote": false,
+    "ski_count_in_range": 19,
+    "ski_friendly": true,
+    "ski_hours": 0.7,
+    "ski_in_range": [
+     "Echo Mountain (CO)",
+     "Eldora (CO)",
+     "Winter Park (CO)",
+     "Arapahoe Basin (CO)",
+     "Loveland (CO)",
+     "Granby Ranch (CO)"
+    ],
+    "ski_miles": 28
+   },
+   "id": "f510efb19b262592",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Westminster, CO, United States",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-06-18",
+   "req_id": "670",
+   "source": "oracle",
+   "source_name": "Tri-State Generation & Transmission",
+   "title": "System Operator I, II or Senior",
+   "url": "https://fa-exbd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/670"
+  },
+  "f56ee753c971e0f6": {
+   "active": true,
+   "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 41.3265,
+    "lon": -77.7508,
+    "nearest_ski": "Ski Sawmill (PA)",
+    "non_us": false,
+    "place": "Renovo, PA",
+    "places": [
+     "Renovo, PA"
+    ],
+    "remote": false,
+    "ski_count_in_range": 21,
+    "ski_friendly": true,
+    "ski_hours": 0.6,
+    "ski_in_range": [
+     "Ski Sawmill (PA)",
+     "Tussey Mountain (PA)",
+     "Swain (NY)",
+     "Holiday Valley (NY)",
+     "Blue Knob (PA)",
+     "Roundtop (PA)"
+    ],
+    "ski_miles": 26
+   },
+   "id": "f56ee753c971e0f6",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Renovo, PA, United States",
+   "matched": "\\btransmission (system )?operat",
+   "posted": "2026-11-16",
+   "req_id": "10006044",
+   "source": "oracle",
+   "source_name": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
+   "title": "Supv, Gas Transmission Operations",
+   "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044"
+  },
+  "f6276d18909f28b1": {
+   "active": true,
+   "employer": "ERCOT",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 30.5708,
+    "lon": -97.4094,
+    "nearest_ski": "Ski Apache (NM)",
+    "non_us": false,
+    "place": "Taylor, TX",
+    "places": [
+     "Taylor, TX"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 12.5,
+    "ski_in_range": [],
+    "ski_miles": 528
+   },
+   "id": "f6276d18909f28b1",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Taylor, TX",
+   "matched": "\\bgrid operat",
+   "posted": "Posted 8 Days Ago",
+   "req_id": "R2580",
+   "source": "workday",
+   "source_name": "ERCOT",
+   "title": "Power System Engineer - Grid Operations Modeling",
+   "url": "https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Taylor-TX/Power-System-Engineer---Grid-Operations-Modeling_R2580"
   },
   "f6519b494f3f3181": {
    "active": true,
@@ -1265,7 +2691,7 @@
     "ski_miles": 233
    },
    "id": "f6519b494f3f3181",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "NORTH CHARLESTON, SC, US, 29406",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Dec 1, 2026",
@@ -1274,6 +2700,40 @@
    "source_name": "Dominion Energy",
    "title": "Associate Distribution Operator/Distribution Operator (DESC)",
    "url": "https://careers.dominionenergy.com/job/NORTH-CHARLESTON-Associate-Distribution-OperatorDistribution-Operator-%28DESC%29-SC-29406/1454857400/"
+  },
+  "f7afe1b595855c3e": {
+   "active": true,
+   "employer": "MISO",
+   "first_seen": "2026-12-19T16:12:02",
+   "geo": {
+    "lat": 39.9784,
+    "lon": -86.118,
+    "nearest_ski": "Perfect North (IN)",
+    "non_us": false,
+    "place": "Carmel, IN",
+    "places": [
+     "Carmel, IN"
+    ],
+    "remote": false,
+    "ski_count_in_range": 2,
+    "ski_friendly": true,
+    "ski_hours": 2.1,
+    "ski_in_range": [
+     "Perfect North (IN)",
+     "Paoli Peaks (IN)"
+    ],
+    "ski_miles": 87
+   },
+   "id": "f7afe1b595855c3e",
+   "last_seen": "2026-12-19T16:12:02",
+   "location": "Carmel, IN",
+   "matched": "\\bsystems? operat",
+   "posted": "2026-11-13",
+   "req_id": "SYSTE002872",
+   "source": "ultipro",
+   "source_name": "MISO",
+   "title": "System Operator- Balancing Authority and Unit Dispatch",
+   "url": "https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=2d689bda-2056-48a5-b318-dbacb64fc5cd"
   },
   "f869c81589c2dca4": {
    "active": true,
@@ -1303,7 +2763,7 @@
     "ski_miles": 57
    },
    "id": "f869c81589c2dca4",
-   "last_seen": "2026-12-19T15:15:03",
+   "last_seen": "2026-12-19T16:12:02",
    "location": "Oakdale, CA, CA, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-12-18",
@@ -1352,6 +2812,6 @@
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044"
   }
  },
- "last_run": "2026-12-19T15:15:03",
- "runs": 1
+ "last_run": "2026-12-19T16:12:02",
+ "runs": 2
 }
