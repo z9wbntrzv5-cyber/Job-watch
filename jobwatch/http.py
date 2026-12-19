@@ -45,6 +45,20 @@ def _throttle() -> None:
     _last_call = time.monotonic()
 
 
+_plain: requests.Session | None = None
+
+
+def request_once(method: str, url: str, **kw) -> requests.Response:
+    """One attempt, no retries, no raise: lets callers spot 403/429 blocks quickly."""
+    global _plain
+    if _plain is None:
+        _plain = requests.Session()
+        _plain.headers.update(session().headers)
+    _throttle()
+    kw.setdefault("timeout", _settings["timeout"])
+    return _plain.request(method, url, **kw)
+
+
 def get(url: str, **kw) -> requests.Response:
     _throttle()
     kw.setdefault("timeout", _settings["timeout"])

@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sys
 import time
 import traceback
@@ -16,7 +17,7 @@ from pathlib import Path
 
 import yaml
 
-from . import http, notify, report
+from . import browser, http, notify, report
 from .filters import RoleFilter
 from .geo import Geo
 from .models import Job, SourceError
@@ -104,8 +105,10 @@ def collect(settings, sources, resolved_cache, only: str | None = None, log=prin
             cfg, note = resolve(src, resolved_cache)
             if cfg is None:
                 deferred = note.startswith("deferred")
-                h.update(status="skipped" if deferred else "unresolved",
-                         error=note if deferred else note + " - add the board details by hand")
+                h.update(status="skipped" if deferred else "not found",
+                         error=note if deferred else
+                         "no job board found automatically; its jobs may still show up through the "
+                         "Get Into Energy or GovernmentJobs sweeps. To add it by hand, see README.")
                 health.append(h)
                 log(f"  ?  {src['name']}: {note}")
                 continue
@@ -139,6 +142,11 @@ def collect(settings, sources, resolved_cache, only: str | None = None, log=prin
         except SourceError as e:
             h.update(status="error", error=str(e)[:300])
             log(f"  !! {src['name']}: {e}")
+            if src["type"] == "auto":         # board may have moved: re-detect on a later run
+                c = resolved_cache.get(src["name"], {})
+                if c and datetime.fromisoformat(c.get("at", "2000-01-01T00:00:00")) < \
+                        datetime.fromisoformat(utcnow()) - timedelta(days=2):
+                    resolved_cache.pop(src["name"], None)
         except Exception as e:  # noqa: BLE001
             h.update(status="error", error=f"{type(e).__name__}: {e}"[:300])
             log(f"  !! {src['name']}: unexpected {type(e).__name__}: {e}")
@@ -151,7 +159,16 @@ def collect(settings, sources, resolved_cache, only: str | None = None, log=prin
         if budget and (j.extra.get("needs_detail") or not j.location):
             enrich_from_detail(j)
             budget -= 1
-    return matched, health, ok_sources
+    browser.close()
+    # The same job can arrive from an employer board and from a sweep: keep the first one seen.
+    seen_titles, unique = set(), []
+    for j, src in matched:
+        key = (re.sub(r"\W+", " ", j.title.lower()).strip(), j.location.split(",")[0].lower())
+        if src.get("kind") == "sweep" and key in seen_titles:
+            continue
+        seen_titles.add(key)
+        unique.append((j, src))
+    return unique, health, ok_sources
 
 
 def run(dry_run: bool = False, only: str | None = None) -> int:

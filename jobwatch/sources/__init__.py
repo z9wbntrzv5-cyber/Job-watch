@@ -14,6 +14,7 @@ ADAPTERS = {
     "governmentjobs": html_sources.governmentjobs,
     "governmentjobs_search": html_sources.governmentjobs_search,
     "electric_coop": html_sources.electric_coop,
+    "directemployers_rss": html_sources.directemployers_rss,
     "generic": html_sources.generic,
     "usajobs": usajobs.usajobs,
 }

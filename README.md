@@ -1,6 +1,6 @@
 # NERC control-room job watch
 
-Checks the career sites of about 80 grid employers every 4 hours: ISOs/RTOs, reliability coordinators, transmission companies and utilities. It also sweeps three national boards that cover many smaller employers (USAJobs for BPA/WAPA, GovernmentJobs.com for city utilities and PUDs, and the NRECA co-op board). It keeps system operator, transmission/distribution operator, dispatcher, balancing, reliability coordinator and control-room roles. Each job gets tagged with the nearest ski area and an estimated drive time.
+Checks the career sites of about 75 grid employers every 4 hours: ISOs/RTOs, reliability coordinators, transmission companies and utilities. It also sweeps three wide-net sources that cover many more employers: USAJobs (BPA, WAPA), GovernmentJobs.com (city utilities and PUDs) and the Get Into Energy job feed (hundreds of utilities and co-ops). Sites that turn away automated requests (Workday, UKG) are read with a headless browser inside GitHub Actions. It keeps system operator, transmission/distribution operator, dispatcher, balancing, reliability coordinator and control-room roles. Each job gets tagged with the nearest ski area and an estimated drive time.
 
 New postings reach you three ways, all free:
 - **Email** digest (ski-friendly jobs listed first)
@@ -55,7 +55,8 @@ The first run takes about 10–25 minutes because it also detects the job system
 
 Open the dashboard's **Source health** tab (or the bottom of `JOBS.md`).
 - **ok**: the board was read. "Matched 0" is normal when an employer has no control-room openings.
-- **error** or **unresolved**: the board moved, blocks automated requests, or uses a system this tool can't detect. Fix it as described below, or delete the entry.
+- **error**: the board moved or refused the request. Fix it as described below, or delete the entry.
+- **not found**: auto-detect couldn't find this employer's job system. Their jobs may still come through the Get Into Energy or GovernmentJobs sweeps. Add the board by hand if you care about that employer.
 - **skipped**: a secret is missing (for example the USAJobs key).
 
 Fixing an entry: open the employer's "View jobs" page in your browser and copy the address it lands on. Then edit `config/employers.yml` on GitHub (pencil icon):
@@ -106,11 +107,13 @@ With a public repo, anyone with the link can see the job list and dashboard. The
 ## Limits
 - Employer sites change. When one breaks, it shows up as **error** in Source health and the rest keep working.
 - LinkedIn and Indeed are not scraped; their terms forbid it. This covers the direct employer boards they copy from.
+- The NRECA co-op board (careers.electric.coop) isn't included because it shows an "I'm not a robot" check to every visitor. Check it by hand now and then.
 - GitHub may start scheduled runs a few minutes late. GitHub disables schedules after 60 days with no repo activity, but this workflow commits after every run, so that doesn't happen.
 
 ## Running it on your own computer (optional)
 ```
 pip install -r requirements.txt
+python -m playwright install chromium
 python -m jobwatch run --dry-run      # full check, no alerts
 python -m jobwatch test "ERCOT"       # one board
 python -m pytest                      # offline tests

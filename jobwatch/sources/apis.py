@@ -1,6 +1,8 @@
 """Boards with clean public JSON APIs: SmartRecruiters, Greenhouse, Lever, Breezy, Oracle, UKG."""
 from __future__ import annotations
 
+import re
+
 from .. import http
 from ..models import Job, SourceError
 
@@ -116,21 +118,23 @@ def oracle(cfg: dict, queries: list[str]) -> list[Job]:
 
 # ---------- UKG / UltiPro ----------
 def ultipro(cfg: dict, queries: list[str]) -> list[Job]:
+    """UKG Pro Recruiting. Tries the board's old JSON endpoint, then reads the (redesigned)
+    board page in a headless browser."""
+    from .. import browser
+    from .html_sources import CITY_ST
     tenant, board = cfg["tenant"], cfg["board"]
-    base = f"https://recruiting.ultipro.com/{tenant}/JobBoard/{board}"
-
-    def run():
-        out: dict[str, Job] = {}
-        for q in queries:
-            body = {"opportunitySearch": {"Top": 100, "Skip": 0, "QueryString": q,
-                                          "OrderBy": [{"Value": "postedDateDesc",
-                                                       "PropertyName": "PostedDate",
-                                                       "Ascending": False}],
-                                          "Filters": []},
-                    "matchCriteria": {"PreferredJobs": [], "Educations": [],
-                                      "LicenseAndCertifications": [], "Skills": [],
-                                      "hasNoLicenses": False, "SkippedSkills": []}}
-            r = http.post(f"{base}/JobBoardView/LoadSearchResults", json=body)
+    host = cfg.get("host", "recruiting.ultipro.com")
+    base = f"https://{host}/{tenant}/JobBoard/{board}"
+    out: dict[str, Job] = {}
+    body = {"opportunitySearch": {"Top": 200, "Skip": 0, "QueryString": "",
+                                  "OrderBy": [{"Value": "postedDateDesc",
+                                               "PropertyName": "PostedDate", "Ascending": False}],
+                                  "Filters": []},
+            "matchCriteria": {"PreferredJobs": [], "Educations": [], "LicenseAndCertifications": [],
+                              "Skills": [], "hasNoLicenses": False, "SkippedSkills": []}}
+    try:
+        r = http.request_once("POST", f"{base}/JobBoardView/LoadSearchResults", json=body)
+        if r.status_code == 200:
             for o in r.json().get("opportunities", []):
                 oid = o.get("Id")
                 locs = []
@@ -144,5 +148,20 @@ def ultipro(cfg: dict, queries: list[str]) -> list[Job]:
                                location=" | ".join(x for x in locs if x),
                                posted=(o.get("PostedDate") or "")[:10],
                                req_id=o.get("RequisitionNumber") or oid, source="ultipro")
+    except Exception:
+        pass
+    if out:
         return list(out.values())
-    return _wrap(f"UKG {tenant}/{board}", run)
+    if not browser.available():
+        raise SourceError(f"UKG {tenant}: JSON endpoint gone and no browser installed")
+    rows = browser.links(f"{base}/?q=&o=postedDateDesc", r"OpportunityDetail\?opportunityId=")
+    for r in rows:
+        oid = r["href"].split("opportunityId=")[1].split("&")[0]
+        locs = [f"{m.group(1).strip()}, {m.group(2)}" for m in CITY_ST.finditer(r["ctx"])]
+        req = re.search(r"Requisition #:\s*(\S+)", r["ctx"])
+        out[oid] = Job(employer=cfg["name"], title=r["text"], url=r["href"].split("&")[0],
+                       location=" | ".join(dict.fromkeys(locs)),
+                       req_id=req.group(1) if req else oid, source="ultipro")
+    if not out:
+        raise SourceError(f"UKG {tenant}/{board}: board page showed no openings")
+    return list(out.values())

@@ -27,7 +27,7 @@ def write_markdown(path: Path, jobs: list[dict], health: list[dict], last_run: s
         lines.append(f"| {mark}{ski} | [{_md_escape(j['title'])}]({j['url']}) | "
                      f"{_md_escape(j['employer'])} | {_md_escape(j.get('location', ''))} | "
                      f"{_md_escape(g.get('nearest_ski', ''))} | {j['first_seen'][:10]} |")
-    bad = [h for h in health if h["status"] not in ("ok", "skipped")]
+    bad = [h for h in health if h["status"] == "error"]
     if bad:
         lines += ["\n## Sources that need a look\n", "| Source | Status | Detail |", "|---|---|---|"]
         lines += [f"| {_md_escape(h['name'])} | {h['status']} | {_md_escape(h.get('error', ''))[:160]} |"
@@ -141,7 +141,7 @@ function render(){
   return `<div class="job"><div>${isNew?'<span class="pill new">new</span>':""}${j.active?"":'<span class="pill closed">closed</span>'}<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
   <div class="meta">${esc(j.employer)} · ${esc(j.location||"location not listed")}</div><div class="meta">${skiP}${g.ski_count_in_range?g.ski_count_in_range+" ski areas in range":""}</div></div>
   <div class="right">first seen ${ago(j.first_seen)}${j.posted?"<br>"+esc(j.posted):""}</div></div>`}).join(""):'<div class="empty">No jobs match these filters.</div>';
- $("htable").innerHTML=`<table><tr><th>Board</th><th>Status</th><th>Jobs read</th><th>Matched</th><th>Last OK</th><th>Detail</th></tr>${D.health.map(h=>`<tr><td>${esc(h.name)}<br><span class="meta">${esc(h.type)}</span></td><td><span class="pill ${h.status==="ok"?"new":h.status==="skipped"?"unk":"closed"}">${esc(h.status)}</span></td><td>${h.fetched??""}</td><td>${h.matched??""}</td><td>${esc((h.last_ok||"").slice(0,10))}</td><td class="meta">${esc(h.error||h.resolved||"")}</td></tr>`).join("")}</table>`;
+ $("htable").innerHTML=`<table><tr><th>Board</th><th>Status</th><th>Jobs read</th><th>Matched</th><th>Last OK</th><th>Detail</th></tr>${D.health.map(h=>`<tr><td>${esc(h.name)}<br><span class="meta">${esc(h.type)}</span></td><td><span class="pill ${h.status==="ok"?"new":(h.status==="skipped"||h.status==="not found")?"unk":"closed"}">${esc(h.status)}</span></td><td>${h.fetched??""}</td><td>${h.matched??""}</td><td>${esc((h.last_ok||"").slice(0,10))}</td><td class="meta">${esc(h.error||h.resolved||"")}</td></tr>`).join("")}</table>`;
 }
 $("sub").textContent="Last checked "+ago(D.last_run)+" ("+D.last_run.slice(0,16).replace("T"," ")+" UTC)";
 for(const [id,k,ev] of [["q","q","input"],["skiOnly","skiOnly","change"],["hrs","hrs","input"],["age","age","change"],["showClosed","showClosed","change"],["sort","sort","change"]]){

@@ -26,8 +26,16 @@ PATTERNS: list[tuple[str, re.Pattern, callable]] = [
         r"https?://([\w.-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/([a-z]{2})(?:-[A-Z]{2})?"
         r"/sites/([\w-]+)"),
      lambda m: {"type": "oracle", "host": m[1], "lang": m[2], "site": m[3]}),
-    ("ultipro", re.compile(r"recruiting2?\.ultipro\.com/(\w+)/JobBoard/([\w-]+)", re.I),
-     lambda m: {"type": "ultipro", "tenant": m[1], "board": m[2]}),
+    ("ultipro", re.compile(r"(recruiting2?\.ultipro\.com)/(\w+)/JobBoard/([\w-]+)", re.I),
+     lambda m: {"type": "ultipro", "host": m[1].lower(), "tenant": m[2], "board": m[3]}),
+    ("taleo_tbe", re.compile(
+        r"https?://(\w+\.tbe\.taleo\.net)/(\w+)/ats/careers/(?:v2/)?\w+(?:\.jsp)?\?org=(\w+)&(?:amp;)?cws=(\d+)"),
+     lambda m: {"type": "generic",
+                "url": f"https://{m[1]}/{m[2]}/ats/careers/v2/searchResults?org={m[3]}&cws={m[4]}",
+                "link_pattern": rf"viewRequisition\?org={m[3]}&cws={m[4]}&rid=\d+"}),
+    ("applicantpro", re.compile(r"https?://([\w-]+)\.applicantpro\.com"),
+     lambda m: {"type": "generic", "url": f"https://{m[1]}.applicantpro.com/jobs/",
+                "link_pattern": r"applicantpro\.com/jobs/\d+"}),
     ("icims", re.compile(r"https?://([\w-]+\.icims\.com)"),
      lambda m: {"type": "icims", "host": m[1]}),
     ("governmentjobs", re.compile(r"governmentjobs\.com/careers/([\w-]+)", re.I),
@@ -43,7 +51,7 @@ def detect_in(url: str, html: str) -> dict | None:
         for m in pat.finditer(blob):
             cfg = build(m)
             if cfg.get("host") in SKIP_HOST or cfg.get("board") in GREENHOUSE_NOISE \
-                    or cfg.get("site") in ("wday", "job"):
+                    or cfg.get("site") in ("wday", "job") or cfg.get("company") in ("www", "app"):
                 continue
             return cfg
     low = html.lower()

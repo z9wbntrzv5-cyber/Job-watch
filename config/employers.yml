@@ -14,6 +14,7 @@
 #    icims           host                   (careers-xyz.icims.com)
 #    governmentjobs  agency                 (NEOGOV: governmentjobs.com/careers/AGENCY)
 #    auto            urls / domain          (finds which system the employer uses on the first run)
+#    directemployers_rss base + keywords   (RSS feeds of DirectEmployers job sites like getintoenergy.jobs)
 #    generic         url                    (last resort: reads job links straight off a page)
 #
 #  grid_only: true  -> ISOs, RCs and transmission-only companies, where any "operator" title counts.
@@ -45,16 +46,15 @@ employers:
     verified: true
 
   - name: MISO
-    type: radancy
-    base: https://careers.misoenergy.org
+    type: ultipro
+    tenant: MID1029MISO
+    board: 362b6b1d-f1c3-46f5-9554-4aa90e2bda64
     grid_only: true
     verified: true
 
   - name: ISO New England
-    type: generic
-    url: https://www.iso-ne.com/about/careers/open-positions
-    link_pattern: '/about/careers/open-positions/[a-z0-9-]+'
-    default_location: Holyoke, MA
+    type: greenhouse
+    board: isonewenglandinc
     grid_only: true
     verified: true
 
@@ -72,14 +72,16 @@ employers:
 
   # ===== Transmission-focused companies =====
   - name: VELCO (Vermont transmission)
-    type: breezy
-    company: velco
+    type: workday
+    host: velco.wd12.myworkdayjobs.com
+    site: VELCO
     grid_only: true
     verified: true
 
   - name: Tri-State Generation & Transmission
-    type: radancy
-    base: https://careers.tristate.coop
+    type: oracle
+    host: fa-exbd-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
     verified: true
 
   - name: American Transmission Co (ATC)
@@ -127,13 +129,11 @@ employers:
     type: auto
     domain: portlandgeneral.com
 
-  - name: NV Energy
-    type: auto
-    domain: nvenergy.com
-
-  - name: BHE Montana / BHE Renewables
-    type: auto
-    domain: bherenewables.com
+  - name: Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)
+    type: oracle
+    host: fa-essf-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
+    verified: true
 
   - name: NorthWestern Energy
     type: auto
@@ -144,8 +144,11 @@ employers:
     domain: blackhillsenergy.com
 
   - name: Colorado Springs Utilities
-    type: auto
-    domain: csu.org
+    type: generic
+    url: https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults?org=CSU&cws=53
+    link_pattern: 'viewRequisition\?org=CSU&cws=53&rid=\d+'
+    default_location: Colorado Springs, CO
+    verified: true
 
   - name: Platte River Power Authority
     type: auto
@@ -236,8 +239,9 @@ employers:
     verified: true
 
   - name: Green Mountain Power
-    type: auto
-    domain: greenmountainpower.com
+    type: generic
+    url: https://greenmountainpower.applicantpro.com/jobs/
+    link_pattern: 'applicantpro\.com/jobs/\d+'
 
   - name: Avangrid (CMP / NYSEG / RG&E / UI)
     type: auto
@@ -302,9 +306,19 @@ employers:
     type: auto
     domain: greatriverenergy.com
 
-  - name: Minnesota Power (ALLETE)
-    type: auto
-    domain: allete.com
+  - name: Minnesota Power (ALLETE) - non-union jobs
+    type: generic
+    url: https://phg.tbe.taleo.net/phg04/ats/careers/v2/searchResults?org=ALLETE&cws=43
+    link_pattern: 'viewRequisition\?org=ALLETE&cws=43&rid=\d+'
+    default_location: Duluth, MN
+    verified: true
+
+  - name: Minnesota Power (ALLETE) - union jobs
+    type: generic
+    url: https://phg.tbe.taleo.net/phg04/ats/careers/v2/searchResults?org=ALLETE&cws=44
+    link_pattern: 'viewRequisition\?org=ALLETE&cws=44&rid=\d+'
+    default_location: Duluth, MN
+    verified: true
 
   - name: Otter Tail Power
     type: auto
@@ -325,10 +339,6 @@ employers:
   - name: Consumers Energy
     type: auto
     domain: consumersenergy.com
-
-  - name: MidAmerican Energy
-    type: auto
-    domain: midamericanenergy.com
 
   - name: Ameren
     type: auto
@@ -405,8 +415,18 @@ sweeps:
       - system dispatcher electric
       - transmission operator
 
-  - name: careers.electric.coop (NRECA co-op job board)
-    type: electric_coop
+  - name: Get Into Energy (energy-industry job feed; covers Avangrid, Black Hills, GRE, DTE and many more)
+    type: directemployers_rss
+    base: https://getintoenergy.jobs
     keywords:
       - system operator
+      - transmission operator
+      - distribution operator
       - dispatcher
+      - reliability coordinator
+      - control center
+      - grid operator
+      - balancing authority
+
+  # careers.electric.coop (co-op job board) was removed: it shows an "I'm not a robot" check to
+  # every visitor, so it can't be read automatically. Check it by hand now and then.

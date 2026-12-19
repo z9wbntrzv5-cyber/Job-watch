@@ -44,6 +44,7 @@ def fake_http(monkeypatch):
 
     monkeypatch.setattr(http, "get", handler)
     monkeypatch.setattr(http, "post", handler)
+    monkeypatch.setattr(http, "request_once", lambda method, url, **kw: handler(url, **kw))
     return add
 
 
@@ -231,7 +232,17 @@ def test_generic_link_pattern(fake_http):
     ('https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions',
      {"type": "oracle", "host": "eeho.fa.us2.oraclecloud.com", "lang": "en", "site": "CX_1"}),
     ('https://recruiting.ultipro.com/SOU1048SPPI/JobBoard/abc-123/', {"type": "ultipro",
-     "tenant": "SOU1048SPPI", "board": "abc-123"}),
+     "host": "recruiting.ultipro.com", "tenant": "SOU1048SPPI", "board": "abc-123"}),
+    ('https://recruiting2.ultipro.com/AVI1000AMAST/JobBoard/36-ab/?q=', {"type": "ultipro",
+     "host": "recruiting2.ultipro.com", "tenant": "AVI1000AMAST", "board": "36-ab"}),
+    ('https://phh.tbe.taleo.net/phh01/ats/careers/v2/viewRequisition?org=CSU&cws=53&rid=18617',
+     {"type": "generic", "url": "https://phh.tbe.taleo.net/phh01/ats/careers/v2/searchResults"
+      "?org=CSU&cws=53", "link_pattern": r"viewRequisition\?org=CSU&cws=53&rid=\d+"}),
+    ('<a href="https://greenmountainpower.applicantpro.com/jobs/">', {"type": "generic",
+     "url": "https://greenmountainpower.applicantpro.com/jobs/",
+     "link_pattern": r"applicantpro\.com/jobs/\d+"}),
+    ('<a href="https://velco.wd12.myworkdayjobs.com/VELCO">', {"type": "workday",
+     "host": "velco.wd12.myworkdayjobs.com", "site": "VELCO"}),
     ('<a href="https://www.governmentjobs.com/careers/seattle">', {"type": "governmentjobs",
      "agency": "seattle"}),
 ])
@@ -242,3 +253,59 @@ def test_detect(snippet, expect):
 def test_detect_successfactors():
     assert auto.detect_in("https://jobs.pse.com/search/", '<a class="jobTitle-link" href="/job/x/1/">'
                           ) == {"type": "successfactors", "base": "https://jobs.pse.com"}
+
+
+# ---------- blocked Workday -> browser path ----------
+def test_workday_blocked_uses_browser(fake_http, monkeypatch):
+    from jobwatch import browser
+    fake_http("/wday/cxs/", FakeResp())
+    blocked = FakeResp()
+    blocked.status_code = 429
+    monkeypatch.setattr(http, "request_once", lambda m, u, **kw: blocked)
+    monkeypatch.setattr(browser, "available", lambda: True)
+    first = {"total": 21, "jobPostings": [{"title": "Associate System Operator",
+             "externalPath": "/job/Manchester-NH/A_R1", "locationsText": "Manchester, NH",
+             "bulletFields": ["R1"]}]}
+    monkeypatch.setattr(browser, "goto_capture", lambda url, match: [first])
+    calls = []
+
+    def fj(url, method="POST", body=None):
+        calls.append(body)
+        return 200, {"jobPostings": [{"title": "Distribution System Operator",
+                                      "externalPath": "/job/Berlin-CT/B_R2",
+                                      "locationsText": "Berlin, CT", "bulletFields": ["R2"]}]}
+    monkeypatch.setattr(browser, "fetch_json", fj)
+    jobs = workday.fetch({"name": "Eversource", "host": "eversource.wd1.myworkdayjobs.com",
+                          "site": "ExternalSite"}, ["operator"])
+    assert {j.title for j in jobs} == {"Associate System Operator", "Distribution System Operator"}
+    assert calls[0]["offset"] == 20
+
+
+def test_ultipro_browser(monkeypatch):
+    from jobwatch import browser
+    bad = FakeResp()
+    bad.status_code = 404
+    monkeypatch.setattr(http, "request_once", lambda m, u, **kw: bad)
+    monkeypatch.setattr(browser, "available", lambda: True)
+    base = "https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b"
+    monkeypatch.setattr(browser, "links", lambda url, pat, **kw: [
+        {"href": base + "/OpportunityDetail?opportunityId=7430d8df", "text": "Senior Day Ahead Operator",
+         "ctx": "Senior Day Ahead Operator Dec 3, 2026 Carmel, IN 46032, USA Operations Full Time "
+                "Requisition #: SENIO002891 On-site"}])
+    jobs = apis.ultipro({"name": "MISO", "tenant": "MID1029MISO", "board": "362b"}, [])
+    assert jobs[0].location == "Carmel, IN" and jobs[0].req_id == "SENIO002891"
+
+
+def test_directemployers_rss(fake_http):
+    xml = ("<rss><channel><item><title>(USA-SD-Rapid City) Systems Operator I, II or Senior</title>"
+           "<link>https://getintoenergy.jobs/96834217F43744A8</link>"
+           "<description>&lt;p&gt;Location: Rapid City, SD, US&lt;/p&gt; Company: BLACK HILLS ENERGY "
+           " Job ID: 35504 The System Operator will...</description>"
+           "<pubDate>Fri, 18 Dec 2026 23:37:15 -0500</pubDate>"
+           "<guid>https://getintoenergy.jobs/96834217F43744A8</guid></item></channel></rss>")
+    fake_http("getintoenergy.jobs/jobs/feed/rss/", FakeResp(xml))
+    jobs = html_sources.directemployers_rss({"base": "https://getintoenergy.jobs",
+                                             "keywords": ["system operator"]}, [])
+    j = jobs[0]
+    assert (j.title, j.location, j.employer) == ("Systems Operator I, II or Senior",
+                                                 "Rapid City, SD", "Black Hills Energy")

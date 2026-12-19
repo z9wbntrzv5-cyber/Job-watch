@@ -263,6 +263,23 @@ def icims(cfg: dict, queries: list[str]) -> list[Job]:
                 new += 1
             if new == 0:
                 break
+    if not out:
+        from .. import browser
+        if browser.available():
+            for q in queries[:2]:
+                url = f"https://{host}/jobs/search?ss=1&searchKeyword={quote_plus(q)}&in_iframe=1"
+                for r in browser.links(url, r"/jobs/\d+/", more_button=None):
+                    m = ICIMS_LINK.search(r["href"])
+                    if m and m.group(1) not in out and "/jobs/intro" not in r["href"]:
+                        lm = ICIMS_LOC.search(r["ctx"])
+                        cm = CITY_ST.search(r["ctx"])
+                        loc = (f"{lm.group(2).strip()}, {lm.group(1)}" if lm else
+                               f"{cm.group(1).strip()}, {cm.group(2)}" if cm else "")
+                        out[m.group(1)] = Job(employer=cfg["name"],
+                                              title=re.sub(r"^\s*(Job Title|Title)\s*", "",
+                                                           r["text"]),
+                                              url=r["href"].split("?")[0], location=loc,
+                                              req_id=m.group(1), source="icims")
     if not out and err:
         raise SourceError(f"iCIMS {host}: {err}")
     return list(out.values())
@@ -377,12 +394,7 @@ JOBISH = re.compile(r"operat|dispatch|coordinat|control|grid|reliab|system|train
                     r"technician|analyst|specialist|supervisor", re.I)
 
 
-def generic(cfg: dict, queries: list[str]) -> list[Job]:
-    url = cfg["url"]
-    try:
-        html = http.get(url).text
-    except Exception as e:  # noqa: BLE001
-        raise SourceError(f"generic {url}: {e}") from e
+def _generic_parse(cfg: dict, url: str, html: str) -> dict[str, Job]:
     out: dict[str, Job] = {}
     for p in jsonld_jobs(html):
         link = p.get("url") or url
@@ -405,4 +417,67 @@ def generic(cfg: dict, queries: list[str]) -> list[Job]:
                         location=_find_location(_container(a)) or cfg.get("default_location", ""),
                         req_id=href, source="generic",
                         extra={"needs_detail": not cfg.get("default_location")})
+    return out
+
+
+def generic(cfg: dict, queries: list[str]) -> list[Job]:
+    url = cfg["url"]
+    out: dict[str, Job] = {}
+    err = None
+    try:
+        r = http.get(url)
+        out = _generic_parse(cfg, r.url, r.text)
+    except Exception as e:  # noqa: BLE001
+        err = e
+    if not out:
+        from .. import browser
+        if browser.available():
+            try:
+                final, html = browser.html(url)
+                out = _generic_parse(cfg, final, html)
+            except Exception as e:  # noqa: BLE001
+                err = err or e
+    if not out and err:
+        raise SourceError(f"generic {url}: {err}")
+    return list(out.values())
+
+
+# ---------- DirectEmployers job sites (e.g. getintoenergy.jobs) via their RSS feeds ----------
+DE_TITLE = re.compile(r"^\((?:USA?)-([A-Z]{2})-([^)]+)\)\s*(.+)$")
+DE_COMPANY = re.compile(r"Company:\s*(.+?)(?=\s{2,}|\s+(?:Mobility|Job ID|Location|Req|Posted)\b|$)")
+
+
+def directemployers_rss(cfg: dict, queries: list[str]) -> list[Job]:
+    base = cfg.get("base", "https://getintoenergy.jobs").rstrip("/")
+    out: dict[str, Job] = {}
+    err = None
+    for kw in cfg.get("keywords", []):
+        try:
+            xml = http.get(f"{base}/jobs/feed/rss/", params={"q": kw}).text
+        except Exception as e:  # noqa: BLE001
+            err = err or e
+            continue
+        for item in BeautifulSoup(xml, "html.parser").find_all("item"):
+            title = _text(item.find("title"))
+            guid = item.find("guid")
+            link = (guid.text.strip() if guid else "") or _text(item.find("link"))
+            if not link or link in out:
+                continue
+            loc = ""
+            m = DE_TITLE.match(title)
+            if m:
+                loc, title = f"{m.group(2).strip()}, {m.group(1)}", m.group(3).strip()
+            desc = BeautifulSoup(item.find("description").text if item.find("description")
+                                 else "", "html.parser").get_text(" ")
+            desc = re.sub(r"[ \t]+", " ", desc)
+            cm = DE_COMPANY.search(desc)
+            company = cm.group(1).strip(" .,") if cm else ""
+            if company.isupper():
+                company = company.title()
+            out[link] = Job(employer=company or cfg.get("label", "Get Into Energy listing"),
+                            title=title, url=link, location=loc,
+                            posted=_text(item.find("pubdate"))[:16], req_id=link,
+                            source="directemployers_rss")
+    if not out and err:
+        raise SourceError(f"{base} feed: {err}")
     return list(out.values())
