@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-20T13:00:43 UTC. 80 open jobs, 62 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-20T17:04:47 UTC. 80 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Nearest ski area | First seen |
 |---|---|---|---|---|---|
@@ -26,6 +26,7 @@ Last run: 2026-12-20T13:00:43 UTC. 80 open jobs, 62 within 3 h of a ski area. Sk
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-031095-1) | Eversource | Windsor, CT | Ski Sundown (CT) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Operator Readiness Advisor](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=5386dbd3-76dc-4ee4-8980-1f8291398db2) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Senior/Principal Reliability Coordinator Operator Training Liaison](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=d690574f-e7b1-4d10-a3ec-9139bfcf1bc8) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
+| ⛷️ ~0.1 h | [Engineer, Grid Operations Technology (Hybrid)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Engineer--Grid-Operations-Technology--Hybrid-_R-032112) | Eversource | Manchester, NH / Westwood, MA / Berlin, CT | Blue Hills (MA) | 2026-12-19 |
 | ⛷️ ~0.5 h | [Supervisor, NH System Operations](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Supervisor--NH-System-Operations_R-029059) | Eversource | Manchester, NH | Crotched Mountain (NH) | 2026-12-19 |
 | ⛷️ ~0.5 h | [Associate Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-Distribution-System-Operator_R-031594) | Eversource | Manchester, NH | Crotched Mountain (NH) | 2026-12-19 |
 | ⛷️ ~0.7 h | [Assoc/Distribution Operator](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Urbandale, IA, United States | Seven Oaks (IA) | 2026-12-19 |
@@ -71,7 +72,6 @@ Last run: 2026-12-20T13:00:43 UTC. 80 open jobs, 62 within 3 h of a ski area. Sk
 | ~12.3 h | [Senior Grid Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Senior-Grid-Operations-Training-Instructor_R2564-1) | ERCOT | Austin, TX | Ski Apache (NM) | 2026-12-19 |
 | ? | [Real-Time Operations Engineer Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-El-Disp-Cont-Ctr/Real-Time-Operations-Engineer-Job-Family_R00944267) | NiSource (NIPSCO) | Hammond IN-El Disp Cont Ctr |  | 2026-12-19 |
 | ~4.0 h | [Power System Operator/Dispatcher](https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/Power-System-Operator-Dispatcher_R26_444-1) | City Utilities of Springfield MO | Springfield, MO | Hidden Valley (MO) | 2026-12-19 |
-| ? | [Engineer, Grid Operations Technology (Hybrid)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Engineer--Grid-Operations-Technology--Hybrid-_R-032112) | Eversource | 3 Locations |  | 2026-12-19 |
 | ~3.8 h | [Utility Distribution Operations Manager](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Hobbs-NM-88240/Utility-Distribution-Operations-Manager_JR117878-1) | Xcel Energy | Hobbs, NM, 88240 / Seminole Service Center | Ski Apache (NM) | 2026-12-19 |
 | ~12.5 h | [Power System Engineer - Grid Operations Modeling](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Taylor-TX/Power-System-Engineer---Grid-Operations-Modeling_R2580) | ERCOT | Taylor, TX | Ski Apache (NM) | 2026-12-19 |
 | ~3.1 h | [Expert Power Systems/NERC Regulatory Compliance Specialist - Location Flexible](https://careers.pge.com/job/Oakland-Expert-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396213900/) | PG&E | Oakland, CA, US, 94612 | Dodge Ridge (CA) | 2026-12-19 |
