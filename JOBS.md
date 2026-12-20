@@ -1,9 +1,10 @@
 # Control-room job watch
 
-Last run: 2026-12-20T17:04:47 UTC. 80 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-20T21:03:11 UTC. 81 open jobs, 64 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Nearest ski area | First seen |
 |---|---|---|---|---|---|
+| ⛷️ ~2.6 h | [Utilities System Operator II](https://www.governmentjobs.com/jobs/5481102-0/utilities-system-operator-ii) | City of Pleasanton | Pleasanton, CA, CA, US | Dodge Ridge (CA) | 2026-12-20 |
 | ⛷️ ~0.1 h | [Engineer- Grid Operations Technology (Hybrid Schedule)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031606) | Eversource | Dorchester, MA | Blue Hills (MA) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Reno, NV, United States | Mt. Rose (NV) | 2026-12-19 |
 | ⛷️ ~0.5 h | [Associate System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-System-Operator_R-031612) | Eversource | Manchester, NH | Crotched Mountain (NH) | 2026-12-19 |
@@ -92,11 +93,7 @@ Last run: 2026-12-20T17:04:47 UTC. 80 open jobs, 63 within 3 h of a ski area. Sk
 | Southwest Power Pool | error | UKG SOU1052SPPI/bc99b5f0-ed6b-436e-b545-2196af0704de: board page showed no openings |
 | Avista | error | UKG AVI1000AMAST/362abf68-95c3-4b17-a39d-76a6efe5ff18: board page showed no openings |
 | Grant County PUD | error | UKG PUB1006PUBL/ab2dad24-7911-4792-a444-fc8e7f128834: board page showed no openings |
-| Seattle City Light | error | governmentjobs seattle: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&keywords |
-| Tacoma Public Utilities | error | governmentjobs tacoma: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&keywords=o |
-| City of Redding (REU) | error | governmentjobs reddingca: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=reddingca&keyw |
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
-| PPL Electric | error | iCIMS careers-pplweb.icims.com: 405 Client Error: Not Allowed for url: https://careers-pplweb.icims.com/jobs/search?ss=1&searchKeyword=operator&in_iframe=1&pr=0 |
+| PPL Electric | error | iCIMS careers-pplweb.icims.com: HTTPSConnectionPool(host='careers-pplweb.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&searchKeyword=o |
 | Otter Tail Power | error | UKG OTT1000OTTR/4ccffa1c-fd6d-4414-9251-11d4fd5e00a3: board page showed no openings |
 | Oncor | error | UKG ONC1003OEDC/de43ded3-2d19-4562-a2bc-bc2c9b595f44: board page showed no openings |
-| GovernmentJobs.com (city & public utilities) | error | governmentjobs search: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=electric+system+operator&page= |
