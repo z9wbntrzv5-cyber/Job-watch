@@ -19,14 +19,6 @@
   "at": "2026-12-19T15:23:56",
   "cfg": null
  },
- "Avista": {
-  "at": "2026-12-19T15:17:06",
-  "cfg": {
-   "board": "362abf68-95c3-4b17-a39d-76a6efe5ff18",
-   "tenant": "AVI1000AMAST",
-   "type": "ultipro"
-  }
- },
  "BHE Montana / BHE Renewables": {
   "at": "2026-12-19T15:17:23",
   "cfg": {
@@ -135,14 +127,6 @@
   "at": "2026-12-19T15:16:39",
   "cfg": null
  },
- "Grant County PUD": {
-  "at": "2026-12-19T15:19:38",
-  "cfg": {
-   "board": "ab2dad24-7911-4792-a444-fc8e7f128834",
-   "tenant": "PUB1006PUBL",
-   "type": "ultipro"
-  }
- },
  "Great River Energy": {
   "at": "2026-12-19T15:29:32",
   "cfg": null
@@ -161,7 +145,7 @@
   }
  },
  "Idaho Power": {
-  "at": "2026-12-19T15:16:46",
+  "at": "2026-12-21T16:59:27",
   "cfg": {
    "host": "idahopowercompany.wd1.myworkdayjobs.com",
    "site": "External",
@@ -207,22 +191,6 @@
   "at": "2026-12-19T15:17:41",
   "cfg": null
  },
- "Oncor": {
-  "at": "2026-12-19T15:32:08",
-  "cfg": {
-   "board": "de43ded3-2d19-4562-a2bc-bc2c9b595f44",
-   "tenant": "ONC1003OEDC",
-   "type": "ultipro"
-  }
- },
- "Otter Tail Power": {
-  "at": "2026-12-19T15:29:50",
-  "cfg": {
-   "board": "4ccffa1c-fd6d-4414-9251-11d4fd5e00a3",
-   "tenant": "OTT1000OTTR",
-   "type": "ultipro"
-  }
- },
  "PG&E": {
   "at": "2026-12-19T15:20:01",
   "cfg": {
@@ -241,13 +209,6 @@
  "PNM / TXNM Energy": {
   "at": "2026-12-19T15:19:06",
   "cfg": null
- },
- "PPL Electric": {
-  "at": "2026-12-19T15:26:20",
-  "cfg": {
-   "host": "careers-pplweb.icims.com",
-   "type": "icims"
-  }
  },
  "Platte River Power Authority": {
   "at": "2026-12-19T15:18:17",
@@ -275,13 +236,6 @@
    "type": "successfactors"
   }
  },
- "Southern California Edison": {
-  "at": "2026-12-19T15:20:16",
-  "cfg": {
-   "base": "https://career8.successfactors.com",
-   "type": "successfactors"
-  }
- },
  "Southern Company": {
   "at": "2026-12-19T15:31:38",
   "cfg": {
@@ -289,14 +243,6 @@
    "lang": "en",
    "site": "SouthernCompanyJobs",
    "type": "oracle"
-  }
- },
- "Southwest Power Pool": {
-  "at": "2026-12-19T15:15:21",
-  "cfg": {
-   "board": "bc99b5f0-ed6b-436e-b545-2196af0704de",
-   "tenant": "SOU1052SPPI",
-   "type": "ultipro"
   }
  },
  "TVA": {

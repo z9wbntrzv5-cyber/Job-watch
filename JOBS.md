@@ -1,9 +1,12 @@
 # Control-room job watch
 
-Last run: 2026-12-21T13:16:00 UTC. 81 open jobs, 65 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-21T16:57:37 UTC. 82 open jobs, 66 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Nearest ski area | First seen |
 |---|---|---|---|---|---|
+| ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032210-1) | Eversource | Windsor, CT | Ski Sundown (CT) | 2026-12-21 |
+| ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032510) | Eversource | Windsor, CT | Ski Sundown (CT) | 2026-12-21 |
+| ⛷️ ~1.1 h | [Transmission System Operations Engineering (TSOE) - Modeling Engineer](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Tulsa-OK/Transmission-System-Operations-Engineering--TSOE----Modeling-Engineer_R20657) | AEP | Tulsa, OK / New Albany, OH | Snow Trails (OH) | 2026-12-21 |
 | ⛷️ ~2.4 h | [System Operations Planner / Planner Senior](https://careers.aps.com/job/PHOENIX-System-Operations-Planner-Planner-Senior-AZ-85021-1808/1451432800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 | Mt. Lemmon (AZ) | 2026-12-21 |
 | ⛷️ ~2.4 h | [Engineer III / Senior - NERC/WECC](https://careers.aps.com/job/PHOENIX-Engineer-III-Senior-NERCWECC-AZ-85004-3903/1451476800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85004-3903 | Mt. Lemmon (AZ) | 2026-12-21 |
 | ⛷️ ~2.6 h | [Utilities System Operator II](https://www.governmentjobs.com/jobs/5481102-0/utilities-system-operator-ii) | City of Pleasanton | Pleasanton, CA, CA, US | Dodge Ridge (CA) | 2026-12-20 |
@@ -26,7 +29,6 @@ Last run: 2026-12-21T13:16:00 UTC. 81 open jobs, 65 within 3 h of a ski area. Sk
 | ⛷️ ~0.7 h | [Manager, Transmission & Distribution Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004373) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Las Vegas, NV, United States | Lee Canyon (NV) | 2026-12-19 |
 | ⛷️ ~0.4 h | [NERC Operations Sr Analyst, Central](https://aes.wd1.myworkdayjobs.com/en-US/AES_US/job/US-Indianapolis-IN/NERC-Operations-Sr-Analyst--Central_R1063478-1) | AES (AES Indiana / AES Ohio) | US, Indianapolis, IN / US, Dayton, OH / US, Arlington, VA / US, Salt Lake City, UT / US, Louisville, CO | Snowbird (UT) | 2026-12-19 |
 | ⛷️ ~1.1 h | [Energy Delivery System Operator Assc/ System operator/ Sytem operator Sr](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/Eng-Del-System-Operator-Assc_R19434-1) | AEP | New Albany, OH | Snow Trails (OH) | 2026-12-19 |
-| ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-031095-1) | Eversource | Windsor, CT | Ski Sundown (CT) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Operator Readiness Advisor](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=5386dbd3-76dc-4ee4-8980-1f8291398db2) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Senior/Principal Reliability Coordinator Operator Training Liaison](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=d690574f-e7b1-4d10-a3ec-9139bfcf1bc8) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
 | ⛷️ ~0.1 h | [Engineer, Grid Operations Technology (Hybrid)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Engineer--Grid-Operations-Technology--Hybrid-_R-032112) | Eversource | Manchester, NH / Westwood, MA / Berlin, CT | Blue Hills (MA) | 2026-12-19 |
@@ -46,7 +48,6 @@ Last run: 2026-12-21T13:16:00 UTC. 81 open jobs, 65 within 3 h of a ski area. Sk
 | ⛷️ ~2.1 h | [Relief Power Plant Operator/System Dispatcher](https://www.governmentjobs.com/jobs/5562221-0/relief-power-plant-operator-system-dispatcher) | Sitka, City and Borough of (AK) | Sitka, AK, AK, US | Eaglecrest (AK) | 2026-12-19 |
 | ⛷️ ~0.3 h | [Control Room Operator](https://careers.pacificorp.com/job/VINEYARD-Control-Room-Operator-UT-84042/1457039000/) | PacifiCorp (Rocky Mountain Power / Pacific Power) | VINEYARD, UT, US, 84042 | Sundance (UT) | 2026-12-19 |
 | ⛷️ ~0.7 h | [System Operations Technician](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005851) | BHE Montana / BHE Renewables | Urbandale, IA, United States | Seven Oaks (IA) | 2026-12-19 |
-| ⛷️ ~2.4 h | [ECC Transmission Operator Trainee](https://careers.aps.com/job/PHOENIX-ECC-Transmission-Operator-Trainee-AZ-85021-1808/1411543200/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 | Mt. Lemmon (AZ) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | BHE Montana / BHE Renewables | Reno, NV, United States | Mt. Rose (NV) | 2026-12-19 |
 | ⛷️ ~0.7 h | [Assoc/Distribution Operator](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104) | NV Energy | Urbandale, IA, United States | Seven Oaks (IA) | 2026-12-19 |
 | ⛷️ ~0.7 h | [Manager, Transmission & Distribution Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004373) | NV Energy | Las Vegas, NV, United States | Lee Canyon (NV) | 2026-12-19 |
