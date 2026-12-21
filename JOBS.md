@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-21T09:13:23 UTC. 82 open jobs, 66 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-21T13:16:00 UTC. 81 open jobs, 65 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Nearest ski area | First seen |
 |---|---|---|---|---|---|
@@ -67,7 +67,6 @@ Last run: 2026-12-21T09:13:23 UTC. 82 open jobs, 66 within 3 h of a ski area. Sk
 | ⛷️ ~2.7 h | [Associate Electric Distribution Operations Engineer](https://careers.pge.com/job/Concord-Associate-Electric-Distribution-Operations-Engineer-CA-94518/1459277100/) | PG&E | Concord, CA, US, 94518 | Bear Valley (CA) | 2026-12-19 |
 | ⛷️ ~2.4 h | [Engineer II - Distribution Operations Engineering](https://careers.aps.com/job/PHOENIX-Engineer-II-Distribution-Operations-Engineering-AZ-85021-1808/1452069300/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 | Mt. Lemmon (AZ) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
-| ⛷️ ~1.2 h | [Electric Utility Senior System Operator - Transmission and Distribution (NERC Certification Rate)](https://www.governmentjobs.com/careers/reddingca/jobs/5296423/electric-utility-senior-system-operator-transmission-and-distribution-nerc-cer) | City of Redding (REU) | Redding, CA, CA, US | Mt. Shasta Ski Park (CA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | Dodge Ridge (CA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
 | ~12.3 h | [ERCOT System Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/ERCOT-System-Operations-Training-Instructor_R2530-1) | ERCOT | Austin, TX | Ski Apache (NM) | 2026-12-19 |
