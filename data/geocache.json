@@ -68,6 +68,10 @@
   39.76838,
   -86.15804
  ],
+ "Irving|TX": [
+  32.81402,
+  -96.94889
+ ],
  "Janesville|WI": [
   42.68279,
   -89.01872
@@ -83,6 +87,10 @@
  "Las Vegas|NV": [
   36.17497,
   -115.13722
+ ],
+ "Little Rock|AR": [
+  34.74648,
+  -92.28959
  ],
  "Louisville|CO": [
   39.97776,
@@ -120,6 +128,7 @@
   37.80437,
   -122.2708
  ],
+ "Operator Ii San Mateo|CA": null,
  "Phoenix|AZ": [
   33.44838,
   -112.07404
@@ -168,6 +177,7 @@
   37.21533,
   -93.29824
  ],
+ "System Operations Manager Lake Worth|FL": null,
  "Taylor|TX": [
   30.57076,
   -97.40944
@@ -184,6 +194,10 @@
  "Vineyard|UT": [
   40.29704,
   -111.7467
+ ],
+ "Wallingford|CT": [
+  41.45704,
+  -72.82316
  ],
  "Westminster|CO": [
   39.83665,

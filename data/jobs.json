@@ -21,7 +21,7 @@
     "ski_miles": 129
    },
    "id": "00f1a7aabbd36347",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Oakland, CA, US, 94612",
    "matched": "\\bnerc\\b",
    "posted": "Dec 19, 2026",
@@ -59,7 +59,7 @@
     "ski_miles": 6
    },
    "id": "02157cf04ffaa8d8",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Dorchester, MA",
    "matched": "\\bgrid operat",
    "posted": "Posted 30+ Days Ago",
@@ -90,7 +90,7 @@
     "ski_miles": 135
    },
    "id": "0397701a955a4dd8",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "CAYCE, SC, US, 29033",
    "matched": "\\bsystems? operat",
    "posted": "Dec 17, 2026",
@@ -128,7 +128,7 @@
     "ski_miles": 15
    },
    "id": "03d10a2630e47ba9",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Reno, NV, United States",
    "matched": "\\bsystems? operat",
    "posted": "2026-10-13",
@@ -161,7 +161,7 @@
     "ski_miles": 102
    },
    "id": "03e9d183212ba58f",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "PHOENIX, AZ, US, 85004-3903",
    "matched": "\\bnerc\\b",
    "posted": "Dec 16, 2026",
@@ -199,8 +199,8 @@
     "ski_miles": 44
    },
    "id": "042dba6c9fe32705",
-   "last_seen": "2026-12-21T16:57:37",
-   "location": "Janesville, WI, WI, US",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Janesville, WI, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-11-16",
    "req_id": "5552035",
@@ -230,7 +230,7 @@
     "ski_miles": 519
    },
    "id": "05655894f1bfc8e7",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Austin, TX",
    "matched": "\\bsystems? operat",
    "posted": "Posted 19 Days Ago",
@@ -268,7 +268,7 @@
     "ski_miles": 21
    },
    "id": "060f515edb8a6d07",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Manchester, NH",
    "matched": "\\bsystems? operat",
    "posted": "Posted 28 Days Ago",
@@ -306,7 +306,7 @@
     "ski_miles": 21
    },
    "id": "076e3a70dda194a5",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Manchester, NH",
    "matched": "\\bsystems? operat",
    "posted": "Posted 5 Days Ago",
@@ -347,7 +347,7 @@
     "ski_miles": 12
    },
    "id": "11a07fe8ff6b3158",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Lubbock, TX, 79407 | Eau Claire, WI, 54702 | Denver, CO, 80223 | Minneapolis, MN, 55418",
    "matched": "\\bgrid operat",
    "posted": "Posted 11 Days Ago",
@@ -358,7 +358,7 @@
    "url": "https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Lubbock-TX-79407/Grid-Operations-Engineer---Electric-Distribution--Entry--Staff--Senior--Principal-_JR117793-1"
   },
   "132aaffd8dd1de55": {
-   "active": true,
+   "active": false,
    "employer": "City of Lake Worth Beach",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
@@ -446,7 +446,7 @@
     "ski_miles": 87
    },
    "id": "1cfff38214bc1316",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Carmel, IN",
    "matched": "\\bsystems? operat",
    "posted": "2026-10-22",
@@ -484,7 +484,7 @@
     "ski_miles": 6
    },
    "id": "1dce94f5bd9feeeb",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Dorchester, MA",
    "matched": "\\bgrid operat",
    "posted": "Posted 30+ Days Ago",
@@ -519,7 +519,7 @@
     "ski_miles": 47
    },
    "id": "1e7f27704cd84b85",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "US, Dayton, OH",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Posted 10 Days Ago",
@@ -615,7 +615,7 @@
     "ski_miles": 87
    },
    "id": "242807b99e8c5540",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Carmel, IN",
    "matched": "\\bsystems? operat",
    "posted": "2026-10-22",
@@ -648,8 +648,8 @@
     "ski_miles": 89
    },
    "id": "267990c25734ac59",
-   "last_seen": "2026-12-21T16:57:37",
-   "location": "Sitka, AK, AK, US",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Sitka, AK, US",
    "matched": "\\b(power|system|transmission|distribution|generation|electric|energy|load) dispatch",
    "posted": "2026-11-25",
    "req_id": "5562221",
@@ -686,7 +686,7 @@
     "ski_miles": 11
    },
    "id": "27dd0e2d525c576b",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "VINEYARD, UT, US, 84042",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "Dec 9, 2026",
@@ -722,7 +722,7 @@
     "ski_miles": 49
    },
    "id": "2cce586b2c98fa5c",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Klamath Falls, OR",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "Wed, 30 Sep 2026",
@@ -753,7 +753,7 @@
     "ski_miles": 519
    },
    "id": "2e21a7b8c7f8118f",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Austin, TX",
    "matched": "\\bgrid operat",
    "posted": "Posted 18 Days Ago",
@@ -790,7 +790,7 @@
     "ski_miles": 45
    },
    "id": "2ffc1cf7b47b0635",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Tulsa, OK | New Albany, OH",
    "matched": "\\bsystems? operat",
    "posted": "Posted Today",
@@ -857,7 +857,7 @@
     "ski_miles": 102
    },
    "id": "3b44ba2cd8f6efa7",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\bsystems? operat",
    "posted": "Dec 16, 2026",
@@ -915,7 +915,7 @@
     "remote": false
    },
    "id": "4883e5b4353ae1a3",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Hammond IN-El Disp Cont Ctr",
    "matched": "\\breal[- ]time (operator|desk|operations)",
    "posted": "Posted 4 Days Ago",
@@ -982,7 +982,7 @@
     "ski_miles": 30
    },
    "id": "4d0bc71e7257430d",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Urbandale, IA, United States",
    "matched": "\\bsystems? operat",
    "posted": "2026-11-30",
@@ -1020,7 +1020,7 @@
     "ski_miles": 12
    },
    "id": "4e7c63d23b4ecb7f",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Minneapolis, MN, 55418",
    "matched": "\\btransmission (system )?operat",
    "posted": "Posted 30+ Days Ago",
@@ -1058,7 +1058,7 @@
     "ski_miles": 6
    },
    "id": "5566b45d2a991533",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Dorchester, MA",
    "matched": "\\bshift supervisor\\b.*\\b(grid|system|control|operations)",
    "posted": "Posted 14 Days Ago",
@@ -1069,7 +1069,7 @@
    "url": "https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Shift-Supervisor--Electric-Field-Operations_R-032364"
   },
   "5b1834beb7293e94": {
-   "active": true,
+   "active": false,
    "employer": "City of San Mateo",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
@@ -1192,7 +1192,7 @@
     "ski_miles": 238
    },
    "id": "65bbb30cf2480be9",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Birmingham, AL, United States",
    "matched": "\\bgrid operat",
    "posted": "2026-12-14",
@@ -1226,7 +1226,7 @@
     "ski_miles": 87
    },
    "id": "668f8a4b164eb5cc",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Carmel, IN",
    "matched": "\\bday[- ]ahead (balancing )?operator",
    "posted": "2026-12-03",
@@ -1325,7 +1325,7 @@
     "ski_miles": 48
    },
    "id": "6d8477389dd35260",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Gahanna, OH",
    "matched": "\\bsystems? operat",
    "posted": "Posted 17 Days Ago",
@@ -1361,7 +1361,7 @@
     "ski_miles": 45
    },
    "id": "701f11877db61fcc",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "New Albany, OH",
    "matched": "\\bsystems? operat",
    "posted": "Posted 6 Days Ago",
@@ -1370,6 +1370,37 @@
    "source_name": "AEP",
    "title": "Distribution System Operations Real-Time Reliability Coordinator",
    "url": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/Coordinator_R20995"
+  },
+  "7185786f468a583e": {
+   "active": true,
+   "employer": "Southwest Power Pool",
+   "first_seen": "2026-12-21T20:53:41",
+   "geo": {
+    "lat": 34.7465,
+    "lon": -92.2896,
+    "nearest_ski": "Hidden Valley (MO)",
+    "non_us": false,
+    "place": "Little Rock, AR",
+    "places": [
+     "Little Rock, AR"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 6.5,
+    "ski_in_range": [],
+    "ski_miles": 276
+   },
+   "id": "7185786f468a583e",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Little Rock, AR",
+   "matched": "\\bbalancing (authority|operator|area)",
+   "posted": "2026-09-29",
+   "req_id": "SRENG002465",
+   "source": "ultipro",
+   "source_name": "Southwest Power Pool",
+   "title": "Sr. Engineer - Balancing Authority",
+   "url": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=64c2c05a-44fa-4f2b-9de6-81363405e27e"
   },
   "74559ee657538dee": {
    "active": true,
@@ -1427,7 +1458,7 @@
     "ski_miles": 32
    },
    "id": "748a66124a950e57",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Las Vegas, NV, United States",
    "matched": "\\bdistribution (system )?operat",
    "posted": "2026-11-10",
@@ -1442,13 +1473,31 @@
    "employer": "Wallingford, Town of (CT)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "lat": 41.457,
+    "lon": -72.8232,
+    "nearest_ski": "Powder Ridge (CT)",
     "non_us": false,
-    "places": [],
-    "remote": false
+    "place": "Wallingford, CT",
+    "places": [
+     "Wallingford, CT"
+    ],
+    "remote": false,
+    "ski_count_in_range": 27,
+    "ski_friendly": true,
+    "ski_hours": 0.1,
+    "ski_in_range": [
+     "Powder Ridge (CT)",
+     "Mount Southington (CT)",
+     "Ski Sundown (CT)",
+     "Mohawk Mountain (CT)",
+     "Thunder Ridge (NY)",
+     "Butternut (MA)"
+    ],
+    "ski_miles": 5
    },
    "id": "75d2c8d2966b53ef",
-   "last_seen": "2026-12-21T16:57:37",
-   "location": "Wallingford, US",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Wallingford, CT, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-12-15",
    "req_id": "5581438",
@@ -1485,7 +1534,7 @@
     "ski_miles": 16
    },
    "id": "77a9471ab4721378",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Windsor, CT",
    "matched": "\\bsystems? operat",
    "posted": "Posted Today",
@@ -1518,7 +1567,7 @@
     "ski_miles": 102
    },
    "id": "80a5efc15efe3062",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\btransmission (system )?operat",
    "posted": "Dec 17, 2026",
@@ -1593,7 +1642,7 @@
     "ski_miles": 17
    },
    "id": "855b192282ca8874",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "US, Indianapolis, IN | US, Dayton, OH | US, Arlington, VA | US, Salt Lake City, UT | US, Louisville, CO",
    "matched": "\\bnerc\\b",
    "posted": "Posted 30+ Days Ago",
@@ -1629,7 +1678,7 @@
     "ski_miles": 45
    },
    "id": "87803311146f8dfb",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "New Albany, OH",
    "matched": "\\bsystems? operat",
    "posted": "Posted 10 Days Ago",
@@ -1701,7 +1750,7 @@
     "ski_miles": 87
    },
    "id": "8b931e0ace0d1807",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Carmel, IN",
    "matched": "grid-only employer: \\boperator\\b",
    "posted": "2026-12-14",
@@ -1734,7 +1783,7 @@
     "ski_miles": 102
    },
    "id": "8e48207382c515bc",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\bsystems? operat",
    "posted": "Dec 7, 2026",
@@ -1769,7 +1818,7 @@
     "ski_miles": 85
    },
    "id": "8e9d95a9ed8ba644",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "RICHMOND, VA, US, 23227",
    "matched": "\\bsystems? operat",
    "posted": "Nov 26, 2026",
@@ -1807,7 +1856,7 @@
     "ski_miles": 89
    },
    "id": "8f9fa56efa306423",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Woodland, CA, US",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "",
@@ -1845,7 +1894,7 @@
     "ski_miles": 53
    },
    "id": "9126dbb0d820fadd",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Everett, WA, US",
    "matched": "\\bsystems? operat",
    "posted": "Nov 24, 2026",
@@ -1876,7 +1925,7 @@
     "ski_miles": 169
    },
    "id": "933a64c6e7a76da5",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Springfield, MO",
    "matched": "\\bsystems? operat",
    "posted": "Posted 30+ Days Ago",
@@ -1885,6 +1934,28 @@
    "source_name": "City Utilities of Springfield MO",
    "title": "Power System Operator/Dispatcher",
    "url": "https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/Power-System-Operator-Dispatcher_R26_444-1"
+  },
+  "95d3c7a516353eb9": {
+   "active": true,
+   "employer": "GovernmentJobs.com employer",
+   "first_seen": "2026-12-21T20:53:41",
+   "geo": {
+    "non_us": false,
+    "places": [
+     "Operator Ii San Mateo, CA"
+    ],
+    "remote": false
+   },
+   "id": "95d3c7a516353eb9",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Operator II San Mateo, CA",
+   "matched": "\\boperator[- ]in[- ]training",
+   "posted": "",
+   "req_id": "154573",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "WWTP Operator in Training, Operator I, and Operator II",
+   "url": "https://www.governmentjobs.com/jobs/154573-1/wwtp-operator-in-training-operator-i-and-operator-ii"
   },
   "9a300ab0e722adbe": {
    "active": true,
@@ -1910,7 +1981,7 @@
     "ski_miles": 87
    },
    "id": "9a300ab0e722adbe",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Carmel, IN",
    "matched": "\\breliability (coordinator|operator)",
    "posted": "2026-11-10",
@@ -1946,7 +2017,7 @@
     "ski_miles": 19
    },
    "id": "9b932e5a415b8555",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Novi, MI, United States",
    "matched": "grid-only employer: \\boperator\\b",
    "posted": "2026-12-18",
@@ -1986,7 +2057,7 @@
     "ski_miles": 6
    },
    "id": "a07a636261e6006f",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Manchester, NH | Westwood, MA | Berlin, CT",
    "matched": "\\bgrid operat",
    "posted": "Posted 30+ Days Ago",
@@ -2024,7 +2095,7 @@
     "ski_miles": 21
    },
    "id": "a1de9422477fa5d0",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Manchester, NH",
    "matched": "\\bsystems? operat",
    "posted": "Posted 27 Days Ago",
@@ -2055,7 +2126,7 @@
     "ski_miles": 135
    },
    "id": "a34c7c7c8ea56e7f",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "CAYCE, SC, US, 29033",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Dec 1, 2026",
@@ -2091,8 +2162,8 @@
     "ski_miles": 111
    },
    "id": "a58bd43032f634b9",
-   "last_seen": "2026-12-21T16:57:37",
-   "location": "Pleasanton, CA, CA, US",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Pleasanton, CA, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-09-14",
    "req_id": "5481102",
@@ -2129,7 +2200,7 @@
     "ski_miles": 17
    },
    "id": "a6b19af8159bdf6f",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "SALT LAKE CITY, UT, US, 84116",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "Nov 27, 2026",
@@ -2167,7 +2238,7 @@
     "ski_miles": 21
    },
    "id": "ad5907c28548445b",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Manchester, NH",
    "matched": "\\bsystems? operat",
    "posted": "Posted 30+ Days Ago",
@@ -2200,8 +2271,8 @@
     "ski_miles": 126
    },
    "id": "ad6e03d3e96c0384",
-   "last_seen": "2026-12-21T16:57:37",
-   "location": "El Centro, CA (System Operations Center), CA, US",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "El Centro, CA, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-10-30",
    "req_id": "5535266",
@@ -2209,6 +2280,28 @@
    "source_name": "GovernmentJobs.com (city & public utilities)",
    "title": "Distribution System Operator",
    "url": "https://www.governmentjobs.com/jobs/5535266-0/distribution-system-operator"
+  },
+  "adfe44850e5c748b": {
+   "active": true,
+   "employer": "GovernmentJobs.com employer",
+   "first_seen": "2026-12-21T20:53:41",
+   "geo": {
+    "non_us": false,
+    "places": [
+     "System Operations Manager Lake Worth, FL"
+    ],
+    "remote": false
+   },
+   "id": "adfe44850e5c748b",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "SYSTEM OPERATIONS MANAGER Lake Worth, FL",
+   "matched": "\\bsystems? operat",
+   "posted": "",
+   "req_id": "153957",
+   "source": "governmentjobs_search",
+   "source_name": "GovernmentJobs.com (city & public utilities)",
+   "title": "SYSTEM OPERATIONS MANAGER",
+   "url": "https://www.governmentjobs.com/jobs/153957-1/system-operations-manager"
   },
   "b1de8ee84fc231cb": {
    "active": true,
@@ -2235,7 +2328,7 @@
     "ski_miles": 85
    },
    "id": "b1de8ee84fc231cb",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "RICHMOND, VA, US, 23219",
    "matched": "\\boutage coordinat",
    "posted": "Dec 17, 2026",
@@ -2307,7 +2400,7 @@
     "ski_miles": 30
    },
    "id": "bb07fe0cf118ba44",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Urbandale, IA, United States",
    "matched": "\\bdistribution (system )?operat",
    "posted": "2026-11-19",
@@ -2351,6 +2444,37 @@
    "title": "Assoc/Distribution Operator",
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104"
   },
+  "be147bab7b213d69": {
+   "active": true,
+   "employer": "Oncor",
+   "first_seen": "2026-12-21T20:53:41",
+   "geo": {
+    "lat": 32.814,
+    "lon": -96.9489,
+    "nearest_ski": "Snow Creek (MO)",
+    "non_us": false,
+    "place": "Irving, TX",
+    "places": [
+     "Irving, TX"
+    ],
+    "remote": false,
+    "ski_count_in_range": 0,
+    "ski_friendly": false,
+    "ski_hours": 11.1,
+    "ski_in_range": [],
+    "ski_miles": 470
+   },
+   "id": "be147bab7b213d69",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Irving, TX",
+   "matched": "\\bdistribution (system )?operat",
+   "posted": "2026-12-15",
+   "req_id": "SUPER009016",
+   "source": "ultipro",
+   "source_name": "Oncor",
+   "title": "Supervisor Distribution System - EAST Distribution Operations Center (DOC)",
+   "url": "https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=c40357f1-7787-4076-93ef-0f1a2e587078"
+  },
   "c33deee43e15cd6e": {
    "active": true,
    "employer": "NYISO",
@@ -2379,7 +2503,7 @@
     "ski_miles": 24
    },
    "id": "c33deee43e15cd6e",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Rensselaer, New York, United States",
    "matched": "\\bsystems? operat",
    "posted": "2026-12-10",
@@ -2414,7 +2538,7 @@
     "ski_miles": 85
    },
    "id": "c4bff13fe39e523e",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "RICHMOND, VA, US, 23219",
    "matched": "\\bnerc\\b",
    "posted": "Dec 9, 2026",
@@ -2451,7 +2575,7 @@
     "ski_miles": 113
    },
    "id": "c518bb5cd8802a8a",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Concord, CA, US, 94518",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Dec 16, 2026",
@@ -2484,7 +2608,7 @@
     "ski_miles": 102
    },
    "id": "c658ee8e29862072",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Dec 18, 2026",
@@ -2522,7 +2646,7 @@
     "ski_miles": 16
    },
    "id": "c94e0edad063ee4e",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Windsor, CT",
    "matched": "\\bsystems? operat",
    "posted": "Posted 7 Days Ago",
@@ -2560,7 +2684,7 @@
     "ski_miles": 16
    },
    "id": "ca3669ca523b7f1a",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Windsor, CT",
    "matched": "\\bsystems? operat",
    "posted": "Posted Today",
@@ -2591,7 +2715,7 @@
     "ski_miles": 161
    },
    "id": "ce2f7b50bb57e389",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Hobbs, NM, 88240 | Seminole Service Center",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Posted 18 Days Ago",
@@ -2644,7 +2768,7 @@
     "remote": false
    },
    "id": "d186a15eedc00690",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "This position is located in Northboro, MA",
    "matched": "\\bcontrol (center|centre|room) operat",
    "posted": "",
@@ -2655,7 +2779,7 @@
    "url": "https://jobs-ats.nationalgrid.com/job/Northboro-Security-Control-Center-Operator-MA-01532/1459346700/"
   },
   "d3b195af0c80d7c8": {
-   "active": true,
+   "active": false,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
@@ -2751,7 +2875,7 @@
     "ski_miles": 129
    },
    "id": "ea05106f7138f84c",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Oakland, CA, US, 94612",
    "matched": "\\bnerc\\b",
    "posted": "Dec 12, 2026",
@@ -2762,7 +2886,7 @@
    "url": "https://careers.pge.com/job/Oakland-Senior-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396214300/"
   },
   "ec990f9a3a4d4e27": {
-   "active": true,
+   "active": false,
    "employer": "AES (AES Indiana / AES Ohio)",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
@@ -2804,7 +2928,7 @@
    "url": "https://aes.wd1.myworkdayjobs.com/en-US/AES_US/job/US-Indianapolis-IN/NERC-Operations-Sr-Analyst--East_R1063477"
   },
   "ef91b417f5fec5a2": {
-   "active": false,
+   "active": true,
    "employer": "City of Redding (REU)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
@@ -2827,8 +2951,8 @@
     "ski_miles": 52
    },
    "id": "ef91b417f5fec5a2",
-   "last_seen": "2026-12-21T09:13:23",
-   "location": "Redding, CA, CA, US",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Redding, CA, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-04-03",
    "req_id": "5296423",
@@ -2861,7 +2985,7 @@
     "ski_miles": 87
    },
    "id": "efdfb5a4bb3ae8f5",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Carmel, IN",
    "matched": "grid-only employer: \\boperator\\b",
    "posted": "2026-12-14",
@@ -2899,7 +3023,7 @@
     "ski_miles": 10
    },
    "id": "f4bf8c684150bcb2",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Audubon, PA",
    "matched": "\\bsystems? operat",
    "posted": "Posted 30+ Days Ago",
@@ -2937,7 +3061,7 @@
     "ski_miles": 28
    },
    "id": "f510efb19b262592",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Westminster, CO, United States",
    "matched": "\\bsystems? operat",
    "posted": "2026-06-18",
@@ -2975,7 +3099,7 @@
     "ski_miles": 26
    },
    "id": "f56ee753c971e0f6",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Renovo, PA, United States",
    "matched": "\\btransmission (system )?operat",
    "posted": "2026-11-16",
@@ -3006,7 +3130,7 @@
     "ski_miles": 528
    },
    "id": "f6276d18909f28b1",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Taylor, TX",
    "matched": "\\bgrid operat",
    "posted": "Posted 10 Days Ago",
@@ -3037,7 +3161,7 @@
     "ski_miles": 233
    },
    "id": "f6519b494f3f3181",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "NORTH CHARLESTON, SC, US, 29406",
    "matched": "\\bdistribution (system )?operat",
    "posted": "Dec 1, 2026",
@@ -3071,7 +3195,7 @@
     "ski_miles": 87
    },
    "id": "f7afe1b595855c3e",
-   "last_seen": "2026-12-21T16:57:37",
+   "last_seen": "2026-12-21T20:53:41",
    "location": "Carmel, IN",
    "matched": "\\bsystems? operat",
    "posted": "2026-11-13",
@@ -3109,8 +3233,8 @@
     "ski_miles": 57
    },
    "id": "f869c81589c2dca4",
-   "last_seen": "2026-12-21T16:57:37",
-   "location": "Oakdale, CA, CA, US",
+   "last_seen": "2026-12-21T20:53:41",
+   "location": "Oakdale, CA, US",
    "matched": "\\bsystems? operat",
    "posted": "2026-12-18",
    "req_id": "5585656",
@@ -3158,6 +3282,6 @@
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044"
   }
  },
- "last_run": "2026-12-21T16:57:37",
- "runs": 15
+ "last_run": "2026-12-21T20:53:41",
+ "runs": 16
 }

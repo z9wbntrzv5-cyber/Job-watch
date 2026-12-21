@@ -19,6 +19,15 @@
   "at": "2026-12-19T15:23:56",
   "cfg": null
  },
+ "Avista": {
+  "at": "2026-12-21T20:56:25",
+  "cfg": {
+   "board": "362abf68-95c3-4b17-a39d-76a6efe5ff18",
+   "host": "recruiting2.ultipro.com",
+   "tenant": "AVI1000AMAST",
+   "type": "ultipro"
+  }
+ },
  "BHE Montana / BHE Renewables": {
   "at": "2026-12-19T15:17:23",
   "cfg": {
@@ -127,6 +136,15 @@
   "at": "2026-12-19T15:16:39",
   "cfg": null
  },
+ "Grant County PUD": {
+  "at": "2026-12-21T20:57:16",
+  "cfg": {
+   "board": "ab2dad24-7911-4792-a444-fc8e7f128834",
+   "host": "recruiting2.ultipro.com",
+   "tenant": "PUB1006PUBL",
+   "type": "ultipro"
+  }
+ },
  "Great River Energy": {
   "at": "2026-12-19T15:29:32",
   "cfg": null
@@ -191,6 +209,24 @@
   "at": "2026-12-19T15:17:41",
   "cfg": null
  },
+ "Oncor": {
+  "at": "2026-12-21T21:03:49",
+  "cfg": {
+   "board": "de43ded3-2d19-4562-a2bc-bc2c9b595f44",
+   "host": "recruiting2.ultipro.com",
+   "tenant": "ONC1003OEDC",
+   "type": "ultipro"
+  }
+ },
+ "Otter Tail Power": {
+  "at": "2026-12-21T21:01:54",
+  "cfg": {
+   "board": "4ccffa1c-fd6d-4414-9251-11d4fd5e00a3",
+   "host": "recruiting2.ultipro.com",
+   "tenant": "OTT1000OTTR",
+   "type": "ultipro"
+  }
+ },
  "PG&E": {
   "at": "2026-12-19T15:20:01",
   "cfg": {
@@ -209,6 +245,13 @@
  "PNM / TXNM Energy": {
   "at": "2026-12-19T15:19:06",
   "cfg": null
+ },
+ "PPL Electric": {
+  "at": "2026-12-21T20:59:51",
+  "cfg": {
+   "base": "https://careers.pplweb.com",
+   "type": "successfactors"
+  }
  },
  "Platte River Power Authority": {
   "at": "2026-12-19T15:18:17",
@@ -236,6 +279,13 @@
    "type": "successfactors"
   }
  },
+ "Southern California Edison": {
+  "at": "2026-12-21T20:57:48",
+  "cfg": {
+   "base": "https://career8.successfactors.com",
+   "type": "successfactors"
+  }
+ },
  "Southern Company": {
   "at": "2026-12-19T15:31:38",
   "cfg": {
@@ -243,6 +293,15 @@
    "lang": "en",
    "site": "SouthernCompanyJobs",
    "type": "oracle"
+  }
+ },
+ "Southwest Power Pool": {
+  "at": "2026-12-21T20:54:39",
+  "cfg": {
+   "board": "bc99b5f0-ed6b-436e-b545-2196af0704de",
+   "host": "recruiting2.ultipro.com",
+   "tenant": "SOU1052SPPI",
+   "type": "ultipro"
   }
  },
  "TVA": {
