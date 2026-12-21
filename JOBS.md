@@ -1,10 +1,10 @@
 # Control-room job watch
 
-Last run: 2026-12-21T01:39:54 UTC. 81 open jobs, 64 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-21T05:10:20 UTC. 81 open jobs, 65 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Nearest ski area | First seen |
 |---|---|---|---|---|---|
-| ⛷️ ~0.2 h | [(Sr.) Lead System Operator Trainer I (II)](https://pjm.wd5.myworkdayjobs.com/en-US/pjmcareers/job/Audubon-PA/XMLNAME--Sr--Lead-System-Operator-Trainer-I--II-_REQ-2026-4288) | PJM Interconnection | Audubon, PA | Spring Mountain (PA) | 2026-12-21 |
+| ⛷️ ~2.4 h | [Engineer III / Senior - NERC/WECC](https://careers.aps.com/job/PHOENIX-Engineer-III-Senior-NERCWECC-AZ-85004-3903/1451476800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85004-3903 | Mt. Lemmon (AZ) | 2026-12-21 |
 | ⛷️ ~2.6 h | [Utilities System Operator II](https://www.governmentjobs.com/jobs/5481102-0/utilities-system-operator-ii) | City of Pleasanton | Pleasanton, CA, CA, US | Dodge Ridge (CA) | 2026-12-20 |
 | ⛷️ ~0.1 h | [Engineer- Grid Operations Technology (Hybrid Schedule)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031606) | Eversource | Dorchester, MA | Blue Hills (MA) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Reno, NV, United States | Mt. Rose (NV) | 2026-12-19 |
@@ -36,6 +36,7 @@ Last run: 2026-12-21T01:39:54 UTC. 81 open jobs, 64 within 3 h of a ski area. Sk
 | ⛷️ ~0.5 h | [Senior Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Senior-Distribution-System-Operator_R-031676) | Eversource | Manchester, NH | Crotched Mountain (NH) | 2026-12-19 |
 | ⛷️ ~0.4 h | [NERC Operations Sr Analyst, East](https://aes.wd1.myworkdayjobs.com/en-US/AES_US/job/US-Indianapolis-IN/NERC-Operations-Sr-Analyst--East_R1063477) | AES (AES Indiana / AES Ohio) | US, Indianapolis, IN / US, Dayton, OH / US, Arlington, VA / US, Salt Lake City, UT / US, Louisville, CO | Snowbird (UT) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Senior Operator Readiness Advisor](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=37bb5dc4-0eba-4dbb-9bc6-5f361113e323) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
+| ⛷️ ~0.2 h | [(Sr.) Lead System Operator Trainer I (II)](https://pjm.wd5.myworkdayjobs.com/en-US/pjmcareers/job/Audubon-PA/XMLNAME--Sr--Lead-System-Operator-Trainer-I--II-_REQ-2026-4288) | PJM Interconnection | Audubon, PA | Spring Mountain (PA) | 2026-12-19 |
 | ⛷️ ~0.7 h | [System Operator I, II or Senior](https://fa-exbd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/670) | Tri-State Generation & Transmission | Westminster, CO, United States | Echo Mountain (CO) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~2.1 h | [System Operator- Balancing Authority and Unit Dispatch](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=2d689bda-2056-48a5-b318-dbacb64fc5cd) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
@@ -69,7 +70,6 @@ Last run: 2026-12-21T01:39:54 UTC. 81 open jobs, 64 within 3 h of a ski area. Sk
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | Dodge Ridge (CA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
 | ~12.3 h | [ERCOT System Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/ERCOT-System-Operations-Training-Instructor_R2530-1) | ERCOT | Austin, TX | Ski Apache (NM) | 2026-12-19 |
-| ~10.6 h | [Distribution Dispatcher Associate-Distribution Dispatcher Sr.](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Shreveport-LA/Distribution-Dispatcher-Associate-Distribution-Dispatcher-Sr_R21710) | AEP | Shreveport, LA | Hidden Valley (MO) | 2026-12-19 |
 | ~12.3 h | [Senior Grid Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Senior-Grid-Operations-Training-Instructor_R2564-1) | ERCOT | Austin, TX | Ski Apache (NM) | 2026-12-19 |
 | ? | [Real-Time Operations Engineer Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-El-Disp-Cont-Ctr/Real-Time-Operations-Engineer-Job-Family_R00944267) | NiSource (NIPSCO) | Hammond IN-El Disp Cont Ctr |  | 2026-12-19 |
 | ~4.0 h | [Power System Operator/Dispatcher](https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/Power-System-Operator-Dispatcher_R26_444-1) | City Utilities of Springfield MO | Springfield, MO | Hidden Valley (MO) | 2026-12-19 |
