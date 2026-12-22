@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-22T16:59:50 UTC. 82 open jobs, 62 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-22T20:55:20 UTC. 81 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Nearest ski area | First seen |
 |---|---|---|---|---|---|
@@ -38,7 +38,6 @@ Last run: 2026-12-22T16:59:50 UTC. 82 open jobs, 62 within 3 h of a ski area. Sk
 | ⛷️ ~2.1 h | [Senior Operator Readiness Advisor](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=37bb5dc4-0eba-4dbb-9bc6-5f361113e323) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
 | ⛷️ ~0.2 h | [(Sr.) Lead System Operator Trainer I (II)](https://pjm.wd5.myworkdayjobs.com/en-US/pjmcareers/job/Audubon-PA/XMLNAME--Sr--Lead-System-Operator-Trainer-I--II-_REQ-2026-4288) | PJM Interconnection | Audubon, PA | Spring Mountain (PA) | 2026-12-19 |
 | ⛷️ ~0.7 h | [System Operator I, II or Senior](https://fa-exbd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/670) | Tri-State Generation & Transmission | Westminster, CO, United States | Echo Mountain (CO) | 2026-12-19 |
-| ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~2.1 h | [System Operator- Balancing Authority and Unit Dispatch](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=2d689bda-2056-48a5-b318-dbacb64fc5cd) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
 | ⛷️ ~1.0 h | [Collection System Operator](https://www.governmentjobs.com/jobs/5552035-0/collection-system-operator) | City of Janesville Wisconsin | Janesville, WI, WI, US | Wilmot Mountain (WI) | 2026-12-19 |
 | ⛷️ ~0.7 h | [System Operations Technician](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005851) | NV Energy | Urbandale, IA, United States | Seven Oaks (IA) | 2026-12-19 |
@@ -60,10 +59,10 @@ Last run: 2026-12-22T16:59:50 UTC. 82 open jobs, 62 within 3 h of a ski area. Sk
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | NV Energy | Reno, NV, United States | Mt. Rose (NV) | 2026-12-19 |
 | ⛷️ ~0.7 h | [Assoc/Distribution Operator](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104) | BHE Montana / BHE Renewables | Urbandale, IA, United States | Seven Oaks (IA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Manager, System Operator Training](https://job-boards.greenhouse.io/nyiso/jobs/5236770007) | NYISO | Rensselaer, New York, United States | Jiminy Peak (MA) | 2026-12-19 |
-| ⛷️ ~2.0 h | [NERC Reliability Compliance Consultant](https://careers.dominionenergy.com/job/RICHMOND-NERC-Reliability-Compliance-Consultant-VA-23219/1457121000/) | Dominion Energy | RICHMOND, VA, US, 23219 | Wintergreen (VA) | 2026-12-19 |
 | ⛷️ ~2.7 h | [Associate Electric Distribution Operations Engineer](https://careers.pge.com/job/Concord-Associate-Electric-Distribution-Operations-Engineer-CA-94518/1459277100/) | PG&E | Concord, CA, US, 94518 | Bear Valley (CA) | 2026-12-19 |
 | ⛷️ ~2.4 h | [Engineer II - Distribution Operations Engineering](https://careers.aps.com/job/PHOENIX-Engineer-II-Distribution-Operations-Engineering-AZ-85021-1808/1452069300/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 | Mt. Lemmon (AZ) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
+| ⛷️ ~1.2 h | [Electric Utility Senior System Operator - Transmission and Distribution (NERC Certification Rate)](https://www.governmentjobs.com/careers/reddingca/jobs/5296423/electric-utility-senior-system-operator-transmission-and-distribution-nerc-cer) | City of Redding (REU) | Redding, CA, CA, US | Mt. Shasta Ski Park (CA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | Dodge Ridge (CA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
 | ? | [Transmission System Operator](https://gasoc.applicantpro.com/jobs/4161118) | Georgia System Operations Corp (GSOC) |  |  | 2026-12-22 |
