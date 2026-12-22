@@ -1,20 +1,18 @@
 # Control-room job watch
 
-Last run: 2026-12-22T05:00:47 UTC. 82 open jobs, 64 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-22T08:59:44 UTC. 80 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Nearest ski area | First seen |
 |---|---|---|---|---|---|
 | ⛷️ ~1.1 h | [Transmission System Operations Engineering (TSOE) - Modeling Engineer](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Tulsa-OK/Transmission-System-Operations-Engineering--TSOE----Modeling-Engineer_R20657) | AEP | Tulsa, OK / New Albany, OH | Snow Trails (OH) | 2026-12-21 |
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032210-1) | Eversource | Windsor, CT | Ski Sundown (CT) | 2026-12-21 |
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032510) | Eversource | Windsor, CT | Ski Sundown (CT) | 2026-12-21 |
-| ⛷️ ~2.4 h | [System Operations Planner / Planner Senior](https://careers.aps.com/job/PHOENIX-System-Operations-Planner-Planner-Senior-AZ-85021-1808/1451432800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 | Mt. Lemmon (AZ) | 2026-12-21 |
 | ⛷️ ~2.4 h | [Engineer III / Senior - NERC/WECC](https://careers.aps.com/job/PHOENIX-Engineer-III-Senior-NERCWECC-AZ-85004-3903/1451476800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85004-3903 | Mt. Lemmon (AZ) | 2026-12-21 |
 | ⛷️ ~2.6 h | [Utilities System Operator II](https://www.governmentjobs.com/jobs/5481102-0/utilities-system-operator-ii) | City of Pleasanton | Pleasanton, CA, CA, US | Dodge Ridge (CA) | 2026-12-20 |
 | ⛷️ ~0.1 h | [Engineer- Grid Operations Technology (Hybrid Schedule)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031606) | Eversource | Dorchester, MA | Blue Hills (MA) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Reno, NV, United States | Mt. Rose (NV) | 2026-12-19 |
 | ⛷️ ~0.5 h | [Associate System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-System-Operator_R-031612) | Eversource | Manchester, NH | Crotched Mountain (NH) | 2026-12-19 |
 | ⛷️ ~0.5 h | [Associate System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-System-Operator_R-032815) | Eversource | Manchester, NH | Crotched Mountain (NH) | 2026-12-19 |
-| ⛷️ ~0.3 h | [Grid Operations Engineer - Electric Distribution (Entry, Staff, Senior, Principal)](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Lubbock-TX-79407/Grid-Operations-Engineer---Electric-Distribution--Entry--Staff--Senior--Principal-_JR117793-1) | Xcel Energy | Lubbock, TX, 79407 / Eau Claire, WI, 54702 / Denver, CO, 80223 / Minneapolis, MN, 55418 | Hyland Hills (MN) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Senior Reliability Coordinator - NERC Certified System Operator (NCSO)](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=d82467e0-20ed-4747-9979-10ab42395c43) | MISO | Carmel, IN | Perfect North (IN) | 2026-12-19 |
 | ⛷️ ~0.1 h | [Senior Engineer- Grid Operations Technology (Hybrid Schedule)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Senior-Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031625) | Eversource | Dorchester, MA | Blue Hills (MA) | 2026-12-19 |
 | ⛷️ ~1.1 h | [Distribution Operator](https://aes.wd1.myworkdayjobs.com/en-US/AES_US/job/US-Dayton-OH/Distribution-Operator_R1065733-1) | AES (AES Indiana / AES Ohio) | US, Dayton, OH | Mad River Mountain (OH) | 2026-12-19 |
@@ -65,7 +63,6 @@ Last run: 2026-12-22T05:00:47 UTC. 82 open jobs, 64 within 3 h of a ski area. Sk
 | ⛷️ ~2.7 h | [Associate Electric Distribution Operations Engineer](https://careers.pge.com/job/Concord-Associate-Electric-Distribution-Operations-Engineer-CA-94518/1459277100/) | PG&E | Concord, CA, US, 94518 | Bear Valley (CA) | 2026-12-19 |
 | ⛷️ ~2.4 h | [Engineer II - Distribution Operations Engineering](https://careers.aps.com/job/PHOENIX-Engineer-II-Distribution-Operations-Engineering-AZ-85021-1808/1452069300/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 | Mt. Lemmon (AZ) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
-| ⛷️ ~1.2 h | [Electric Utility Senior System Operator - Transmission and Distribution (NERC Certification Rate)](https://www.governmentjobs.com/careers/reddingca/jobs/5296423/electric-utility-senior-system-operator-transmission-and-distribution-nerc-cer) | City of Redding (REU) | Redding, CA, CA, US | Mt. Shasta Ski Park (CA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | Dodge Ridge (CA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States | Ski Sawmill (PA) | 2026-12-19 |
 | ~6.5 h | [Sr. Engineer - Balancing Authority](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=64c2c05a-44fa-4f2b-9de6-81363405e27e) | Southwest Power Pool | Little Rock, AR | Hidden Valley (MO) | 2026-12-21 |
@@ -83,6 +80,7 @@ Last run: 2026-12-22T05:00:47 UTC. 82 open jobs, 64 within 3 h of a ski area. Sk
 | ~5.6 h | [Research Engineer – Grid Operations](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/23177) | Southern Company | Birmingham, AL, United States | Ober Mountain (TN) | 2026-12-19 |
 | ? | [System Operator/Dispatcher](https://www.governmentjobs.com/jobs/5581438-0/system-operator-dispatcher) | Wallingford, Town of (CT) | Wallingford, US |  | 2026-12-19 |
 | ~3.2 h | [Associate Distribution Operator / Distribution Operator (DESC)](https://careers.dominionenergy.com/job/CAYCE-Associate-Distribution-Operator-Distribution-Operator-%28DESC%29-SC-29033/1454855700/) | Dominion Energy | CAYCE, SC, US, 29033 | Sapphire Valley (NC) | 2026-12-19 |
+| ~13.2 h | [Distribution Operator I-Sr](https://jobs.entergy.com/job/Baton-Rouge-Distribution-Operator-I-Sr-Loui/1446632300/) | Entergy | Baton Rouge, Louisiana, United States | Hidden Valley (MO) | 2026-12-19 |
 | ? | [Security Control Center Operator](https://jobs-ats.nationalgrid.com/job/Northboro-Security-Control-Center-Operator-MA-01532/1459346700/) | National Grid (US) | This position is located in Northboro, MA |  | 2026-12-19 |
 | ~3.1 h | [Senior Power Systems/NERC Regulatory Compliance Specialist - Location Flexible](https://careers.pge.com/job/Oakland-Senior-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396214300/) | PG&E | Oakland, CA, US, 94612 | Dodge Ridge (CA) | 2026-12-19 |
 | ~5.5 h | [Associate Distribution Operator/Distribution Operator (DESC)](https://careers.dominionenergy.com/job/NORTH-CHARLESTON-Associate-Distribution-OperatorDistribution-Operator-%28DESC%29-SC-29406/1454857400/) | Dominion Energy | NORTH CHARLESTON, SC, US, 29406 | Sapphire Valley (NC) | 2026-12-19 |
@@ -91,8 +89,4 @@ Last run: 2026-12-22T05:00:47 UTC. 82 open jobs, 64 within 3 h of a ski area. Sk
 
 | Source | Status | Detail |
 |---|---|---|
-| Seattle City Light | error | governmentjobs seattle: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&keywords |
-| Tacoma Public Utilities | error | governmentjobs tacoma: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&keywords=o |
-| City of Redding (REU) | error | governmentjobs reddingca: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=reddingca&keyw |
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
-| GovernmentJobs.com (city & public utilities) | error | governmentjobs search: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=electric+system+operator&page= |
