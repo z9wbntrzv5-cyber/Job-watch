@@ -308,13 +308,6 @@
   "at": "2026-12-19T15:31:16",
   "cfg": null
  },
- "Tacoma Public Utilities": {
-  "at": "2026-12-19T15:19:46",
-  "cfg": {
-   "agency": "tacoma",
-   "type": "governmentjobs"
-  }
- },
  "Tucson Electric Power": {
   "at": "2026-12-19T15:18:58",
   "cfg": null
