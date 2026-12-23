@@ -2,11 +2,45 @@
  "jobs": {
   "00f1a7aabbd36347": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "PG&E",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 3.1,
+      "miles": 130,
+      "name": "Bear Valley (CA)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.1,
+      "miles": 129,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 3.1,
+      "miles": 129,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 3.2,
+      "miles": 134,
+      "name": "Kirkwood (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 37.8044,
     "lon": -122.2708,
+    "nearest_size": "M",
     "nearest_ski": "Dodge Ridge (CA)",
     "non_us": false,
     "place": "Oakland, CA",
@@ -21,9 +55,13 @@
     "ski_miles": 129
    },
    "id": "00f1a7aabbd36347",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Oakland, CA, US, 94612",
    "matched": "\\bnerc\\b",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:28:03",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "Dec 19, 2026",
    "req_id": "1396213900",
    "source": "successfactors",
@@ -33,11 +71,45 @@
   },
   "02157cf04ffaa8d8": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 2.5,
+      "miles": 104,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Gunstock (NH)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.1,
+      "miles": 6,
+      "name": "Blue Hills (MA)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 42.6,
+      "miles": 1801,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.2973,
     "lon": -71.0745,
+    "nearest_size": "S",
     "nearest_ski": "Blue Hills (MA)",
     "non_us": false,
     "place": "Dorchester, MA",
@@ -49,19 +121,25 @@
     "ski_friendly": true,
     "ski_hours": 0.1,
     "ski_in_range": [
-     "Blue Hills (MA)",
-     "Nashoba Valley (MA)",
-     "Wachusett (MA)",
-     "Yawgoo Valley (RI)",
-     "Crotched Mountain (NH)",
-     "Pats Peak (NH)"
+     "Blue Hills (MA, S)",
+     "Nashoba Valley (MA, S)",
+     "Wachusett (MA, S)",
+     "Yawgoo Valley (RI, S)",
+     "Crotched Mountain (NH, S)",
+     "Pats Peak (NH, S)",
+     "Gunstock (NH, M)",
+     "Mount Sunapee (NH, M)"
     ],
     "ski_miles": 6
    },
    "id": "02157cf04ffaa8d8",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Dorchester, MA",
    "matched": "\\bgrid operat",
+   "pay": "$100,490\u2013$111,660/yr",
+   "pay_checked": "2026-12-23T00:28:58",
+   "pay_max": 111660,
+   "pay_min": 100490,
    "posted": "Posted 30+ Days Ago",
    "req_id": "R-031606",
    "source": "workday",
@@ -71,11 +149,47 @@
   },
   "0397701a955a4dd8": {
    "active": true,
+   "cert": {
+    "creds": [
+     "RC"
+    ],
+    "label": "Get NERC cert (RC) within 6 mo",
+    "months": 6,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "Dominion Energy",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 7.4,
+      "miles": 313,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.7,
+      "miles": 156,
+      "name": "Sugar Mountain (NC)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 3.2,
+      "miles": 135,
+      "name": "Sapphire Valley (NC)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 33.5,
+      "miles": 1418,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 33.9657,
     "lon": -81.074,
+    "nearest_size": "S",
     "nearest_ski": "Sapphire Valley (NC)",
     "non_us": false,
     "place": "Cayce, SC",
@@ -90,9 +204,13 @@
     "ski_miles": 135
    },
    "id": "0397701a955a4dd8",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "CAYCE, SC, US, 29033",
    "matched": "\\bsystems? operat",
+   "pay": "$73,200\u2013$95,000/yr",
+   "pay_checked": "2026-12-23T00:29:41",
+   "pay_max": 95000,
+   "pay_min": 73200,
    "posted": "Dec 17, 2026",
    "req_id": "1459696400",
    "source": "successfactors",
@@ -102,11 +220,45 @@
   },
   "03d10a2630e47ba9": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "NERC cert required",
+    "months": null,
+    "status": "required"
+   },
+   "detail_v": 2,
    "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 0.4,
+      "miles": 15,
+      "name": "Mt. Rose (NV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 0.4,
+      "miles": 15,
+      "name": "Mt. Rose (NV)",
+      "size": "L"
+     },
+     "S": {
+      "hours": 0.4,
+      "miles": 15,
+      "name": "Mt. Rose (NV)",
+      "size": "L"
+     },
+     "XL": {
+      "hours": 0.6,
+      "miles": 24,
+      "name": "Northstar (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 39.5296,
     "lon": -119.8138,
+    "nearest_size": "L",
     "nearest_ski": "Mt. Rose (NV)",
     "non_us": false,
     "place": "Reno, NV",
@@ -114,23 +266,29 @@
      "Reno, NV"
     ],
     "remote": false,
-    "ski_count_in_range": 12,
+    "ski_count_in_range": 13,
     "ski_friendly": true,
     "ski_hours": 0.4,
     "ski_in_range": [
-     "Mt. Rose (NV)",
-     "Diamond Peak (NV)",
-     "Northstar (CA)",
-     "Boreal (CA)",
-     "Sugar Bowl (CA)",
-     "Palisades Tahoe (CA)"
+     "Mt. Rose (NV, L)",
+     "Diamond Peak (NV, M)",
+     "Northstar (CA, XL)",
+     "Boreal (CA, S)",
+     "Sugar Bowl (CA, L)",
+     "Palisades Tahoe (CA, XL)",
+     "Homewood (CA, M)",
+     "Heavenly (CA, XL)"
     ],
     "ski_miles": 15
    },
    "id": "03d10a2630e47ba9",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Reno, NV, United States",
    "matched": "\\bsystems? operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:58",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-10-13",
    "req_id": "10005166",
    "source": "oracle",
@@ -140,11 +298,45 @@
   },
   "03e9d183212ba58f": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Arizona Public Service (APS)",
    "first_seen": "2026-12-21T05:10:20",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.9,
+      "miles": 375,
+      "name": "Purgatory (CO)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.1,
+      "miles": 132,
+      "name": "Arizona Snowbowl (AZ)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.4,
+      "miles": 102,
+      "name": "Mt. Lemmon (AZ)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 9.3,
+      "miles": 391,
+      "name": "Telluride (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 33.4484,
     "lon": -112.074,
+    "nearest_size": "S",
     "nearest_ski": "Mt. Lemmon (AZ)",
     "non_us": false,
     "place": "Phoenix, AZ",
@@ -156,14 +348,18 @@
     "ski_friendly": true,
     "ski_hours": 2.4,
     "ski_in_range": [
-     "Mt. Lemmon (AZ)"
+     "Mt. Lemmon (AZ, S)"
     ],
     "ski_miles": 102
    },
    "id": "03e9d183212ba58f",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "PHOENIX, AZ, US, 85004-3903",
    "matched": "\\bnerc\\b",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:28:01",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "Dec 16, 2026",
    "req_id": "1451476800",
    "source": "successfactors",
@@ -173,11 +369,45 @@
   },
   "042dba6c9fe32705": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "City of Janesville Wisconsin",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.4,
+      "miles": 354,
+      "name": "Lutsen Mountains (MN)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 1.4,
+      "miles": 60,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 1.0,
+      "miles": 44,
+      "name": "Wilmot Mountain (WI)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 21.0,
+      "miles": 889,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.6828,
     "lon": -89.0187,
+    "nearest_size": "S",
     "nearest_ski": "Wilmot Mountain (WI)",
     "non_us": false,
     "place": "Janesville, WI",
@@ -189,19 +419,25 @@
     "ski_friendly": true,
     "ski_hours": 1.0,
     "ski_in_range": [
-     "Wilmot Mountain (WI)",
-     "Tyrol Basin (WI)",
-     "Devil's Head (WI)",
-     "Cascade Mountain (WI)",
-     "Villa Olivia (IL)",
-     "Sunburst (WI)"
+     "Wilmot Mountain (WI, S)",
+     "Tyrol Basin (WI, S)",
+     "Devil's Head (WI, M)",
+     "Cascade Mountain (WI, M)",
+     "Villa Olivia (IL, S)",
+     "Sunburst (WI, S)",
+     "Little Switzerland (WI, S)",
+     "Chestnut Mountain (IL, S)"
     ],
     "ski_miles": 44
    },
    "id": "042dba6c9fe32705",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Janesville, WI, WI, US",
    "matched": "\\bsystems? operat",
+   "pay": "$44,449/yr",
+   "pay_checked": "2026-12-23T00:30:03",
+   "pay_max": 44449,
+   "pay_min": 44449,
    "posted": "2026-11-16",
    "req_id": "5552035",
    "source": "governmentjobs_search",
@@ -211,11 +447,47 @@
   },
   "05655894f1bfc8e7": {
    "active": true,
+   "cert": {
+    "creds": [
+     "RC"
+    ],
+    "label": "Get NERC cert (RC) within 12 mo",
+    "months": 12,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "ERCOT",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 14.7,
+      "miles": 623,
+      "name": "Taos (NM)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 12.3,
+      "miles": 519,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 12.3,
+      "miles": 519,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 18.5,
+      "miles": 782,
+      "name": "Telluride (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 30.2672,
     "lon": -97.7431,
+    "nearest_size": "M",
     "nearest_ski": "Ski Apache (NM)",
     "non_us": false,
     "place": "Austin, TX",
@@ -230,9 +502,13 @@
     "ski_miles": 519
    },
    "id": "05655894f1bfc8e7",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Austin, TX",
    "matched": "\\bsystems? operat",
+   "pay": "$96,000\u2013$132,000/yr",
+   "pay_checked": "2026-12-23T00:27:19",
+   "pay_max": 132000,
+   "pay_min": 96000,
    "posted": "Posted 20 Days Ago",
    "req_id": "R2530",
    "source": "workday",
@@ -242,11 +518,45 @@
   },
   "060f515edb8a6d07": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "Get NERC cert after hire",
+    "months": null,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.6,
+      "miles": 70,
+      "name": "Okemo (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 0.9,
+      "miles": 38,
+      "name": "Gunstock (NH)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.5,
+      "miles": 21,
+      "name": "Crotched Mountain (NH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 42.0,
+      "miles": 1777,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.9956,
     "lon": -71.4548,
+    "nearest_size": "S",
     "nearest_ski": "Crotched Mountain (NH)",
     "non_us": false,
     "place": "Manchester, NH",
@@ -254,23 +564,29 @@
      "Manchester, NH"
     ],
     "remote": false,
-    "ski_count_in_range": 42,
+    "ski_count_in_range": 43,
     "ski_friendly": true,
     "ski_hours": 0.5,
     "ski_in_range": [
-     "Crotched Mountain (NH)",
-     "Pats Peak (NH)",
-     "Nashoba Valley (MA)",
-     "Gunstock (NH)",
-     "Ragged Mountain (NH)",
-     "Mount Sunapee (NH)"
+     "Crotched Mountain (NH, S)",
+     "Pats Peak (NH, S)",
+     "Nashoba Valley (MA, S)",
+     "Gunstock (NH, M)",
+     "Ragged Mountain (NH, M)",
+     "Mount Sunapee (NH, M)",
+     "Wachusett (MA, S)",
+     "Blue Hills (MA, S)"
     ],
     "ski_miles": 21
    },
    "id": "060f515edb8a6d07",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Manchester, NH",
    "matched": "\\bsystems? operat",
+   "pay": "$63.02/hr (~$131k/yr)",
+   "pay_checked": "2026-12-23T00:28:11",
+   "pay_max": 131082,
+   "pay_min": 131082,
    "posted": "Posted 29 Days Ago",
    "req_id": "R-031612",
    "source": "workday",
@@ -280,11 +596,45 @@
   },
   "076e3a70dda194a5": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "Get NERC cert after hire",
+    "months": null,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.6,
+      "miles": 70,
+      "name": "Okemo (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 0.9,
+      "miles": 38,
+      "name": "Gunstock (NH)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.5,
+      "miles": 21,
+      "name": "Crotched Mountain (NH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 42.0,
+      "miles": 1777,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.9956,
     "lon": -71.4548,
+    "nearest_size": "S",
     "nearest_ski": "Crotched Mountain (NH)",
     "non_us": false,
     "place": "Manchester, NH",
@@ -292,23 +642,29 @@
      "Manchester, NH"
     ],
     "remote": false,
-    "ski_count_in_range": 42,
+    "ski_count_in_range": 43,
     "ski_friendly": true,
     "ski_hours": 0.5,
     "ski_in_range": [
-     "Crotched Mountain (NH)",
-     "Pats Peak (NH)",
-     "Nashoba Valley (MA)",
-     "Gunstock (NH)",
-     "Ragged Mountain (NH)",
-     "Mount Sunapee (NH)"
+     "Crotched Mountain (NH, S)",
+     "Pats Peak (NH, S)",
+     "Nashoba Valley (MA, S)",
+     "Gunstock (NH, M)",
+     "Ragged Mountain (NH, M)",
+     "Mount Sunapee (NH, M)",
+     "Wachusett (MA, S)",
+     "Blue Hills (MA, S)"
     ],
     "ski_miles": 21
    },
    "id": "076e3a70dda194a5",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Manchester, NH",
    "matched": "\\bsystems? operat",
+   "pay": "$63.02/hr (~$131k/yr)",
+   "pay_checked": "2026-12-23T00:28:16",
+   "pay_max": 131082,
+   "pay_min": 131082,
    "posted": "Posted 6 Days Ago",
    "req_id": "R-032815",
    "source": "workday",
@@ -318,11 +674,45 @@
   },
   "11a07fe8ff6b3158": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Xcel Energy",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 5.2,
+      "miles": 222,
+      "name": "Lutsen Mountains (MN)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.1,
+      "miles": 130,
+      "name": "Spirit Mountain (MN)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.3,
+      "miles": 12,
+      "name": "Hyland Hills (MN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 17.2,
+      "miles": 727,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 44.98,
     "lon": -93.2638,
+    "nearest_size": "S",
     "nearest_ski": "Hyland Hills (MN)",
     "non_us": false,
     "place": "Minneapolis, MN",
@@ -337,19 +727,25 @@
     "ski_friendly": true,
     "ski_hours": 0.3,
     "ski_in_range": [
-     "Hyland Hills (MN)",
-     "Buck Hill (MN)",
-     "Afton Alps (MN)",
-     "Welch Village (MN)",
-     "Trollhaugen (WI)",
-     "Wild Mountain (MN)"
+     "Hyland Hills (MN, S)",
+     "Buck Hill (MN, S)",
+     "Afton Alps (MN, S)",
+     "Welch Village (MN, S)",
+     "Trollhaugen (WI, S)",
+     "Wild Mountain (MN, S)",
+     "Powder Ridge (MN, S)",
+     "Mount Kato (MN, S)"
     ],
     "ski_miles": 12
    },
    "id": "11a07fe8ff6b3158",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Lubbock, TX, 79407 | Eau Claire, WI, 54702 | Denver, CO, 80223 | Minneapolis, MN, 55418",
    "matched": "\\bgrid operat",
+   "pay": "$70,000\u2013$88,667/yr",
+   "pay_checked": "2026-12-23T00:27:54",
+   "pay_max": 88667,
+   "pay_min": 70000,
    "posted": "Posted Today",
    "req_id": "JR117793",
    "source": "workday",
@@ -359,11 +755,45 @@
   },
   "132aaffd8dd1de55": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "NERC cert required",
+    "months": null,
+    "status": "required"
+   },
+   "detail_v": 2,
    "employer": "City of Lake Worth Beach",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 19.3,
+      "miles": 815,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 15.7,
+      "miles": 666,
+      "name": "Sugar Mountain (NC)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 14.5,
+      "miles": 612,
+      "name": "Sapphire Valley (NC)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 41.0,
+      "miles": 1735,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 26.6171,
     "lon": -80.0723,
+    "nearest_size": "S",
     "nearest_ski": "Sapphire Valley (NC)",
     "non_us": false,
     "place": "Lake Worth, FL",
@@ -378,9 +808,13 @@
     "ski_miles": 612
    },
    "id": "132aaffd8dd1de55",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Lake Worth, FL, FL, US",
    "matched": "\\bsystems? operat",
+   "pay": "$83,025\u2013$110,700/yr",
+   "pay_checked": "2026-12-23T00:30:11",
+   "pay_max": 110700,
+   "pay_min": 83025,
    "posted": "2026-11-24",
    "req_id": "153957",
    "source": "governmentjobs_search",
@@ -424,11 +858,45 @@
   },
   "1cfff38214bc1316": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "NERC cert required",
+    "months": null,
+    "status": "required"
+   },
+   "detail_v": 2,
    "employer": "MISO",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.2,
+      "miles": 345,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 7.1,
+      "miles": 300,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Perfect North (IN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 24.5,
+      "miles": 1039,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.9784,
     "lon": -86.118,
+    "nearest_size": "S",
     "nearest_ski": "Perfect North (IN)",
     "non_us": false,
     "place": "Carmel, IN",
@@ -440,15 +908,19 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Perfect North (IN)",
-     "Paoli Peaks (IN)"
+     "Perfect North (IN, S)",
+     "Paoli Peaks (IN, S)"
     ],
     "ski_miles": 87
    },
    "id": "1cfff38214bc1316",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Carmel, IN",
    "matched": "\\bsystems? operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:28",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-10-22",
    "req_id": "SENIO002843",
    "source": "ultipro",
@@ -458,11 +930,45 @@
   },
   "1dce94f5bd9feeeb": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 2.5,
+      "miles": 104,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Gunstock (NH)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.1,
+      "miles": 6,
+      "name": "Blue Hills (MA)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 42.6,
+      "miles": 1801,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.2973,
     "lon": -71.0745,
+    "nearest_size": "S",
     "nearest_ski": "Blue Hills (MA)",
     "non_us": false,
     "place": "Dorchester, MA",
@@ -474,19 +980,25 @@
     "ski_friendly": true,
     "ski_hours": 0.1,
     "ski_in_range": [
-     "Blue Hills (MA)",
-     "Nashoba Valley (MA)",
-     "Wachusett (MA)",
-     "Yawgoo Valley (RI)",
-     "Crotched Mountain (NH)",
-     "Pats Peak (NH)"
+     "Blue Hills (MA, S)",
+     "Nashoba Valley (MA, S)",
+     "Wachusett (MA, S)",
+     "Yawgoo Valley (RI, S)",
+     "Crotched Mountain (NH, S)",
+     "Pats Peak (NH, S)",
+     "Gunstock (NH, M)",
+     "Mount Sunapee (NH, M)"
     ],
     "ski_miles": 6
    },
    "id": "1dce94f5bd9feeeb",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Dorchester, MA",
    "matched": "\\bgrid operat",
+   "pay": "$129,450\u2013$143,830/yr",
+   "pay_checked": "2026-12-23T00:28:58",
+   "pay_max": 143830,
+   "pay_min": 129450,
    "posted": "Posted 30+ Days Ago",
    "req_id": "R-031625",
    "source": "workday",
@@ -496,11 +1008,45 @@
   },
   "1e7f27704cd84b85": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "AES (AES Indiana / AES Ohio)",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 5.8,
+      "miles": 244,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 5.8,
+      "miles": 244,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "S": {
+      "hours": 1.1,
+      "miles": 47,
+      "name": "Mad River Mountain (OH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 27.0,
+      "miles": 1142,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.7589,
     "lon": -84.1916,
+    "nearest_size": "S",
     "nearest_ski": "Mad River Mountain (OH)",
     "non_us": false,
     "place": "Dayton, OH",
@@ -512,16 +1058,20 @@
     "ski_friendly": true,
     "ski_hours": 1.1,
     "ski_in_range": [
-     "Mad River Mountain (OH)",
-     "Perfect North (IN)",
-     "Snow Trails (OH)"
+     "Mad River Mountain (OH, S)",
+     "Perfect North (IN, S)",
+     "Snow Trails (OH, S)"
     ],
     "ski_miles": 47
    },
    "id": "1e7f27704cd84b85",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "US, Dayton, OH",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:29:01",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "Posted 11 Days Ago",
    "req_id": "R1065733",
    "source": "workday",
@@ -593,11 +1143,45 @@
   },
   "242807b99e8c5540": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "NERC cert required",
+    "months": null,
+    "status": "required"
+   },
+   "detail_v": 2,
    "employer": "MISO",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.2,
+      "miles": 345,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 7.1,
+      "miles": 300,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Perfect North (IN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 24.5,
+      "miles": 1039,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.9784,
     "lon": -86.118,
+    "nearest_size": "S",
     "nearest_ski": "Perfect North (IN)",
     "non_us": false,
     "place": "Carmel, IN",
@@ -609,15 +1193,19 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Perfect North (IN)",
-     "Paoli Peaks (IN)"
+     "Perfect North (IN, S)",
+     "Paoli Peaks (IN, S)"
     ],
     "ski_miles": 87
    },
    "id": "242807b99e8c5540",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Carmel, IN",
    "matched": "\\bsystems? operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:29",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-10-22",
    "req_id": "RELIA002842",
    "source": "ultipro",
@@ -627,11 +1215,45 @@
   },
   "267990c25734ac59": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Sitka, City and Borough of (AK)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 13.2,
+      "miles": 558,
+      "name": "Alyeska (AK)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 13.2,
+      "miles": 558,
+      "name": "Alyeska (AK)",
+      "size": "L"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 89,
+      "name": "Eaglecrest (AK)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 21.5,
+      "miles": 911,
+      "name": "Crystal Mountain (WA)",
+      "size": "XL"
+     }
+    },
     "lat": 57.0532,
     "lon": -135.3309,
+    "nearest_size": "S",
     "nearest_ski": "Eaglecrest (AK)",
     "non_us": false,
     "place": "Sitka, AK",
@@ -643,14 +1265,18 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Eaglecrest (AK)"
+     "Eaglecrest (AK, S)"
     ],
     "ski_miles": 89
    },
    "id": "267990c25734ac59",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Sitka, AK, AK, US",
    "matched": "\\b(power|system|transmission|distribution|generation|electric|energy|load) dispatch",
+   "pay": "$48.04/hr (~$100k/yr)",
+   "pay_checked": "2026-12-23T00:30:19",
+   "pay_max": 99923,
+   "pay_min": 99923,
    "posted": "2026-11-25",
    "req_id": "5562221",
    "source": "governmentjobs_search",
@@ -660,11 +1286,45 @@
   },
   "27dd0e2d525c576b": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 0.5,
+      "miles": 20,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     },
+     "M": {
+      "hours": 0.3,
+      "miles": 11,
+      "name": "Sundance (UT)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.3,
+      "miles": 11,
+      "name": "Sundance (UT)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 0.5,
+      "miles": 20,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     }
+    },
     "lat": 40.297,
     "lon": -111.7467,
+    "nearest_size": "M",
     "nearest_ski": "Sundance (UT)",
     "non_us": false,
     "place": "Vineyard, UT",
@@ -676,19 +1336,25 @@
     "ski_friendly": true,
     "ski_hours": 0.3,
     "ski_in_range": [
-     "Sundance (UT)",
-     "Snowbird (UT)",
-     "Alta (UT)",
-     "Brighton (UT)",
-     "Solitude (UT)",
-     "Deer Valley (UT)"
+     "Sundance (UT, M)",
+     "Snowbird (UT, XL)",
+     "Alta (UT, XL)",
+     "Brighton (UT, L)",
+     "Solitude (UT, L)",
+     "Deer Valley (UT, XL)",
+     "Park City (UT, XL)",
+     "Snowbasin (UT, XL)"
     ],
     "ski_miles": 11
    },
    "id": "27dd0e2d525c576b",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "VINEYARD, UT, US, 84042",
    "matched": "\\bcontrol (center|centre|room) operat",
+   "pay": "$57.45/hr (~$119k/yr)",
+   "pay_checked": "2026-12-23T00:27:42",
+   "pay_max": 119496,
+   "pay_min": 119496,
    "posted": "Dec 9, 2026",
    "req_id": "1457039000",
    "source": "successfactors",
@@ -698,11 +1364,45 @@
   },
   "2cce586b2c98fa5c": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Ppm Technical Services, Inc",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 2.9,
+      "miles": 121,
+      "name": "Mt. Bachelor (OR)",
+      "size": "XL"
+     },
+     "M": {
+      "hours": 1.2,
+      "miles": 49,
+      "name": "Mt. Ashland (OR)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 1.2,
+      "miles": 49,
+      "name": "Mt. Ashland (OR)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 2.9,
+      "miles": 121,
+      "name": "Mt. Bachelor (OR)",
+      "size": "XL"
+     }
+    },
     "lat": 42.2249,
     "lon": -121.7817,
+    "nearest_size": "M",
     "nearest_ski": "Mt. Ashland (OR)",
     "non_us": false,
     "place": "Klamath Falls, OR",
@@ -714,17 +1414,21 @@
     "ski_friendly": true,
     "ski_hours": 1.2,
     "ski_in_range": [
-     "Mt. Ashland (OR)",
-     "Mt. Shasta Ski Park (CA)",
-     "Willamette Pass (OR)",
-     "Mt. Bachelor (OR)"
+     "Mt. Ashland (OR, M)",
+     "Mt. Shasta Ski Park (CA, M)",
+     "Willamette Pass (OR, M)",
+     "Mt. Bachelor (OR, XL)"
     ],
     "ski_miles": 49
    },
    "id": "2cce586b2c98fa5c",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Klamath Falls, OR",
    "matched": "\\bcontrol (center|centre|room) operat",
+   "pay": "$47.50\u2013$52.75/hr (~$99k\u2013110k/yr)",
+   "pay_checked": "2026-12-23T00:31:07",
+   "pay_max": 109720,
+   "pay_min": 98800,
    "posted": "Wed, 30 Sep 2026",
    "req_id": "https://getintoenergy.jobs/1A547FBC4A894F069744BAABE8FE65B825",
    "source": "directemployers_rss",
@@ -734,11 +1438,47 @@
   },
   "2e21a7b8c7f8118f": {
    "active": true,
+   "cert": {
+    "creds": [
+     "RC"
+    ],
+    "label": "Get NERC cert (RC) within 12 mo",
+    "months": 12,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "ERCOT",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 14.7,
+      "miles": 623,
+      "name": "Taos (NM)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 12.3,
+      "miles": 519,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 12.3,
+      "miles": 519,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 18.5,
+      "miles": 782,
+      "name": "Telluride (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 30.2672,
     "lon": -97.7431,
+    "nearest_size": "M",
     "nearest_ski": "Ski Apache (NM)",
     "non_us": false,
     "place": "Austin, TX",
@@ -753,9 +1493,13 @@
     "ski_miles": 519
    },
    "id": "2e21a7b8c7f8118f",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Austin, TX",
    "matched": "\\bgrid operat",
+   "pay": "$121,000\u2013$166,000/yr",
+   "pay_checked": "2026-12-23T00:27:20",
+   "pay_max": 166000,
+   "pay_min": 121000,
    "posted": "Posted 19 Days Ago",
    "req_id": "R2564",
    "source": "workday",
@@ -765,11 +1509,45 @@
   },
   "2ffc1cf7b47b0635": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "AEP",
    "first_seen": "2026-12-21T16:57:37",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 4.5,
+      "miles": 190,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 4.4,
+      "miles": 186,
+      "name": "Seven Springs (PA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 1.1,
+      "miles": 45,
+      "name": "Snow Trails (OH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 28.6,
+      "miles": 1212,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 40.0812,
     "lon": -82.8088,
+    "nearest_size": "S",
     "nearest_ski": "Snow Trails (OH)",
     "non_us": false,
     "place": "New Albany, OH",
@@ -778,21 +1556,27 @@
      "New Albany, OH"
     ],
     "remote": false,
-    "ski_count_in_range": 4,
+    "ski_count_in_range": 6,
     "ski_friendly": true,
     "ski_hours": 1.1,
     "ski_in_range": [
-     "Snow Trails (OH)",
-     "Mad River Mountain (OH)",
-     "Boston Mills (OH)",
-     "Oglebay (WV)"
+     "Snow Trails (OH, S)",
+     "Mad River Mountain (OH, S)",
+     "Boston Mills (OH, S)",
+     "Oglebay (WV, S)",
+     "Perfect North (IN, S)",
+     "Alpine Valley (OH, S)"
     ],
     "ski_miles": 45
    },
    "id": "2ffc1cf7b47b0635",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Tulsa, OK | New Albany, OH",
    "matched": "\\bsystems? operat",
+   "pay": "$87,633\u2013$151,132/yr",
+   "pay_checked": "2026-12-23T00:29:28",
+   "pay_max": 151132,
+   "pay_min": 87633,
    "posted": "Posted Yesterday",
    "req_id": "R20657",
    "source": "workday",
@@ -907,6 +1691,15 @@
   },
   "4883e5b4353ae1a3": {
    "active": true,
+   "cert": {
+    "creds": [
+     "RC"
+    ],
+    "label": "Get NERC cert (RC) after hire",
+    "months": null,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "NiSource (NIPSCO)",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
@@ -915,9 +1708,13 @@
     "remote": false
    },
    "id": "4883e5b4353ae1a3",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Hammond IN-El Disp Cont Ctr",
    "matched": "\\breal[- ]time (operator|desk|operations)",
+   "pay": "$69,900\u2013$105,000/yr",
+   "pay_checked": "2026-12-23T00:29:33",
+   "pay_max": 105000,
+   "pay_min": 69900,
    "posted": "Posted 5 Days Ago",
    "req_id": "R00944267",
    "source": "workday",
@@ -960,11 +1757,45 @@
   },
   "4d0bc71e7257430d": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 10.5,
+      "miles": 442,
+      "name": "Lutsen Mountains (MN)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 5.7,
+      "miles": 241,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.7,
+      "miles": 30,
+      "name": "Seven Oaks (IA)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 15.2,
+      "miles": 641,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 41.6267,
     "lon": -93.7122,
+    "nearest_size": "S",
     "nearest_ski": "Seven Oaks (IA)",
     "non_us": false,
     "place": "Urbandale, IA",
@@ -976,15 +1807,19 @@
     "ski_friendly": true,
     "ski_hours": 0.7,
     "ski_in_range": [
-     "Seven Oaks (IA)",
-     "Mt. Crescent (IA)"
+     "Seven Oaks (IA, S)",
+     "Mt. Crescent (IA, S)"
     ],
     "ski_miles": 30
    },
    "id": "4d0bc71e7257430d",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Urbandale, IA, United States",
    "matched": "\\bsystems? operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:55",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-11-30",
    "req_id": "10005851",
    "source": "oracle",
@@ -994,11 +1829,45 @@
   },
   "4e7c63d23b4ecb7f": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Xcel Energy",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 5.2,
+      "miles": 222,
+      "name": "Lutsen Mountains (MN)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.1,
+      "miles": 130,
+      "name": "Spirit Mountain (MN)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.3,
+      "miles": 12,
+      "name": "Hyland Hills (MN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 17.2,
+      "miles": 727,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 44.98,
     "lon": -93.2638,
+    "nearest_size": "S",
     "nearest_ski": "Hyland Hills (MN)",
     "non_us": false,
     "place": "Minneapolis, MN",
@@ -1010,19 +1879,25 @@
     "ski_friendly": true,
     "ski_hours": 0.3,
     "ski_in_range": [
-     "Hyland Hills (MN)",
-     "Buck Hill (MN)",
-     "Afton Alps (MN)",
-     "Welch Village (MN)",
-     "Trollhaugen (WI)",
-     "Wild Mountain (MN)"
+     "Hyland Hills (MN, S)",
+     "Buck Hill (MN, S)",
+     "Afton Alps (MN, S)",
+     "Welch Village (MN, S)",
+     "Trollhaugen (WI, S)",
+     "Wild Mountain (MN, S)",
+     "Powder Ridge (MN, S)",
+     "Mount Kato (MN, S)"
     ],
     "ski_miles": 12
    },
    "id": "4e7c63d23b4ecb7f",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Minneapolis, MN, 55418",
    "matched": "\\btransmission (system )?operat",
+   "pay": "$70,000\u2013$88,667/yr",
+   "pay_checked": "2026-12-23T00:27:53",
+   "pay_max": 88667,
+   "pay_min": 70000,
    "posted": "Posted 30+ Days Ago",
    "req_id": "JR117432",
    "source": "workday",
@@ -1032,11 +1907,45 @@
   },
   "5566b45d2a991533": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 2.5,
+      "miles": 104,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Gunstock (NH)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.1,
+      "miles": 6,
+      "name": "Blue Hills (MA)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 42.6,
+      "miles": 1801,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.2973,
     "lon": -71.0745,
+    "nearest_size": "S",
     "nearest_ski": "Blue Hills (MA)",
     "non_us": false,
     "place": "Dorchester, MA",
@@ -1048,19 +1957,25 @@
     "ski_friendly": true,
     "ski_hours": 0.1,
     "ski_in_range": [
-     "Blue Hills (MA)",
-     "Nashoba Valley (MA)",
-     "Wachusett (MA)",
-     "Yawgoo Valley (RI)",
-     "Crotched Mountain (NH)",
-     "Pats Peak (NH)"
+     "Blue Hills (MA, S)",
+     "Nashoba Valley (MA, S)",
+     "Wachusett (MA, S)",
+     "Yawgoo Valley (RI, S)",
+     "Crotched Mountain (NH, S)",
+     "Pats Peak (NH, S)",
+     "Gunstock (NH, M)",
+     "Mount Sunapee (NH, M)"
     ],
     "ski_miles": 6
    },
    "id": "5566b45d2a991533",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Dorchester, MA",
    "matched": "\\bshift supervisor\\b.*\\b(grid|system|control|operations)",
+   "pay": "$126,770\u2013$140,850/yr",
+   "pay_checked": "2026-12-23T00:28:53",
+   "pay_max": 140850,
+   "pay_min": 126770,
    "posted": "Posted 15 Days Ago",
    "req_id": "R-032364",
    "source": "workday",
@@ -1070,11 +1985,45 @@
   },
   "5b1834beb7293e94": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "Trainee role",
+    "months": null,
+    "status": "trainee"
+   },
+   "detail_v": 2,
    "employer": "City of San Mateo",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 3.3,
+      "miles": 139,
+      "name": "Bear Valley (CA)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.2,
+      "miles": 137,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 3.2,
+      "miles": 137,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 3.4,
+      "miles": 145,
+      "name": "Kirkwood (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 37.563,
     "lon": -122.3255,
+    "nearest_size": "M",
     "nearest_ski": "Dodge Ridge (CA)",
     "non_us": false,
     "place": "San Mateo, CA",
@@ -1089,9 +2038,13 @@
     "ski_miles": 137
    },
    "id": "5b1834beb7293e94",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "San Mateo, CA, CA, US",
    "matched": "\\boperator[- ]in[- ]training",
+   "pay": "$85,009\u2013$121,763/yr",
+   "pay_checked": "2026-12-23T00:31:07",
+   "pay_max": 121763,
+   "pay_min": 85009,
    "posted": "2026-12-09",
    "req_id": "154573",
    "source": "governmentjobs_search",
@@ -1173,11 +2126,45 @@
   },
   "65bbb30cf2480be9": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Southern Company",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 12.0,
+      "miles": 509,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 7.9,
+      "miles": 333,
+      "name": "Sugar Mountain (NC)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 5.6,
+      "miles": 238,
+      "name": "Ober Mountain (TN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 26.8,
+      "miles": 1136,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 33.5207,
     "lon": -86.8025,
+    "nearest_size": "S",
     "nearest_ski": "Ober Mountain (TN)",
     "non_us": false,
     "place": "Birmingham, AL",
@@ -1192,9 +2179,13 @@
     "ski_miles": 238
    },
    "id": "65bbb30cf2480be9",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Birmingham, AL, United States",
    "matched": "\\bgrid operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:29:45",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-12-14",
    "req_id": "23177",
    "source": "oracle",
@@ -1204,11 +2195,45 @@
   },
   "668f8a4b164eb5cc": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "MISO",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.2,
+      "miles": 345,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 7.1,
+      "miles": 300,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Perfect North (IN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 24.5,
+      "miles": 1039,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.9784,
     "lon": -86.118,
+    "nearest_size": "S",
     "nearest_ski": "Perfect North (IN)",
     "non_us": false,
     "place": "Carmel, IN",
@@ -1220,15 +2245,19 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Perfect North (IN)",
-     "Paoli Peaks (IN)"
+     "Perfect North (IN, S)",
+     "Paoli Peaks (IN, S)"
     ],
     "ski_miles": 87
    },
    "id": "668f8a4b164eb5cc",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Carmel, IN",
    "matched": "\\bday[- ]ahead (balancing )?operator",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:25",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-12-03",
    "req_id": "SENIO002891",
    "source": "ultipro",
@@ -1300,11 +2329,45 @@
   },
   "6d8477389dd35260": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "AEP",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 4.5,
+      "miles": 190,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 4.5,
+      "miles": 189,
+      "name": "Seven Springs (PA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 1.1,
+      "miles": 48,
+      "name": "Mad River Mountain (OH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 28.6,
+      "miles": 1209,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 40.0192,
     "lon": -82.8793,
+    "nearest_size": "S",
     "nearest_ski": "Mad River Mountain (OH)",
     "non_us": false,
     "place": "Gahanna, OH",
@@ -1316,18 +2379,22 @@
     "ski_friendly": true,
     "ski_hours": 1.1,
     "ski_in_range": [
-     "Mad River Mountain (OH)",
-     "Snow Trails (OH)",
-     "Boston Mills (OH)",
-     "Oglebay (WV)",
-     "Perfect North (IN)"
+     "Mad River Mountain (OH, S)",
+     "Snow Trails (OH, S)",
+     "Boston Mills (OH, S)",
+     "Oglebay (WV, S)",
+     "Perfect North (IN, S)"
     ],
     "ski_miles": 48
    },
    "id": "6d8477389dd35260",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Gahanna, OH",
    "matched": "\\bsystems? operat",
+   "pay": "$63,496\u2013$109,543/yr",
+   "pay_checked": "2026-12-23T00:29:17",
+   "pay_max": 109543,
+   "pay_min": 63496,
    "posted": "Posted 18 Days Ago",
    "req_id": "R21467",
    "source": "workday",
@@ -1337,11 +2404,45 @@
   },
   "701f11877db61fcc": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "NERC cert required",
+    "months": null,
+    "status": "required"
+   },
+   "detail_v": 2,
    "employer": "AEP",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 4.5,
+      "miles": 190,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 4.4,
+      "miles": 186,
+      "name": "Seven Springs (PA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 1.1,
+      "miles": 45,
+      "name": "Snow Trails (OH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 28.6,
+      "miles": 1212,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 40.0812,
     "lon": -82.8088,
+    "nearest_size": "S",
     "nearest_ski": "Snow Trails (OH)",
     "non_us": false,
     "place": "New Albany, OH",
@@ -1349,21 +2450,27 @@
      "New Albany, OH"
     ],
     "remote": false,
-    "ski_count_in_range": 4,
+    "ski_count_in_range": 6,
     "ski_friendly": true,
     "ski_hours": 1.1,
     "ski_in_range": [
-     "Snow Trails (OH)",
-     "Mad River Mountain (OH)",
-     "Boston Mills (OH)",
-     "Oglebay (WV)"
+     "Snow Trails (OH, S)",
+     "Mad River Mountain (OH, S)",
+     "Boston Mills (OH, S)",
+     "Oglebay (WV, S)",
+     "Perfect North (IN, S)",
+     "Alpine Valley (OH, S)"
     ],
     "ski_miles": 45
    },
    "id": "701f11877db61fcc",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "New Albany, OH",
    "matched": "\\bsystems? operat",
+   "pay": "$87,633\u2013$128,688/yr",
+   "pay_checked": "2026-12-23T00:29:22",
+   "pay_max": 128688,
+   "pay_min": 87633,
    "posted": "Posted 7 Days Ago",
    "req_id": "R20995",
    "source": "workday",
@@ -1373,11 +2480,45 @@
   },
   "7185786f468a583e": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Southwest Power Pool",
    "first_seen": "2026-12-21T20:53:41",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 17.2,
+      "miles": 727,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 14.0,
+      "miles": 594,
+      "name": "Beech Mountain (NC)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 6.5,
+      "miles": 276,
+      "name": "Hidden Valley (MO)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 19.4,
+      "miles": 820,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 34.7465,
     "lon": -92.2896,
+    "nearest_size": "S",
     "nearest_ski": "Hidden Valley (MO)",
     "non_us": false,
     "place": "Little Rock, AR",
@@ -1392,9 +2533,13 @@
     "ski_miles": 276
    },
    "id": "7185786f468a583e",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Little Rock, AR",
    "matched": "\\bbalancing (authority|operator|area)",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:38",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-09-29",
    "req_id": "SRENG002465",
    "source": "ultipro",
@@ -1437,11 +2582,45 @@
   },
   "748a66124a950e57": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "Get NERC cert within 6 mo",
+    "months": 6,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 5.6,
+      "miles": 237,
+      "name": "Mammoth Mountain (CA)",
+      "size": "XL"
+     },
+     "M": {
+      "hours": 0.7,
+      "miles": 32,
+      "name": "Lee Canyon (NV)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.7,
+      "miles": 32,
+      "name": "Lee Canyon (NV)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 5.6,
+      "miles": 237,
+      "name": "Mammoth Mountain (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 36.175,
     "lon": -115.1372,
+    "nearest_size": "M",
     "nearest_ski": "Lee Canyon (NV)",
     "non_us": false,
     "place": "Las Vegas, NV",
@@ -1453,14 +2632,18 @@
     "ski_friendly": true,
     "ski_hours": 0.7,
     "ski_in_range": [
-     "Lee Canyon (NV)"
+     "Lee Canyon (NV, M)"
     ],
     "ski_miles": 32
    },
    "id": "748a66124a950e57",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Las Vegas, NV, United States",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:57",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-11-10",
    "req_id": "10004373",
    "source": "oracle",
@@ -1470,6 +2653,13 @@
   },
   "75d2c8d2966b53ef": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Wallingford, Town of (CT)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
@@ -1478,9 +2668,13 @@
     "remote": false
    },
    "id": "75d2c8d2966b53ef",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Wallingford, US",
    "matched": "\\bsystems? operat",
+   "pay": "$45.58\u2013$53.32/hr (~$95k\u2013111k/yr)",
+   "pay_checked": "2026-12-23T00:29:53",
+   "pay_max": 110906,
+   "pay_min": 94806,
    "posted": "2026-12-15",
    "req_id": "5581438",
    "source": "governmentjobs_search",
@@ -1490,11 +2684,45 @@
   },
   "77a9471ab4721378": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-21T16:57:37",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.8,
+      "miles": 78,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 1.4,
+      "miles": 58,
+      "name": "Jiminy Peak (MA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.4,
+      "miles": 16,
+      "name": "Ski Sundown (CT)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 40.8,
+      "miles": 1725,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 41.8526,
     "lon": -72.6437,
+    "nearest_size": "S",
     "nearest_ski": "Ski Sundown (CT)",
     "non_us": false,
     "place": "Windsor, CT",
@@ -1506,19 +2734,25 @@
     "ski_friendly": true,
     "ski_hours": 0.4,
     "ski_in_range": [
-     "Ski Sundown (CT)",
-     "Mount Southington (CT)",
-     "Powder Ridge (CT)",
-     "Mohawk Mountain (CT)",
-     "Butternut (MA)",
-     "Catamount (NY)"
+     "Ski Sundown (CT, S)",
+     "Mount Southington (CT, S)",
+     "Powder Ridge (CT, S)",
+     "Mohawk Mountain (CT, S)",
+     "Butternut (MA, S)",
+     "Catamount (NY, S)",
+     "Bousquet (MA, S)",
+     "Berkshire East (MA, S)"
     ],
     "ski_miles": 16
    },
    "id": "77a9471ab4721378",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Windsor, CT",
    "matched": "\\bsystems? operat",
+   "pay": "$54.76/hr (~$114k/yr)",
+   "pay_checked": "2026-12-23T00:28:22",
+   "pay_max": 113901,
+   "pay_min": 113901,
    "posted": "Posted Yesterday",
    "req_id": "R-032210",
    "source": "workday",
@@ -1528,11 +2762,45 @@
   },
   "80a5efc15efe3062": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Arizona Public Service (APS)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.9,
+      "miles": 375,
+      "name": "Purgatory (CO)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.1,
+      "miles": 132,
+      "name": "Arizona Snowbowl (AZ)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.4,
+      "miles": 102,
+      "name": "Mt. Lemmon (AZ)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 9.3,
+      "miles": 391,
+      "name": "Telluride (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 33.4484,
     "lon": -112.074,
+    "nearest_size": "S",
     "nearest_ski": "Mt. Lemmon (AZ)",
     "non_us": false,
     "place": "Phoenix, AZ",
@@ -1544,14 +2812,18 @@
     "ski_friendly": true,
     "ski_hours": 2.4,
     "ski_in_range": [
-     "Mt. Lemmon (AZ)"
+     "Mt. Lemmon (AZ, S)"
     ],
     "ski_miles": 102
    },
    "id": "80a5efc15efe3062",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\btransmission (system )?operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:28:00",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "Dec 17, 2026",
    "req_id": "1459600900",
    "source": "successfactors",
@@ -1594,11 +2866,47 @@
   },
   "855b192282ca8874": {
    "active": true,
+   "cert": {
+    "creds": [
+     "RC"
+    ],
+    "label": "NERC cert preferred (RC)",
+    "months": null,
+    "status": "preferred"
+   },
+   "detail_v": 2,
    "employer": "AES (AES Indiana / AES Ohio)",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 0.4,
+      "miles": 17,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     },
+     "M": {
+      "hours": 0.4,
+      "miles": 17,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     },
+     "S": {
+      "hours": 0.4,
+      "miles": 17,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     },
+     "XL": {
+      "hours": 0.4,
+      "miles": 17,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     }
+    },
     "lat": 40.7608,
     "lon": -111.8911,
+    "nearest_size": "XL",
     "nearest_ski": "Snowbird (UT)",
     "non_us": false,
     "place": "Salt Lake City, UT",
@@ -1614,19 +2922,25 @@
     "ski_friendly": true,
     "ski_hours": 0.4,
     "ski_in_range": [
-     "Snowbird (UT)",
-     "Alta (UT)",
-     "Solitude (UT)",
-     "Brighton (UT)",
-     "Park City (UT)",
-     "Deer Valley (UT)"
+     "Snowbird (UT, XL)",
+     "Alta (UT, XL)",
+     "Solitude (UT, L)",
+     "Brighton (UT, L)",
+     "Park City (UT, XL)",
+     "Deer Valley (UT, XL)",
+     "Sundance (UT, M)",
+     "Snowbasin (UT, XL)"
     ],
     "ski_miles": 17
    },
    "id": "855b192282ca8874",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "US, Indianapolis, IN | US, Dayton, OH | US, Arlington, VA | US, Salt Lake City, UT | US, Louisville, CO",
    "matched": "\\bnerc\\b",
+   "pay": "$83,000\u2013$99,450/yr",
+   "pay_checked": "2026-12-23T00:29:06",
+   "pay_max": 99450,
+   "pay_min": 83000,
    "posted": "Posted 30+ Days Ago",
    "req_id": "R1063478",
    "source": "workday",
@@ -1636,11 +2950,48 @@
   },
   "87803311146f8dfb": {
    "active": true,
+   "cert": {
+    "creds": [
+     "RC",
+     "TO"
+    ],
+    "label": "Get NERC cert (RC/TO) after hire",
+    "months": null,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "AEP",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 4.5,
+      "miles": 190,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 4.4,
+      "miles": 186,
+      "name": "Seven Springs (PA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 1.1,
+      "miles": 45,
+      "name": "Snow Trails (OH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 28.6,
+      "miles": 1212,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 40.0812,
     "lon": -82.8088,
+    "nearest_size": "S",
     "nearest_ski": "Snow Trails (OH)",
     "non_us": false,
     "place": "New Albany, OH",
@@ -1648,21 +2999,27 @@
      "New Albany, OH"
     ],
     "remote": false,
-    "ski_count_in_range": 4,
+    "ski_count_in_range": 6,
     "ski_friendly": true,
     "ski_hours": 1.1,
     "ski_in_range": [
-     "Snow Trails (OH)",
-     "Mad River Mountain (OH)",
-     "Boston Mills (OH)",
-     "Oglebay (WV)"
+     "Snow Trails (OH, S)",
+     "Mad River Mountain (OH, S)",
+     "Boston Mills (OH, S)",
+     "Oglebay (WV, S)",
+     "Perfect North (IN, S)",
+     "Alpine Valley (OH, S)"
     ],
     "ski_miles": 45
    },
    "id": "87803311146f8dfb",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "New Albany, OH",
    "matched": "\\bsystems? operat",
+   "pay": "$74,551\u2013$128,688/yr",
+   "pay_checked": "2026-12-23T00:29:12",
+   "pay_max": 128688,
+   "pay_min": 74551,
    "posted": "Posted 11 Days Ago",
    "req_id": "R19434",
    "source": "workday",
@@ -1710,11 +3067,45 @@
   },
   "8b931e0ace0d1807": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "MISO",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.2,
+      "miles": 345,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 7.1,
+      "miles": 300,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Perfect North (IN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 24.5,
+      "miles": 1039,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.9784,
     "lon": -86.118,
+    "nearest_size": "S",
     "nearest_ski": "Perfect North (IN)",
     "non_us": false,
     "place": "Carmel, IN",
@@ -1726,15 +3117,19 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Perfect North (IN)",
-     "Paoli Peaks (IN)"
+     "Perfect North (IN, S)",
+     "Paoli Peaks (IN, S)"
     ],
     "ski_miles": 87
    },
    "id": "8b931e0ace0d1807",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Carmel, IN",
    "matched": "grid-only employer: \\boperator\\b",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:24",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-12-14",
    "req_id": "OPERA002829",
    "source": "ultipro",
@@ -1777,11 +3172,48 @@
   },
   "8e9d95a9ed8ba644": {
    "active": true,
+   "cert": {
+    "creds": [
+     "RC",
+     "TO"
+    ],
+    "label": "Get NERC cert (RC/TO) within 6 mo",
+    "months": 6,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "Dominion Energy",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 3.5,
+      "miles": 150,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.0,
+      "miles": 85,
+      "name": "Wintergreen (VA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.0,
+      "miles": 85,
+      "name": "Wintergreen (VA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 36.1,
+      "miles": 1528,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 37.5538,
     "lon": -77.4603,
+    "nearest_size": "M",
     "nearest_ski": "Wintergreen (VA)",
     "non_us": false,
     "place": "Richmond, VA",
@@ -1793,16 +3225,20 @@
     "ski_friendly": true,
     "ski_hours": 2.0,
     "ski_in_range": [
-     "Wintergreen (VA)",
-     "Massanutten (VA)",
-     "Bryce Resort (VA)"
+     "Wintergreen (VA, M)",
+     "Massanutten (VA, M)",
+     "Bryce Resort (VA, S)"
     ],
     "ski_miles": 85
    },
    "id": "8e9d95a9ed8ba644",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "RICHMOND, VA, US, 23227",
    "matched": "\\bsystems? operat",
+   "pay": "$73,200\u2013$95,000/yr",
+   "pay_checked": "2026-12-23T00:29:44",
+   "pay_max": 95000,
+   "pay_min": 73200,
    "posted": "Nov 26, 2026",
    "req_id": "1416792300",
    "source": "successfactors",
@@ -1812,11 +3248,45 @@
   },
   "8f9fa56efa306423": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "DTE Energy",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 2.1,
+      "miles": 89,
+      "name": "Sugar Bowl (CA)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.1,
+      "miles": 89,
+      "name": "Sugar Bowl (CA)",
+      "size": "L"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 89,
+      "name": "Sugar Bowl (CA)",
+      "size": "L"
+     },
+     "XL": {
+      "hours": 2.1,
+      "miles": 90,
+      "name": "Palisades Tahoe (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 38.6785,
     "lon": -121.7733,
+    "nearest_size": "L",
     "nearest_ski": "Sugar Bowl (CA)",
     "non_us": false,
     "place": "Woodland, CA",
@@ -1828,19 +3298,25 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Sugar Bowl (CA)",
-     "Boreal (CA)",
-     "Palisades Tahoe (CA)",
-     "Homewood (CA)",
-     "Sierra-at-Tahoe (CA)",
-     "Kirkwood (CA)"
+     "Sugar Bowl (CA, L)",
+     "Boreal (CA, S)",
+     "Palisades Tahoe (CA, XL)",
+     "Homewood (CA, M)",
+     "Sierra-at-Tahoe (CA, L)",
+     "Kirkwood (CA, XL)",
+     "Bear Valley (CA, L)",
+     "Northstar (CA, XL)"
     ],
     "ski_miles": 89
    },
    "id": "8f9fa56efa306423",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Woodland, CA, US",
    "matched": "\\bcontrol (center|centre|room) operat",
+   "pay": "$47.67\u2013$58.65/hr (~$99k\u2013122k/yr)",
+   "pay_checked": "2026-12-23T00:29:34",
+   "pay_max": 121992,
+   "pay_min": 99154,
    "posted": "",
    "req_id": "1421446400",
    "source": "successfactors",
@@ -1850,11 +3326,47 @@
   },
   "9126dbb0d820fadd": {
    "active": true,
+   "cert": {
+    "creds": [
+     "TO"
+    ],
+    "label": "Get NERC cert (TO) within 12 mo",
+    "months": 12,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "Snohomish County PUD",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.3,
+      "miles": 53,
+      "name": "Summit at Snoqualmie (WA)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 1.3,
+      "miles": 53,
+      "name": "Summit at Snoqualmie (WA)",
+      "size": "L"
+     },
+     "S": {
+      "hours": 1.3,
+      "miles": 53,
+      "name": "Summit at Snoqualmie (WA)",
+      "size": "L"
+     },
+     "XL": {
+      "hours": 1.9,
+      "miles": 80,
+      "name": "Crystal Mountain (WA)",
+      "size": "XL"
+     }
+    },
     "lat": 47.979,
     "lon": -122.2021,
+    "nearest_size": "L",
     "nearest_ski": "Summit at Snoqualmie (WA)",
     "non_us": false,
     "place": "Everett, WA",
@@ -1866,19 +3378,25 @@
     "ski_friendly": true,
     "ski_hours": 1.3,
     "ski_in_range": [
-     "Summit at Snoqualmie (WA)",
-     "Stevens Pass (WA)",
-     "Mt. Baker (WA)",
-     "Crystal Mountain (WA)",
-     "Echo Valley (WA)",
-     "Mission Ridge (WA)"
+     "Summit at Snoqualmie (WA, L)",
+     "Stevens Pass (WA, L)",
+     "Mt. Baker (WA, L)",
+     "Crystal Mountain (WA, XL)",
+     "Echo Valley (WA, S)",
+     "Mission Ridge (WA, M)",
+     "White Pass (WA, M)",
+     "Loup Loup (WA, S)"
     ],
     "ski_miles": 53
    },
    "id": "9126dbb0d820fadd",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Everett, WA, US",
    "matched": "\\bsystems? operat",
+   "pay": "$83.89\u2013$98.58/hr (~$174k\u2013205k/yr)",
+   "pay_checked": "2026-12-23T00:28:02",
+   "pay_max": 205046,
+   "pay_min": 174491,
    "posted": "Nov 24, 2026",
    "req_id": "1453276600",
    "source": "successfactors",
@@ -1888,11 +3406,48 @@
   },
   "933a64c6e7a76da5": {
    "active": true,
+   "cert": {
+    "creds": [
+     "BT",
+     "TO"
+    ],
+    "label": "NERC cert required (BT/TO)",
+    "months": null,
+    "status": "required"
+   },
+   "detail_v": 2,
    "employer": "City Utilities of Springfield MO",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 15.9,
+      "miles": 672,
+      "name": "Taos (NM)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 11.1,
+      "miles": 470,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 4.0,
+      "miles": 169,
+      "name": "Hidden Valley (MO)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 16.5,
+      "miles": 698,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 37.2153,
     "lon": -93.2982,
+    "nearest_size": "S",
     "nearest_ski": "Hidden Valley (MO)",
     "non_us": false,
     "place": "Springfield, MO",
@@ -1907,9 +3462,13 @@
     "ski_miles": 169
    },
    "id": "933a64c6e7a76da5",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Springfield, MO",
    "matched": "\\bsystems? operat",
+   "pay": "$96,257/yr",
+   "pay_checked": "2026-12-23T00:29:40",
+   "pay_max": 96257,
+   "pay_min": 96257,
    "posted": "Posted 30+ Days Ago",
    "req_id": "R26_444",
    "source": "workday",
@@ -1941,11 +3500,45 @@
   },
   "9a300ab0e722adbe": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "MISO",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.2,
+      "miles": 345,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 7.1,
+      "miles": 300,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Perfect North (IN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 24.5,
+      "miles": 1039,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.9784,
     "lon": -86.118,
+    "nearest_size": "S",
     "nearest_ski": "Perfect North (IN)",
     "non_us": false,
     "place": "Carmel, IN",
@@ -1957,15 +3550,19 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Perfect North (IN)",
-     "Paoli Peaks (IN)"
+     "Perfect North (IN, S)",
+     "Paoli Peaks (IN, S)"
     ],
     "ski_miles": 87
    },
    "id": "9a300ab0e722adbe",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Carmel, IN",
    "matched": "\\breliability (coordinator|operator)",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:27",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-11-10",
    "req_id": "SENIO002869",
    "source": "ultipro",
@@ -1975,11 +3572,45 @@
   },
   "9b932e5a415b8555": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "ITC Holdings",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 7.9,
+      "miles": 336,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 4.5,
+      "miles": 189,
+      "name": "Crystal Mountain (MI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.4,
+      "miles": 19,
+      "name": "Pine Knob (MI)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 27.6,
+      "miles": 1169,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.4806,
     "lon": -83.4755,
+    "nearest_size": "S",
     "nearest_ski": "Pine Knob (MI)",
     "non_us": false,
     "place": "Novi, MI",
@@ -1991,17 +3622,21 @@
     "ski_friendly": true,
     "ski_hours": 0.4,
     "ski_in_range": [
-     "Pine Knob (MI)",
-     "Mt. Holly (MI)",
-     "Bittersweet (MI)",
-     "Cannonsburg (MI)"
+     "Pine Knob (MI, S)",
+     "Mt. Holly (MI, S)",
+     "Bittersweet (MI, S)",
+     "Cannonsburg (MI, S)"
     ],
     "ski_miles": 19
    },
    "id": "9b932e5a415b8555",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Novi, MI, United States",
    "matched": "grid-only employer: \\boperator\\b",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:40",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-12-18",
    "req_id": "501252",
    "source": "oracle",
@@ -2011,11 +3646,45 @@
   },
   "a07a636261e6006f": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 2.4,
+      "miles": 100,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.1,
+      "miles": 88,
+      "name": "Mount Sunapee (NH)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.1,
+      "miles": 6,
+      "name": "Blue Hills (MA)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 42.4,
+      "miles": 1794,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.214,
     "lon": -71.2245,
+    "nearest_size": "S",
     "nearest_ski": "Blue Hills (MA)",
     "non_us": false,
     "place": "Westwood, MA",
@@ -2025,23 +3694,29 @@
      "Berlin, CT"
     ],
     "remote": false,
-    "ski_count_in_range": 26,
+    "ski_count_in_range": 29,
     "ski_friendly": true,
     "ski_hours": 0.1,
     "ski_in_range": [
-     "Blue Hills (MA)",
-     "Nashoba Valley (MA)",
-     "Wachusett (MA)",
-     "Yawgoo Valley (RI)",
-     "Crotched Mountain (NH)",
-     "Pats Peak (NH)"
+     "Blue Hills (MA, S)",
+     "Nashoba Valley (MA, S)",
+     "Wachusett (MA, S)",
+     "Yawgoo Valley (RI, S)",
+     "Crotched Mountain (NH, S)",
+     "Pats Peak (NH, S)",
+     "Mount Sunapee (NH, M)",
+     "Berkshire East (MA, S)"
     ],
     "ski_miles": 6
    },
    "id": "a07a636261e6006f",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Manchester, NH | Westwood, MA | Berlin, CT",
    "matched": "\\bgrid operat",
+   "pay": "$100,490\u2013$111,660/yr",
+   "pay_checked": "2026-12-23T00:28:48",
+   "pay_max": 111660,
+   "pay_min": 100490,
    "posted": "Posted 30+ Days Ago",
    "req_id": "R-032112",
    "source": "workday",
@@ -2051,11 +3726,47 @@
   },
   "a1de9422477fa5d0": {
    "active": true,
+   "cert": {
+    "creds": [
+     "TO"
+    ],
+    "label": "Get NERC cert (TO) within 6 mo",
+    "months": 6,
+    "status": "obtain"
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.6,
+      "miles": 70,
+      "name": "Okemo (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 0.9,
+      "miles": 38,
+      "name": "Gunstock (NH)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.5,
+      "miles": 21,
+      "name": "Crotched Mountain (NH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 42.0,
+      "miles": 1777,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.9956,
     "lon": -71.4548,
+    "nearest_size": "S",
     "nearest_ski": "Crotched Mountain (NH)",
     "non_us": false,
     "place": "Manchester, NH",
@@ -2063,23 +3774,29 @@
      "Manchester, NH"
     ],
     "remote": false,
-    "ski_count_in_range": 42,
+    "ski_count_in_range": 43,
     "ski_friendly": true,
     "ski_hours": 0.5,
     "ski_in_range": [
-     "Crotched Mountain (NH)",
-     "Pats Peak (NH)",
-     "Nashoba Valley (MA)",
-     "Gunstock (NH)",
-     "Ragged Mountain (NH)",
-     "Mount Sunapee (NH)"
+     "Crotched Mountain (NH, S)",
+     "Pats Peak (NH, S)",
+     "Nashoba Valley (MA, S)",
+     "Gunstock (NH, M)",
+     "Ragged Mountain (NH, M)",
+     "Mount Sunapee (NH, M)",
+     "Wachusett (MA, S)",
+     "Blue Hills (MA, S)"
     ],
     "ski_miles": 21
    },
    "id": "a1de9422477fa5d0",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Manchester, NH",
    "matched": "\\bsystems? operat",
+   "pay": "$139,050\u2013$154,500/yr",
+   "pay_checked": "2026-12-23T00:28:37",
+   "pay_max": 154500,
+   "pay_min": 139050,
    "posted": "Posted 28 Days Ago",
    "req_id": "R-029059",
    "source": "workday",
@@ -2089,11 +3806,45 @@
   },
   "a34c7c7c8ea56e7f": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "Trainee role",
+    "months": null,
+    "status": "trainee"
+   },
+   "detail_v": 2,
    "employer": "Dominion Energy",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 7.4,
+      "miles": 313,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.7,
+      "miles": 156,
+      "name": "Sugar Mountain (NC)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 3.2,
+      "miles": 135,
+      "name": "Sapphire Valley (NC)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 33.5,
+      "miles": 1418,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 33.9657,
     "lon": -81.074,
+    "nearest_size": "S",
     "nearest_ski": "Sapphire Valley (NC)",
     "non_us": false,
     "place": "Cayce, SC",
@@ -2108,9 +3859,13 @@
     "ski_miles": 135
    },
    "id": "a34c7c7c8ea56e7f",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "CAYCE, SC, US, 29033",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "$58,700\u2013$76,200/yr",
+   "pay_checked": "2026-12-23T00:29:42",
+   "pay_max": 76200,
+   "pay_min": 58700,
    "posted": "Dec 1, 2026",
    "req_id": "1454855700",
    "source": "successfactors",
@@ -2120,11 +3875,45 @@
   },
   "a58bd43032f634b9": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "City of Pleasanton",
    "first_seen": "2026-12-20T21:03:11",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 2.7,
+      "miles": 114,
+      "name": "Bear Valley (CA)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.6,
+      "miles": 111,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.6,
+      "miles": 111,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 2.9,
+      "miles": 121,
+      "name": "Kirkwood (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 37.6624,
     "lon": -121.8747,
+    "nearest_size": "M",
     "nearest_ski": "Dodge Ridge (CA)",
     "non_us": false,
     "place": "Pleasanton, CA",
@@ -2136,17 +3925,21 @@
     "ski_friendly": true,
     "ski_hours": 2.6,
     "ski_in_range": [
-     "Dodge Ridge (CA)",
-     "Bear Valley (CA)",
-     "Kirkwood (CA)",
-     "Sierra-at-Tahoe (CA)"
+     "Dodge Ridge (CA, M)",
+     "Bear Valley (CA, L)",
+     "Kirkwood (CA, XL)",
+     "Sierra-at-Tahoe (CA, L)"
     ],
     "ski_miles": 111
    },
    "id": "a58bd43032f634b9",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Pleasanton, CA, CA, US",
    "matched": "\\bsystems? operat",
+   "pay": "$109,512\u2013$133,120/yr",
+   "pay_checked": "2026-12-23T00:30:15",
+   "pay_max": 133120,
+   "pay_min": 109512,
    "posted": "2026-09-14",
    "req_id": "5481102",
    "source": "governmentjobs_search",
@@ -2156,11 +3949,45 @@
   },
   "a6b19af8159bdf6f": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 0.4,
+      "miles": 17,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     },
+     "M": {
+      "hours": 0.4,
+      "miles": 17,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     },
+     "S": {
+      "hours": 0.4,
+      "miles": 17,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     },
+     "XL": {
+      "hours": 0.4,
+      "miles": 17,
+      "name": "Snowbird (UT)",
+      "size": "XL"
+     }
+    },
     "lat": 40.7608,
     "lon": -111.8911,
+    "nearest_size": "XL",
     "nearest_ski": "Snowbird (UT)",
     "non_us": false,
     "place": "Salt Lake City, UT",
@@ -2172,19 +3999,25 @@
     "ski_friendly": true,
     "ski_hours": 0.4,
     "ski_in_range": [
-     "Snowbird (UT)",
-     "Alta (UT)",
-     "Solitude (UT)",
-     "Brighton (UT)",
-     "Park City (UT)",
-     "Deer Valley (UT)"
+     "Snowbird (UT, XL)",
+     "Alta (UT, XL)",
+     "Solitude (UT, L)",
+     "Brighton (UT, L)",
+     "Park City (UT, XL)",
+     "Deer Valley (UT, XL)",
+     "Sundance (UT, M)",
+     "Snowbasin (UT, XL)"
     ],
     "ski_miles": 17
    },
    "id": "a6b19af8159bdf6f",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "SALT LAKE CITY, UT, US, 84116",
    "matched": "\\bcontrol (center|centre|room) operat",
+   "pay": "$59.80/hr (~$124k/yr)",
+   "pay_checked": "2026-12-23T00:27:42",
+   "pay_max": 124384,
+   "pay_min": 124384,
    "posted": "Nov 27, 2026",
    "req_id": "1444974600",
    "source": "successfactors",
@@ -2194,11 +4027,45 @@
   },
   "ad5907c28548445b": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "Trainee role",
+    "months": null,
+    "status": "trainee"
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.6,
+      "miles": 70,
+      "name": "Okemo (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 0.9,
+      "miles": 38,
+      "name": "Gunstock (NH)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.5,
+      "miles": 21,
+      "name": "Crotched Mountain (NH)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 42.0,
+      "miles": 1777,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.9956,
     "lon": -71.4548,
+    "nearest_size": "S",
     "nearest_ski": "Crotched Mountain (NH)",
     "non_us": false,
     "place": "Manchester, NH",
@@ -2206,23 +4073,29 @@
      "Manchester, NH"
     ],
     "remote": false,
-    "ski_count_in_range": 42,
+    "ski_count_in_range": 43,
     "ski_friendly": true,
     "ski_hours": 0.5,
     "ski_in_range": [
-     "Crotched Mountain (NH)",
-     "Pats Peak (NH)",
-     "Nashoba Valley (MA)",
-     "Gunstock (NH)",
-     "Ragged Mountain (NH)",
-     "Mount Sunapee (NH)"
+     "Crotched Mountain (NH, S)",
+     "Pats Peak (NH, S)",
+     "Nashoba Valley (MA, S)",
+     "Gunstock (NH, M)",
+     "Ragged Mountain (NH, M)",
+     "Mount Sunapee (NH, M)",
+     "Wachusett (MA, S)",
+     "Blue Hills (MA, S)"
     ],
     "ski_miles": 21
    },
    "id": "ad5907c28548445b",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Manchester, NH",
    "matched": "\\bsystems? operat",
+   "pay": "$52.19/hr (~$109k/yr)",
+   "pay_checked": "2026-12-23T00:28:32",
+   "pay_max": 108555,
+   "pay_min": 108555,
    "posted": "Posted 30+ Days Ago",
    "req_id": "R-031594",
    "source": "workday",
@@ -2232,11 +4105,45 @@
   },
   "ad6e03d3e96c0384": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Imperial Irrigation District",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 9.2,
+      "miles": 387,
+      "name": "Mammoth Mountain (CA)",
+      "size": "XL"
+     },
+     "M": {
+      "hours": 3.0,
+      "miles": 126,
+      "name": "Big Bear Mountain (CA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 3.0,
+      "miles": 126,
+      "name": "Big Bear Mountain (CA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 9.2,
+      "miles": 387,
+      "name": "Mammoth Mountain (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 32.792,
     "lon": -115.5631,
+    "nearest_size": "M",
     "nearest_ski": "Big Bear Mountain (CA)",
     "non_us": false,
     "place": "El Centro, CA",
@@ -2248,14 +4155,18 @@
     "ski_friendly": true,
     "ski_hours": 3.0,
     "ski_in_range": [
-     "Big Bear Mountain (CA)"
+     "Big Bear Mountain (CA, M)"
     ],
     "ski_miles": 126
    },
    "id": "ad6e03d3e96c0384",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "El Centro, CA (System Operations Center), CA, US",
    "matched": "\\bsystems? operat",
+   "pay": "$93,024\u2013$118,715/yr",
+   "pay_checked": "2026-12-23T00:30:07",
+   "pay_max": 118715,
+   "pay_min": 93024,
    "posted": "2026-10-30",
    "req_id": "5535266",
    "source": "governmentjobs_search",
@@ -2287,11 +4198,45 @@
   },
   "b1de8ee84fc231cb": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Dominion Energy",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 3.5,
+      "miles": 150,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.0,
+      "miles": 85,
+      "name": "Wintergreen (VA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.0,
+      "miles": 85,
+      "name": "Wintergreen (VA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 36.1,
+      "miles": 1528,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 37.5538,
     "lon": -77.4603,
+    "nearest_size": "M",
     "nearest_ski": "Wintergreen (VA)",
     "non_us": false,
     "place": "Richmond, VA",
@@ -2303,16 +4248,20 @@
     "ski_friendly": true,
     "ski_hours": 2.0,
     "ski_in_range": [
-     "Wintergreen (VA)",
-     "Massanutten (VA)",
-     "Bryce Resort (VA)"
+     "Wintergreen (VA, M)",
+     "Massanutten (VA, M)",
+     "Bryce Resort (VA, S)"
     ],
     "ski_miles": 85
    },
    "id": "b1de8ee84fc231cb",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "RICHMOND, VA, US, 23219",
    "matched": "\\boutage coordinat",
+   "pay": "$102,300\u2013$132,800/yr",
+   "pay_checked": "2026-12-23T00:29:40",
+   "pay_max": 132800,
+   "pay_min": 102300,
    "posted": "Dec 17, 2026",
    "req_id": "1414093500",
    "source": "successfactors",
@@ -2360,11 +4309,45 @@
   },
   "bb07fe0cf118ba44": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 10.5,
+      "miles": 442,
+      "name": "Lutsen Mountains (MN)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 5.7,
+      "miles": 241,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.7,
+      "miles": 30,
+      "name": "Seven Oaks (IA)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 15.2,
+      "miles": 641,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 41.6267,
     "lon": -93.7122,
+    "nearest_size": "S",
     "nearest_ski": "Seven Oaks (IA)",
     "non_us": false,
     "place": "Urbandale, IA",
@@ -2376,15 +4359,19 @@
     "ski_friendly": true,
     "ski_hours": 0.7,
     "ski_in_range": [
-     "Seven Oaks (IA)",
-     "Mt. Crescent (IA)"
+     "Seven Oaks (IA, S)",
+     "Mt. Crescent (IA, S)"
     ],
     "ski_miles": 30
    },
    "id": "bb07fe0cf118ba44",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Urbandale, IA, United States",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:56",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-11-19",
    "req_id": "10006104",
    "source": "oracle",
@@ -2428,11 +4415,45 @@
   },
   "be147bab7b213d69": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Oncor",
    "first_seen": "2026-12-21T20:53:41",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 13.0,
+      "miles": 549,
+      "name": "Taos (NM)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 12.1,
+      "miles": 513,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 11.1,
+      "miles": 470,
+      "name": "Snow Creek (MO)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 16.2,
+      "miles": 686,
+      "name": "Breckenridge (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 32.814,
     "lon": -96.9489,
+    "nearest_size": "S",
     "nearest_ski": "Snow Creek (MO)",
     "non_us": false,
     "place": "Irving, TX",
@@ -2447,9 +4468,13 @@
     "ski_miles": 470
    },
    "id": "be147bab7b213d69",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Irving, TX",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:29:47",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-12-15",
    "req_id": "SUPER009016",
    "source": "ultipro",
@@ -2459,11 +4484,45 @@
   },
   "c33deee43e15cd6e": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "NERC cert required",
+    "months": null,
+    "status": "required"
+   },
+   "detail_v": 2,
    "employer": "NYISO",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.1,
+      "miles": 47,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 0.6,
+      "miles": 24,
+      "name": "Jiminy Peak (MA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.6,
+      "miles": 24,
+      "name": "Jiminy Peak (MA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 39.3,
+      "miles": 1664,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 42.6426,
     "lon": -73.7429,
+    "nearest_size": "M",
     "nearest_ski": "Jiminy Peak (MA)",
     "non_us": false,
     "place": "Rensselaer, NY",
@@ -2475,19 +4534,25 @@
     "ski_friendly": true,
     "ski_hours": 0.6,
     "ski_in_range": [
-     "Jiminy Peak (MA)",
-     "Bousquet (MA)",
-     "Catamount (NY)",
-     "Windham Mountain (NY)",
-     "Butternut (MA)",
-     "Hunter Mountain (NY)"
+     "Jiminy Peak (MA, M)",
+     "Bousquet (MA, S)",
+     "Catamount (NY, S)",
+     "Windham Mountain (NY, M)",
+     "Butternut (MA, S)",
+     "Hunter Mountain (NY, M)",
+     "Berkshire East (MA, S)",
+     "West Mountain (NY, S)"
     ],
     "ski_miles": 24
    },
    "id": "c33deee43e15cd6e",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Rensselaer, New York, United States",
    "matched": "\\bsystems? operat",
+   "pay": "$117,900\u2013$204,400/yr",
+   "pay_checked": "2026-12-23T00:27:21",
+   "pay_max": 204400,
+   "pay_min": 117900,
    "posted": "2026-12-10",
    "req_id": "5236770007",
    "source": "greenhouse",
@@ -2532,11 +4597,45 @@
   },
   "c518bb5cd8802a8a": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "Trainee role",
+    "months": null,
+    "status": "trainee"
+   },
+   "detail_v": 2,
    "employer": "PG&E",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 2.7,
+      "miles": 113,
+      "name": "Bear Valley (CA)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 2.7,
+      "miles": 113,
+      "name": "Bear Valley (CA)",
+      "size": "L"
+     },
+     "S": {
+      "hours": 2.7,
+      "miles": 113,
+      "name": "Bear Valley (CA)",
+      "size": "L"
+     },
+     "XL": {
+      "hours": 2.8,
+      "miles": 117,
+      "name": "Kirkwood (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 37.978,
     "lon": -122.0311,
+    "nearest_size": "L",
     "nearest_ski": "Bear Valley (CA)",
     "non_us": false,
     "place": "Concord, CA",
@@ -2544,22 +4643,27 @@
      "Concord, CA"
     ],
     "remote": false,
-    "ski_count_in_range": 5,
+    "ski_count_in_range": 6,
     "ski_friendly": true,
     "ski_hours": 2.7,
     "ski_in_range": [
-     "Bear Valley (CA)",
-     "Dodge Ridge (CA)",
-     "Kirkwood (CA)",
-     "Sierra-at-Tahoe (CA)",
-     "Homewood (CA)"
+     "Bear Valley (CA, L)",
+     "Dodge Ridge (CA, M)",
+     "Kirkwood (CA, XL)",
+     "Sierra-at-Tahoe (CA, L)",
+     "Homewood (CA, M)",
+     "Palisades Tahoe (CA, XL)"
     ],
     "ski_miles": 113
    },
    "id": "c518bb5cd8802a8a",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Concord, CA, US, 94518",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "$99,936/yr",
+   "pay_checked": "2026-12-23T00:28:04",
+   "pay_max": 99936,
+   "pay_min": 99936,
    "posted": "Dec 16, 2026",
    "req_id": "1459277100",
    "source": "successfactors",
@@ -2569,11 +4673,45 @@
   },
   "c658ee8e29862072": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Arizona Public Service (APS)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.9,
+      "miles": 375,
+      "name": "Purgatory (CO)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.1,
+      "miles": 132,
+      "name": "Arizona Snowbowl (AZ)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.4,
+      "miles": 102,
+      "name": "Mt. Lemmon (AZ)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 9.3,
+      "miles": 391,
+      "name": "Telluride (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 33.4484,
     "lon": -112.074,
+    "nearest_size": "S",
     "nearest_ski": "Mt. Lemmon (AZ)",
     "non_us": false,
     "place": "Phoenix, AZ",
@@ -2585,14 +4723,18 @@
     "ski_friendly": true,
     "ski_hours": 2.4,
     "ski_in_range": [
-     "Mt. Lemmon (AZ)"
+     "Mt. Lemmon (AZ, S)"
     ],
     "ski_miles": 102
    },
    "id": "c658ee8e29862072",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "PHOENIX, AZ, US, 85021-1808",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:59",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "Dec 18, 2026",
    "req_id": "1452069300",
    "source": "successfactors",
@@ -2602,11 +4744,45 @@
   },
   "c94e0edad063ee4e": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.8,
+      "miles": 78,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 1.4,
+      "miles": 58,
+      "name": "Jiminy Peak (MA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.4,
+      "miles": 16,
+      "name": "Ski Sundown (CT)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 40.8,
+      "miles": 1725,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 41.8526,
     "lon": -72.6437,
+    "nearest_size": "S",
     "nearest_ski": "Ski Sundown (CT)",
     "non_us": false,
     "place": "Windsor, CT",
@@ -2618,19 +4794,25 @@
     "ski_friendly": true,
     "ski_hours": 0.4,
     "ski_in_range": [
-     "Ski Sundown (CT)",
-     "Mount Southington (CT)",
-     "Powder Ridge (CT)",
-     "Mohawk Mountain (CT)",
-     "Butternut (MA)",
-     "Catamount (NY)"
+     "Ski Sundown (CT, S)",
+     "Mount Southington (CT, S)",
+     "Powder Ridge (CT, S)",
+     "Mohawk Mountain (CT, S)",
+     "Butternut (MA, S)",
+     "Catamount (NY, S)",
+     "Bousquet (MA, S)",
+     "Berkshire East (MA, S)"
     ],
     "ski_miles": 16
    },
    "id": "c94e0edad063ee4e",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Windsor, CT",
    "matched": "\\bsystems? operat",
+   "pay": "$130,990\u2013$145,540/yr",
+   "pay_checked": "2026-12-23T00:28:42",
+   "pay_max": 145540,
+   "pay_min": 130990,
    "posted": "Posted 8 Days Ago",
    "req_id": "R-032812",
    "source": "workday",
@@ -2640,11 +4822,45 @@
   },
   "ca3669ca523b7f1a": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Eversource",
    "first_seen": "2026-12-21T16:57:37",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.8,
+      "miles": 78,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 1.4,
+      "miles": 58,
+      "name": "Jiminy Peak (MA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.4,
+      "miles": 16,
+      "name": "Ski Sundown (CT)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 40.8,
+      "miles": 1725,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 41.8526,
     "lon": -72.6437,
+    "nearest_size": "S",
     "nearest_ski": "Ski Sundown (CT)",
     "non_us": false,
     "place": "Windsor, CT",
@@ -2656,19 +4872,25 @@
     "ski_friendly": true,
     "ski_hours": 0.4,
     "ski_in_range": [
-     "Ski Sundown (CT)",
-     "Mount Southington (CT)",
-     "Powder Ridge (CT)",
-     "Mohawk Mountain (CT)",
-     "Butternut (MA)",
-     "Catamount (NY)"
+     "Ski Sundown (CT, S)",
+     "Mount Southington (CT, S)",
+     "Powder Ridge (CT, S)",
+     "Mohawk Mountain (CT, S)",
+     "Butternut (MA, S)",
+     "Catamount (NY, S)",
+     "Bousquet (MA, S)",
+     "Berkshire East (MA, S)"
     ],
     "ski_miles": 16
    },
    "id": "ca3669ca523b7f1a",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Windsor, CT",
    "matched": "\\bsystems? operat",
+   "pay": "$54.76/hr (~$114k/yr)",
+   "pay_checked": "2026-12-23T00:28:27",
+   "pay_max": 113901,
+   "pay_min": 113901,
    "posted": "Posted Yesterday",
    "req_id": "R-032510",
    "source": "workday",
@@ -2678,11 +4900,45 @@
   },
   "ce2f7b50bb57e389": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Xcel Energy",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 7.1,
+      "miles": 300,
+      "name": "Taos (NM)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.8,
+      "miles": 161,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 3.8,
+      "miles": 161,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 10.6,
+      "miles": 448,
+      "name": "Telluride (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 32.7026,
     "lon": -103.136,
+    "nearest_size": "M",
     "nearest_ski": "Ski Apache (NM)",
     "non_us": false,
     "place": "Hobbs, NM",
@@ -2697,9 +4953,13 @@
     "ski_miles": 161
    },
    "id": "ce2f7b50bb57e389",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Hobbs, NM, 88240 | Seminole Service Center",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "$112,200\u2013$159,400/yr",
+   "pay_checked": "2026-12-23T00:27:48",
+   "pay_max": 159400,
+   "pay_min": 112200,
    "posted": "Posted 19 Days Ago",
    "req_id": "JR117878",
    "source": "workday",
@@ -2709,11 +4969,45 @@
   },
   "d028aba39712b4c1": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Entergy",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 19.9,
+      "miles": 842,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 15.7,
+      "miles": 666,
+      "name": "Sugar Mountain (NC)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 13.2,
+      "miles": 559,
+      "name": "Hidden Valley (MO)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 24.7,
+      "miles": 1046,
+      "name": "Keystone (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 30.4433,
     "lon": -91.1875,
+    "nearest_size": "S",
     "nearest_ski": "Hidden Valley (MO)",
     "non_us": false,
     "place": "Baton Rouge, LA",
@@ -2728,9 +5022,13 @@
     "ski_miles": 559
    },
    "id": "d028aba39712b4c1",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Baton Rouge, Louisiana, United States",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:29:46",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "",
    "req_id": "1446632300",
    "source": "successfactors",
@@ -2740,6 +5038,13 @@
   },
   "d186a15eedc00690": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "National Grid (US)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
@@ -2750,9 +5055,13 @@
     "remote": false
    },
    "id": "d186a15eedc00690",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "This position is located in Northboro, MA",
    "matched": "\\bcontrol (center|centre|room) operat",
+   "pay": "$70,000\u2013$82,000/yr",
+   "pay_checked": "2026-12-23T00:28:59",
+   "pay_max": 82000,
+   "pay_min": 70000,
    "posted": "",
    "req_id": "1459346700",
    "source": "successfactors",
@@ -2838,11 +5147,45 @@
   },
   "ea05106f7138f84c": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "PG&E",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 3.1,
+      "miles": 130,
+      "name": "Bear Valley (CA)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 3.1,
+      "miles": 129,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 3.1,
+      "miles": 129,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 3.2,
+      "miles": 134,
+      "name": "Kirkwood (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 37.8044,
     "lon": -122.2708,
+    "nearest_size": "M",
     "nearest_ski": "Dodge Ridge (CA)",
     "non_us": false,
     "place": "Oakland, CA",
@@ -2857,9 +5200,13 @@
     "ski_miles": 129
    },
    "id": "ea05106f7138f84c",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Oakland, CA, US, 94612",
    "matched": "\\bnerc\\b",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:28:05",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "Dec 12, 2026",
    "req_id": "1396214300",
    "source": "successfactors",
@@ -2911,6 +5258,13 @@
   },
   "ecae311514a8087c": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Georgia System Operations Corp (GSOC)",
    "first_seen": "2026-12-22T16:59:50",
    "geo": {
@@ -2919,9 +5273,13 @@
     "remote": false
    },
    "id": "ecae311514a8087c",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "",
    "matched": "\\bsystems? operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:40",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "",
    "req_id": "https://gasoc.applicantpro.com/jobs/4161118",
    "source": "generic",
@@ -2930,7 +5288,7 @@
    "url": "https://gasoc.applicantpro.com/jobs/4161118"
   },
   "ef91b417f5fec5a2": {
-   "active": true,
+   "active": false,
    "employer": "City of Redding (REU)",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
@@ -2965,11 +5323,45 @@
   },
   "efdfb5a4bb3ae8f5": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "MISO",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.2,
+      "miles": 345,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 7.1,
+      "miles": 300,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Perfect North (IN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 24.5,
+      "miles": 1039,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.9784,
     "lon": -86.118,
+    "nearest_size": "S",
     "nearest_ski": "Perfect North (IN)",
     "non_us": false,
     "place": "Carmel, IN",
@@ -2981,15 +5373,19 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Perfect North (IN)",
-     "Paoli Peaks (IN)"
+     "Perfect North (IN, S)",
+     "Paoli Peaks (IN, S)"
     ],
     "ski_miles": 87
    },
    "id": "efdfb5a4bb3ae8f5",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Carmel, IN",
    "matched": "grid-only employer: \\boperator\\b",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:23",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-12-14",
    "req_id": "SENIO002831",
    "source": "ultipro",
@@ -2999,11 +5395,45 @@
   },
   "f4bf8c684150bcb2": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "PJM Interconnection",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 5.6,
+      "miles": 235,
+      "name": "Mount Snow (VT)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 1.1,
+      "miles": 47,
+      "name": "Blue Mountain (PA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.2,
+      "miles": 10,
+      "name": "Spring Mountain (PA)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 37.8,
+      "miles": 1597,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 40.1279,
     "lon": -75.4318,
+    "nearest_size": "S",
     "nearest_ski": "Spring Mountain (PA)",
     "non_us": false,
     "place": "Audubon, PA",
@@ -3015,19 +5445,25 @@
     "ski_friendly": true,
     "ski_hours": 0.2,
     "ski_in_range": [
-     "Spring Mountain (PA)",
-     "Bear Creek (PA)",
-     "Blue Mountain (PA)",
-     "Camelback (PA)",
-     "Shawnee Mountain (PA)",
-     "Jack Frost (PA)"
+     "Spring Mountain (PA, S)",
+     "Bear Creek (PA, S)",
+     "Blue Mountain (PA, M)",
+     "Camelback (PA, M)",
+     "Shawnee Mountain (PA, S)",
+     "Jack Frost (PA, S)",
+     "Roundtop (PA, S)",
+     "Montage Mountain (PA, S)"
     ],
     "ski_miles": 10
    },
    "id": "f4bf8c684150bcb2",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Audubon, PA",
    "matched": "\\bsystems? operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:37",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "Posted 30+ Days Ago",
    "req_id": "REQ-2026-4288",
    "source": "workday",
@@ -3037,11 +5473,45 @@
   },
   "f510efb19b262592": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "NERC cert required",
+    "months": null,
+    "status": "required"
+   },
+   "detail_v": 2,
    "employer": "Tri-State Generation & Transmission",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 0.9,
+      "miles": 39,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     },
+     "M": {
+      "hours": 0.7,
+      "miles": 30,
+      "name": "Eldora (CO)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 0.7,
+      "miles": 28,
+      "name": "Echo Mountain (CO)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 0.9,
+      "miles": 39,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.8366,
     "lon": -105.0372,
+    "nearest_size": "S",
     "nearest_ski": "Echo Mountain (CO)",
     "non_us": false,
     "place": "Westminster, CO",
@@ -3053,19 +5523,25 @@
     "ski_friendly": true,
     "ski_hours": 0.7,
     "ski_in_range": [
-     "Echo Mountain (CO)",
-     "Eldora (CO)",
-     "Winter Park (CO)",
-     "Arapahoe Basin (CO)",
-     "Loveland (CO)",
-     "Granby Ranch (CO)"
+     "Echo Mountain (CO, S)",
+     "Eldora (CO, M)",
+     "Winter Park (CO, XL)",
+     "Arapahoe Basin (CO, L)",
+     "Loveland (CO, L)",
+     "Granby Ranch (CO, S)",
+     "Keystone (CO, XL)",
+     "Breckenridge (CO, XL)"
     ],
     "ski_miles": 28
    },
    "id": "f510efb19b262592",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Westminster, CO, United States",
    "matched": "\\bsystems? operat",
+   "pay": "$109,000\u2013$139,000/yr",
+   "pay_checked": "2026-12-23T00:27:38",
+   "pay_max": 139000,
+   "pay_min": 109000,
    "posted": "2026-06-18",
    "req_id": "670",
    "source": "oracle",
@@ -3113,11 +5589,45 @@
   },
   "f6276d18909f28b1": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "ERCOT",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 14.7,
+      "miles": 622,
+      "name": "Taos (NM)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 12.5,
+      "miles": 528,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 12.5,
+      "miles": 528,
+      "name": "Ski Apache (NM)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 18.5,
+      "miles": 782,
+      "name": "Telluride (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 30.5708,
     "lon": -97.4094,
+    "nearest_size": "M",
     "nearest_ski": "Ski Apache (NM)",
     "non_us": false,
     "place": "Taylor, TX",
@@ -3132,9 +5642,13 @@
     "ski_miles": 528
    },
    "id": "f6276d18909f28b1",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Taylor, TX",
    "matched": "\\bgrid operat",
+   "pay": "$110,000\u2013$151,000/yr",
+   "pay_checked": "2026-12-23T00:27:21",
+   "pay_max": 151000,
+   "pay_min": 110000,
    "posted": "Posted 11 Days Ago",
    "req_id": "R2580",
    "source": "workday",
@@ -3144,11 +5658,45 @@
   },
   "f6519b494f3f3181": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "Trainee role",
+    "months": null,
+    "status": "trainee"
+   },
+   "detail_v": 2,
    "employer": "Dominion Energy",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 9.1,
+      "miles": 384,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 5.9,
+      "miles": 250,
+      "name": "Sugar Mountain (NC)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 5.5,
+      "miles": 233,
+      "name": "Sapphire Valley (NC)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 35.7,
+      "miles": 1508,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 32.8546,
     "lon": -79.9748,
+    "nearest_size": "S",
     "nearest_ski": "Sapphire Valley (NC)",
     "non_us": false,
     "place": "North Charleston, SC",
@@ -3163,9 +5711,13 @@
     "ski_miles": 233
    },
    "id": "f6519b494f3f3181",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "NORTH CHARLESTON, SC, US, 29406",
    "matched": "\\bdistribution (system )?operat",
+   "pay": "$58,700\u2013$76,200/yr",
+   "pay_checked": "2026-12-23T00:29:43",
+   "pay_max": 76200,
+   "pay_min": 58700,
    "posted": "Dec 1, 2026",
    "req_id": "1454857400",
    "source": "successfactors",
@@ -3175,11 +5727,45 @@
   },
   "f7afe1b595855c3e": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "MISO",
    "first_seen": "2026-12-19T16:12:02",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 8.2,
+      "miles": 345,
+      "name": "Snowshoe (WV)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 7.1,
+      "miles": 300,
+      "name": "Devil's Head (WI)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 2.1,
+      "miles": 87,
+      "name": "Perfect North (IN)",
+      "size": "S"
+     },
+     "XL": {
+      "hours": 24.5,
+      "miles": 1039,
+      "name": "Winter Park (CO)",
+      "size": "XL"
+     }
+    },
     "lat": 39.9784,
     "lon": -86.118,
+    "nearest_size": "S",
     "nearest_ski": "Perfect North (IN)",
     "non_us": false,
     "place": "Carmel, IN",
@@ -3191,15 +5777,19 @@
     "ski_friendly": true,
     "ski_hours": 2.1,
     "ski_in_range": [
-     "Perfect North (IN)",
-     "Paoli Peaks (IN)"
+     "Perfect North (IN, S)",
+     "Paoli Peaks (IN, S)"
     ],
     "ski_miles": 87
    },
    "id": "f7afe1b595855c3e",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Carmel, IN",
    "matched": "\\bsystems? operat",
+   "pay": "",
+   "pay_checked": "2026-12-23T00:27:26",
+   "pay_max": null,
+   "pay_min": null,
    "posted": "2026-11-13",
    "req_id": "SYSTE002872",
    "source": "ultipro",
@@ -3209,11 +5799,45 @@
   },
   "f869c81589c2dca4": {
    "active": true,
+   "cert": {
+    "creds": [],
+    "label": "",
+    "months": null,
+    "status": ""
+   },
+   "detail_v": 2,
    "employer": "Oakdale Irrigation District",
    "first_seen": "2026-12-19T15:15:03",
    "geo": {
+    "by_size": {
+     "L": {
+      "hours": 1.5,
+      "miles": 65,
+      "name": "Bear Valley (CA)",
+      "size": "L"
+     },
+     "M": {
+      "hours": 1.3,
+      "miles": 57,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "S": {
+      "hours": 1.3,
+      "miles": 57,
+      "name": "Dodge Ridge (CA)",
+      "size": "M"
+     },
+     "XL": {
+      "hours": 1.8,
+      "miles": 76,
+      "name": "Kirkwood (CA)",
+      "size": "XL"
+     }
+    },
     "lat": 37.7666,
     "lon": -120.8471,
+    "nearest_size": "M",
     "nearest_ski": "Dodge Ridge (CA)",
     "non_us": false,
     "place": "Oakdale, CA",
@@ -3225,19 +5849,25 @@
     "ski_friendly": true,
     "ski_hours": 1.3,
     "ski_in_range": [
-     "Dodge Ridge (CA)",
-     "Bear Valley (CA)",
-     "Kirkwood (CA)",
-     "Sierra-at-Tahoe (CA)",
-     "Heavenly (CA)",
-     "June Mountain (CA)"
+     "Dodge Ridge (CA, M)",
+     "Bear Valley (CA, L)",
+     "Kirkwood (CA, XL)",
+     "Sierra-at-Tahoe (CA, L)",
+     "Heavenly (CA, XL)",
+     "June Mountain (CA, M)",
+     "Homewood (CA, M)",
+     "China Peak (CA, M)"
     ],
     "ski_miles": 57
    },
    "id": "f869c81589c2dca4",
-   "last_seen": "2026-12-22T20:55:20",
+   "last_seen": "2026-12-23T00:17:04",
    "location": "Oakdale, CA, CA, US",
    "matched": "\\bsystems? operat",
+   "pay": "$68,037\u2013$76,461/yr",
+   "pay_checked": "2026-12-23T00:29:58",
+   "pay_max": 76461,
+   "pay_min": 68037,
    "posted": "2026-12-18",
    "req_id": "5585656",
    "source": "governmentjobs_search",
@@ -3284,6 +5914,6 @@
    "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044"
   }
  },
- "last_run": "2026-12-22T20:55:20",
- "runs": 22
+ "last_run": "2026-12-23T00:17:04",
+ "runs": 23
 }
