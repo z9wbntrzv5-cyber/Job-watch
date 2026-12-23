@@ -28,6 +28,8 @@ NON_US = re.compile(
     r"wales|ireland|mexico|india|philippines|brazil|chile|argentina|colombia|spain|germany|"
     r"france|netherlands|australia|singapore|china|japan|vietnam|el salvador|panama|"
     r"dominican republic|bulgaria|jordan|uk)\b", re.I)
+SIZES = ["S", "M", "L", "XL"]          # small local hill -> big destination resort
+SIZE_NAMES = {"S": "Small", "M": "Medium", "L": "Large", "XL": "XL"}
 REMOTE = re.compile(r"\b(remote|virtual|telecommute|work from home)\b", re.I)
 
 
@@ -64,11 +66,14 @@ class Geo:
         self.cache_path = cache_path
         self.cache: dict = json.loads(cache_path.read_text()) if cache_path.exists() else {}
         with open(ski_csv, newline="") as f:
-            self.ski = [(r["name"], r["state"], float(r["lat"]), float(r["lon"]))
+            self.ski = [(r["name"], r["state"], float(r["lat"]), float(r["lon"]),
+                         (r.get("size") or "S").strip().upper())
                         for r in csv.DictReader(f)]
         self.max_h = float(ski_cfg.get("max_drive_hours", 3))
         self.road = float(ski_cfg.get("road_factor", 1.3))
         self.mph = float(ski_cfg.get("avg_mph", 55))
+        ms = str(ski_cfg.get("min_size", "S")).strip().upper()
+        self.min_size = ms if ms in SIZES else "S"
         self.lookups = 0
 
     def save(self) -> None:
@@ -120,13 +125,24 @@ class Geo:
         return 3958.8 * 2 * math.asin(math.sqrt(h))
 
     def ski_info(self, coords) -> dict:
-        dists = sorted(((self.miles(coords, (lat, lon)), n, s) for n, s, lat, lon in self.ski))
-        best_mi, name, st = dists[0]
-        hours = best_mi * self.road / self.mph
-        in_range = [f"{n} ({s})" for d, n, s in dists if d * self.road / self.mph <= self.max_h]
-        return {"nearest_ski": f"{name} ({st})", "ski_miles": round(best_mi),
-                "ski_hours": round(hours, 1), "ski_friendly": hours <= self.max_h,
-                "ski_count_in_range": len(in_range), "ski_in_range": in_range[:6]}
+        dists = sorted((self.miles(coords, (lat, lon)), n, st, size)
+                       for n, st, lat, lon, size in self.ski)
+        hours = lambda mi: round(mi * self.road / self.mph, 1)  # noqa: E731
+        by_size = {}
+        for tier in SIZES:                     # nearest mountain of this size or bigger
+            ok = SIZES[SIZES.index(tier):]
+            hit = next(((d, n, st, sz) for d, n, st, sz in dists if sz in ok), None)
+            if hit:
+                by_size[tier] = {"name": f"{hit[1]} ({hit[2]})", "size": hit[3],
+                                 "hours": hours(hit[0]), "miles": round(hit[0])}
+        main = by_size.get(self.min_size) or by_size["S"]
+        ok = SIZES[SIZES.index(self.min_size):]
+        in_range = [f"{n} ({st}, {sz})" for d, n, st, sz in dists
+                    if sz in ok and hours(d) <= self.max_h]
+        return {"nearest_ski": main["name"], "nearest_size": main["size"],
+                "ski_miles": main["miles"], "ski_hours": main["hours"],
+                "ski_friendly": main["hours"] <= self.max_h, "by_size": by_size,
+                "ski_count_in_range": len(in_range), "ski_in_range": in_range[:8]}
 
     def annotate(self, location: str) -> dict:
         """Best (closest-to-skiing) place among the job's listed locations."""

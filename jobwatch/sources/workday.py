@@ -32,7 +32,7 @@ def _body(q, offset):
     return {"appliedFacets": {}, "limit": PAGE, "offset": offset, "searchText": q}
 
 
-def _add(jobs: dict, cfg, host, site, postings, detail=None):
+def _add(jobs: dict, cfg, host, site, postings, detail=None, tenant=None):
     for p in postings or []:
         path = p.get("externalPath", "")
         if not path or path in jobs:
@@ -44,7 +44,9 @@ def _add(jobs: dict, cfg, host, site, postings, detail=None):
         jobs[path] = Job(employer=cfg["name"], title=p.get("title", "").strip(),
                          url=f"{host}/en-US/{site}{path}", location=loc,
                          posted=p.get("postedOn", ""), req_id=bullets[0] if bullets else path,
-                         source="workday")
+                         source="workday",
+                         extra={"detail": {"kind": "workday",
+                                           "api": f"{host}/wday/cxs/{tenant or cfg.get('tenant') or host.split('//')[-1].split('.')[0]}/{site}{path}"}})
 
 
 def _locs_from_info(data) -> str:
@@ -76,7 +78,7 @@ def _via_http(cfg, queries) -> list[Job]:
             data = r.json()
             total = data.get("total") if total is None else total
             postings = data.get("jobPostings") or []
-            _add(jobs, cfg, host, site, postings, detail)
+            _add(jobs, cfg, host, site, postings, detail, tenant)
             offset += PAGE
             if not postings or offset >= (total or 0):
                 break
@@ -112,13 +114,13 @@ def _via_browser(cfg, queries) -> list[Job]:
             continue
         got_any = True
         total = data.get("total") or 0
-        _add(jobs, cfg, host, site, data.get("jobPostings"), detail)
+        _add(jobs, cfg, host, site, data.get("jobPostings"), detail, tenant)
         offset = PAGE
         while offset < min(total, MAX_PER_QUERY):
             st, d = browser.fetch_json(api, "POST", _body(q, offset))
             if st != 200 or not d:
                 break
-            _add(jobs, cfg, host, site, d.get("jobPostings"), detail)
+            _add(jobs, cfg, host, site, d.get("jobPostings"), detail, tenant)
             offset += PAGE
     if not got_any:
         raise SourceError(f"Workday {host}/{site}: page loaded but no job list was found")

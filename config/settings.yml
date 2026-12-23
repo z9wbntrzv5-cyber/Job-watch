@@ -52,6 +52,14 @@ roles:
 # Ski-area setting. Each job gets a "nearest ski area" and an estimated drive time.
 ski:
   max_drive_hours: 3.0          # "ski friendly" means at or under this
+  # Smallest mountain that counts for alerts and the "ski-friendly" tag:
+  #   S  = any ski area, even a small local hill
+  #   M  = mid-size regional mountains and up (e.g. Bolton Valley, Loon, Monarch)
+  #   L  = large mountains and up (e.g. Stowe, Killington, Taos, Bridger Bowl)
+  #   XL = big destination resorts only (e.g. Vail, Park City, Big Sky, Jackson Hole, Mammoth)
+  # Sizes live in data/ski_areas.csv ("size" column); change any you disagree with.
+  # The dashboard's "Mountain size" filter lets you switch without editing this.
+  min_size: S
   # Drive time is estimated from straight-line distance: miles * road_factor / avg_mph.
   road_factor: 1.3
   avg_mph: 55

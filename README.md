@@ -92,6 +92,43 @@ All of this lives in `config/settings.yml`:
 - **Titles:** `roles.strong` (always kept), `roles.exclude` (always dropped). To drop power-plant control-room jobs, set `include_power_plant_control_rooms: false`.
 - **How often:** edit the `cron` line in `.github/workflows/watch.yml`. For example `17 */2 * * *` checks every 2 hours.
 
+## How pay is found
+Pay is usually only inside the job description. The first time a matching job is seen, the watcher opens its posting once and looks for:
+- the pay range published by the board itself (Greenhouse, USAJobs, or the posting's structured job data), or
+- pay wording in the description, such as "$45.52/hr", "Salary: $71,100 to $156,250" or "Hourly range $65.61 - $66.61".
+
+Hourly, biweekly and monthly pay is converted to a yearly figure (2,080 hours a year) so jobs can be compared. Use the dashboard's **Min pay** filter or sort by **Highest pay**.
+
+Blank pay means the posting didn't list one. Postings without pay are checked again after a week. Sign-on bonuses, relocation amounts and benefit costs are ignored.
+
+## NERC certification tag
+The watcher reads each posting and tags what it says about NERC System Operator certification:
+
+| Tag | Meaning |
+|---|---|
+| **Trainee role** | Title says trainee, apprentice, associate or development program |
+| **Get NERC cert within N mo** / **after hire** | You can apply without certification and get it on the job |
+| **NERC cert preferred** | Nice to have, not required |
+| **NERC cert required (RC/BT/BI/TO)** | You must already hold it; the credential is shown when the posting names it |
+| *(blank)* | The posting doesn't mention NERC certification |
+
+Credentials: RC = Reliability Coordinator, BT = Balancing, Interchange & Transmission, BI = Balancing & Interchange, TO = Transmission Operator.
+
+On the dashboard, use **NERC cert → No cert needed to apply** to see trainee, get-certified-after-hire and preferred jobs together. Postings are worded in many ways, so treat the tag as a strong hint and read the posting before applying.
+
+## Mountain sizes
+Every ski area in `data/ski_areas.csv` has a size:
+- **S (Small):** local hills
+- **M (Medium):** regional mountains, e.g. Bolton Valley, Loon, Monarch, Boyne
+- **L (Large):** big mountains, e.g. Stowe, Killington, Taos, Bridger Bowl, Mt. Baker
+- **XL:** major destination resorts with roughly 2,000+ acres, e.g. Vail, Park City, Big Sky, Jackson Hole, Mammoth, Palisades Tahoe
+
+Each job shows the drive to the nearest mountain of each size. Hover the ski badge to see all four.
+
+On the dashboard, **Mountain size** switches between them (Medium+ means medium or bigger). For alerts and the "ski-friendly" tag, set `ski.min_size` in `config/settings.yml`.
+
+The tiers are national, so the East tops out at Large; there are no XL resorts east of the Rockies. Edit any size in the CSV that you disagree with.
+
 ## How the ski check works
 The ski list has 287 US ski areas, from big resorts to local hills (`data/ski_areas.csv`; add any that are missing). Each job's city is converted to coordinates using the free Open-Meteo geocoder, with OpenStreetMap as backup, and cached in `data/geocache.json`. Drive time is estimated as straight-line miles × 1.3 ÷ 55 mph. That's good enough to tell "45 minutes" from "6 hours", but mountain passes in winter can be slower. Hover a ski badge on the dashboard to see every ski area in range.
 

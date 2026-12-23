@@ -17,7 +17,8 @@ from pathlib import Path
 
 import yaml
 
-from . import browser, http, notify, report
+from . import browser, details, http, notify, report
+from .cert import classify as classify_cert
 from .filters import RoleFilter
 from .geo import Geo
 from .models import Job, SourceError
@@ -30,6 +31,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CFG, DATA, DOCS = ROOT / "config", ROOT / "data", ROOT / "docs"
 RESOLVE_DAYS = 14
 MAX_DETAIL_FETCHES = 60
+MAX_PAY_LOOKUPS = 120                # job postings opened per run to read pay/cert (new jobs first)
+DETAIL_VERSION = 2                   # bump to re-read every posting after the reader improves
+PAY_RECHECK_DAYS = 7                 # retry a posting whose pay wasn't found after this long
 DISCOVERY_BUDGET_SECONDS = 20 * 60   # stop auto-detecting after this; the rest happens next run
 _START = time.monotonic()
 
@@ -91,7 +95,8 @@ def fetch_source(src: dict) -> list[Job]:
     return fn(src, QUERIES)
 
 
-def collect(settings, sources, resolved_cache, only: str | None = None, log=print):
+def collect(settings, sources, resolved_cache, only: str | None = None, log=print,
+            known: dict | None = None):
     rf = RoleFilter(settings["roles"])
     health_prev = {h["name"]: h for h in load_json(DATA / "health.json", [])}
     matched: list[tuple[Job, dict]] = []
@@ -159,6 +164,31 @@ def collect(settings, sources, resolved_cache, only: str | None = None, log=prin
         if budget and (j.extra.get("needs_detail") or not j.location):
             enrich_from_detail(j)
             budget -= 1
+
+    # Pay: open each matching job's posting once (results are kept in data/jobs.json).
+    known = known or {}
+    recheck_before = (datetime.fromisoformat(utcnow()) - timedelta(days=PAY_RECHECK_DAYS)).isoformat()
+    def needs_lookup(j):
+        prev = known.get(j.id, {})
+        if prev.get("detail_v", 0) < DETAIL_VERSION:
+            return True
+        return not prev.get("pay") and prev.get("pay_checked", "") < recheck_before
+
+    todo = [j for j, _ in matched if needs_lookup(j)]
+    todo.sort(key=lambda j: j.id in known)          # brand-new jobs first
+    found = 0
+    for j in todo[:MAX_PAY_LOOKUPS]:
+        pay, text = details.lookup(j)
+        j.extra["pay"], j.extra["pay_checked"] = pay or {}, utcnow()
+        j.extra["cert"] = classify_cert(j.title, text)
+        found += bool(pay)
+    for j, _ in matched:                             # title-only cert guess until the posting is read
+        if "cert" not in j.extra and not known.get(j.id, {}).get("cert"):
+            j.extra["cert_guess"] = classify_cert(j.title, "")
+    if todo:
+        log(f"  details: opened {min(len(todo), MAX_PAY_LOOKUPS)} postings, found pay on {found}"
+            + (f" ({len(todo) - MAX_PAY_LOOKUPS} left for later runs)" if len(todo) > MAX_PAY_LOOKUPS
+               else ""))
     browser.close()
     # The same job can arrive from an employer board and from a sweep: keep the first one seen.
     seen_titles, unique = set(), []
@@ -181,7 +211,8 @@ def run(dry_run: bool = False, only: str | None = None) -> int:
     now = utcnow()
     print(f"Run at {now} UTC ({'first run' if first_run else 'run #' + str(state['runs'] + 1)})")
 
-    matched, health, ok_sources = collect(settings, sources, resolved_cache, only)
+    matched, health, ok_sources = collect(settings, sources, resolved_cache, only,
+                                          known=state["jobs"])
     geo = Geo(DATA / "geocache.json", DATA / "ski_areas.csv", settings.get("ski", {}))
 
     seen_now, new_jobs = set(), []
@@ -193,8 +224,19 @@ def run(dry_run: bool = False, only: str | None = None) -> int:
         d["geo"] = gi
         d["matched"] = j.extra.get("matched", "")
         d["source_name"] = src["name"]
+        if "pay_checked" in j.extra:
+            d.update(pay=j.extra["pay"].get("pay", ""), pay_min=j.extra["pay"].get("pay_min"),
+                     pay_max=j.extra["pay"].get("pay_max"), pay_checked=j.extra["pay_checked"],
+                     cert=j.extra["cert"], detail_v=DETAIL_VERSION)
+        cert_guess = j.extra.get("cert_guess")
         d.pop("extra", None)
         prev = state["jobs"].get(d["id"])
+        if prev and "pay_checked" not in d:
+            for k in ("pay", "pay_min", "pay_max", "pay_checked", "cert", "detail_v"):
+                if k in prev:
+                    d[k] = prev[k]
+        if "cert" not in d and cert_guess:
+            d["cert"] = cert_guess
         if prev:
             d["first_seen"] = prev["first_seen"]
             if not d["location"] and prev.get("location"):
@@ -256,7 +298,8 @@ def run(dry_run: bool = False, only: str | None = None) -> int:
         save_json(DATA / "health.json", health)
         jobs = list(state["jobs"].values())
         max_h = float(settings.get("ski", {}).get("max_drive_hours", 3))
-        report.write_dashboard(DOCS / "index.html", jobs, health, now, max_h)
+        report.write_dashboard(DOCS / "index.html", jobs, health, now, max_h,
+                               str(settings.get("ski", {}).get("min_size", "S")).upper())
         report.write_markdown(ROOT / "JOBS.md", jobs, health, now, max_h)
         report.write_csv(DATA / "jobs.csv", jobs)
     ok = sum(1 for h in health if h["status"] == "ok")

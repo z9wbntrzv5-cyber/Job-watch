@@ -34,7 +34,10 @@ def smartrecruiters(cfg: dict, queries: list[str]) -> list[Job]:
                     location=", ".join(x for x in [loc.get("city"), loc.get("region"),
                                                    loc.get("country", "").upper()] if x),
                     posted=(p.get("releasedDate") or "")[:10], req_id=str(p.get("id")),
-                    source="smartrecruiters"))
+                    source="smartrecruiters",
+                    extra={"detail": {"kind": "smartrecruiters",
+                                      "api": "https://api.smartrecruiters.com/v1/companies/"
+                                             f"{company}/postings/{p.get('id')}"}}))
             offset += 100
             if offset >= d.get("totalFound", 0):
                 return out
@@ -50,7 +53,10 @@ def greenhouse(cfg: dict, queries: list[str]) -> list[Job]:
         return [Job(employer=cfg["name"], title=j.get("title", ""), url=j.get("absolute_url", ""),
                     location=(j.get("location") or {}).get("name", ""),
                     posted=(j.get("updated_at") or "")[:10], req_id=str(j.get("id")),
-                    source="greenhouse")
+                    source="greenhouse",
+                    extra={"detail": {"kind": "greenhouse",
+                                      "api": "https://boards-api.greenhouse.io/v1/boards/"
+                                             f"{board}/jobs/{j.get('id')}"}})
                 for j in r.json().get("jobs", [])]
     return _wrap(f"Greenhouse {board}", run)
 
@@ -111,7 +117,11 @@ def oracle(cfg: dict, queries: list[str]) -> list[Job]:
                         employer=cfg["name"], title=j.get("Title", ""),
                         url=f"https://{host}/hcmUI/CandidateExperience/{lang}/sites/{site}/job/{jid}",
                         location=" | ".join(x for x in locs if x),
-                        posted=j.get("PostedDate", ""), req_id=jid, source="oracle")
+                        posted=j.get("PostedDate", ""), req_id=jid, source="oracle",
+                        extra={"detail": {"kind": "oracle", "api": (
+                            f"https://{host}/hcmRestApi/resources/latest/"
+                            "recruitingCEJobRequisitionDetails?expand=all&onlyData=true"
+                            f'&finder=ById;Id=%22{jid}%22,siteNumber={site}')}})
         return list(out.values())
     return _wrap(f"Oracle {host}/{site}", run)
 

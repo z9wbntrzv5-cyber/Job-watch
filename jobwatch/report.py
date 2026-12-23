@@ -18,15 +18,19 @@ def write_markdown(path: Path, jobs: list[dict], health: list[dict], last_run: s
              f"Last run: {last_run} UTC. {len(active)} open jobs, "
              f"{sum(1 for j in active if j['geo'].get('ski_friendly'))} within {max_h:g} h of a "
              f"ski area. Ski-friendly jobs are listed first.\n",
-             "| Ski | Job | Employer | Location | Nearest ski area | First seen |",
-             "|---|---|---|---|---|---|"]
+             "| Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |",
+             "|---|---|---|---|---|---|---|---|"]
     for j in active:
         g = j["geo"]
         ski = f"~{g['ski_hours']} h" if "ski_hours" in g else "?"
         mark = "⛷️ " if g.get("ski_friendly") else ""
         lines.append(f"| {mark}{ski} | [{_md_escape(j['title'])}]({j['url']}) | "
                      f"{_md_escape(j['employer'])} | {_md_escape(j.get('location', ''))} | "
-                     f"{_md_escape(g.get('nearest_ski', ''))} | {j['first_seen'][:10]} |")
+                     f"{_md_escape(j.get('pay') or '')} | "
+                     f"{_md_escape((j.get('cert') or {}).get('label', ''))} | "
+                     f"{_md_escape(g.get('nearest_ski', ''))}"
+                     f"{' (' + g['nearest_size'] + ')' if g.get('nearest_size') else ''} | "
+                     f"{j['first_seen'][:10]} |")
     bad = [h for h in health if h["status"] == "error"]
     if bad:
         lines += ["\n## Sources that need a look\n", "| Source | Status | Detail |", "|---|---|---|"]
@@ -44,26 +48,32 @@ def _ts(s: str) -> float:
 
 
 def write_csv(path: Path, jobs: list[dict]) -> None:
-    cols = ["active", "first_seen", "last_seen", "employer", "title", "location", "ski_friendly",
-            "ski_hours", "nearest_ski", "url", "posted", "source"]
+    cols = ["active", "first_seen", "last_seen", "employer", "title", "location", "pay",
+            "pay_min_per_year", "pay_max_per_year", "nerc_cert", "ski_friendly", "ski_hours",
+            "nearest_ski", "hours_to_medium_plus", "hours_to_large_plus", "hours_to_xl",
+            "url", "posted", "source"]
     with open(path, "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(cols)
         for j in sorted(jobs, key=lambda j: j["first_seen"], reverse=True):
             g = j["geo"]
             w.writerow([j["active"], j["first_seen"][:16], j["last_seen"][:16], j["employer"],
-                        j["title"], j.get("location", ""), g.get("ski_friendly", ""),
-                        g.get("ski_hours", ""), g.get("nearest_ski", ""), j["url"],
+                        j["title"], j.get("location", ""), j.get("pay", ""), j.get("pay_min") or "",
+                        j.get("pay_max") or "", (j.get("cert") or {}).get("label", ""),
+                        g.get("ski_friendly", ""), g.get("ski_hours", ""), g.get("nearest_ski", ""),
+                        *[(g.get("by_size") or {}).get(t, {}).get("hours", "") for t in ("M", "L", "XL")],
+                        j["url"],
                         j.get("posted", ""), j.get("source", "")])
 
 
 def write_dashboard(path: Path, jobs: list[dict], health: list[dict], last_run: str,
-                    max_h: float) -> None:
+                    max_h: float, min_size: str = "S") -> None:
     slim = [{k: j.get(k) for k in ("id", "title", "employer", "location", "url", "posted",
-                                   "first_seen", "last_seen", "active", "geo", "matched")}
+                                   "first_seen", "last_seen", "active", "geo", "matched",
+                                   "pay", "pay_min", "pay_max", "cert")}
             for j in jobs]
     payload = json.dumps({"jobs": slim, "health": health, "last_run": last_run,
-                          "max_h": max_h}).replace("</", "<\\/")
+                          "max_h": max_h, "min_size": min_size}).replace("</", "<\\/")
     path.write_text(TEMPLATE.replace("__DATA__", payload))
 
 
@@ -94,7 +104,7 @@ input[type=search]{min-width:220px}
 .meta{color:var(--muted);font-size:13px}.right{text-align:right;font-size:13px;color:var(--muted);white-space:nowrap}
 .pill{display:inline-block;font-size:12px;padding:1px 8px;border-radius:10px;margin-right:6px;font-weight:600}
 .ski{background:var(--skibg);color:var(--ski)}.new{background:var(--newbg);color:var(--new)}
-.closed{background:var(--badbg);color:var(--bad)}.unk{background:var(--warnbg);color:var(--warn)}
+.closed{background:var(--badbg);color:var(--bad)}.pay{background:var(--newbg);color:var(--new);font-weight:600}.unk{background:var(--warnbg);color:var(--warn)}
 table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13px}
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600}
 .empty{color:var(--muted);padding:30px;text-align:center}
@@ -109,10 +119,14 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;verti
 <div class="filters">
 <input type="search" id="q" placeholder="Search title, employer, place…">
 <label><input type="checkbox" id="skiOnly"> Ski-friendly only</label>
+<label>Mountain size <select id="size"><option value="S">Any (S+)</option><option value="M">Medium+</option><option value="L">Large+</option><option value="XL">XL only</option></select></label>
 <label>Max drive <input type="range" id="hrs" min="0.5" max="6" step="0.5"> <span id="hrsv"></span> h</label>
 <label>Seen in <select id="age"><option value="0">any time</option><option value="1">last 24 h</option><option value="7">last 7 days</option><option value="30">last 30 days</option></select></label>
 <label><input type="checkbox" id="showClosed"> Show closed</label>
-<label>Sort <select id="sort"><option value="new">Newest first</option><option value="ski">Closest to skiing</option><option value="emp">Employer</option></select></label>
+<label>Min pay <select id="minPay"><option value="0">any</option><option value="60000">$60k/yr</option><option value="80000">$80k/yr</option><option value="100000">$100k/yr</option><option value="120000">$120k/yr</option><option value="140000">$140k/yr</option></select></label>
+<label><input type="checkbox" id="payKnown"> Pay listed only</label>
+<label>NERC cert <select id="cert"><option value="any">any</option><option value="nocert">No cert needed to apply</option><option value="required">Cert required</option><option value="unknown">Not mentioned</option></select></label>
+<label>Sort <select id="sort"><option value="new">Newest first</option><option value="ski">Closest to skiing</option><option value="pay">Highest pay</option><option value="emp">Employer</option></select></label>
 </div>
 <div id="list"></div></section>
 <section id="health" hidden><p class="sub">Each employer board checked on the last run. "error" or a long run of zero jobs usually means the board moved: fix its entry in <code>config/employers.yml</code>.</p><div id="htable"></div></section>
@@ -122,29 +136,40 @@ const D=__DATA__;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const now=Date.now(), day=864e5;
-let st={q:"",skiOnly:false,hrs:D.max_h,age:0,showClosed:false,sort:"new"};
+let st={q:"",skiOnly:false,hrs:D.max_h,age:0,showClosed:false,sort:"new",minPay:0,payKnown:false,size:D.min_size||"S",cert:"any"};
+const SIZE={S:"Small",M:"Medium",L:"Large",XL:"XL"};
+function skiOf(j){const g=j.geo||{};const b=(g.by_size||{})[st.size];
+ if(b)return {h:b.hours,name:b.name,size:b.size};
+ return st.size==="S"&&g.ski_hours!=null?{h:g.ski_hours,name:g.nearest_ski,size:g.nearest_size||""}:null}
+const certOf=j=>((j.cert||{}).status||"");
 try{Object.assign(st,JSON.parse(localStorage.getItem("jw")||"{}"))}catch(e){}
 function save(){try{localStorage.setItem("jw",JSON.stringify(st))}catch(e){}}
 const ago=t=>{const m=(now-new Date(t+"Z"))/6e4;return m<2?"just now":m<60?Math.round(m)+" min ago":m<1440?Math.round(m/60)+" h ago":Math.round(m/1440)+" d ago"};
 function render(){
- const act=D.jobs.filter(j=>j.active), ski=act.filter(j=>j.geo&&j.geo.ski_friendly), wk=act.filter(j=>now-new Date(j.first_seen+"Z")<7*day);
- $("stats").innerHTML=`<div class="stat"><b>${act.length}</b><span>open jobs</span></div><div class="stat"><b>${ski.length}</b><span>within ${D.max_h} h of skiing</span></div><div class="stat"><b>${wk.length}</b><span>new this week</span></div><div class="stat"><b>${D.health.filter(h=>h.status==="ok").length}/${D.health.length}</b><span>boards read OK</span></div>`;
+ const act=D.jobs.filter(j=>j.active), ski=act.filter(j=>{const s=skiOf(j);return s&&s.h<=st.hrs}), wk=act.filter(j=>now-new Date(j.first_seen+"Z")<7*day);
+ $("stats").innerHTML=`<div class="stat"><b>${act.length}</b><span>open jobs</span></div><div class="stat"><b>${act.filter(j=>j.pay).length}</b><span>with pay listed</span></div><div class="stat"><b>${ski.length}</b><span>within ${st.hrs} h of a ${st.size==="S"?"ski area":SIZE[st.size]+(st.size==="XL"?"":"+")+" mountain"}</span></div><div class="stat"><b>${act.filter(j=>["obtain","trainee","preferred"].includes(certOf(j))).length}</b><span>no NERC cert needed to apply</span></div><div class="stat"><b>${wk.length}</b><span>new this week</span></div><div class="stat"><b>${D.health.filter(h=>h.status==="ok").length}/${D.health.length}</b><span>boards read OK</span></div>`;
  const q=st.q.toLowerCase();
  let L=D.jobs.filter(j=>(st.showClosed||j.active)
   &&(!q||(j.title+" "+j.employer+" "+(j.location||"")+" "+((j.geo||{}).nearest_ski||"")).toLowerCase().includes(q))
-  &&(!st.skiOnly||((j.geo||{}).ski_hours!=null&&j.geo.ski_hours<=st.hrs))
-  &&(!+st.age||now-new Date(j.first_seen+"Z")<st.age*day));
- const sk=j=>(j.geo||{}).ski_hours??99;
- L.sort(st.sort==="ski"?(a,b)=>sk(a)-sk(b):st.sort==="emp"?(a,b)=>a.employer.localeCompare(b.employer):(a,b)=>b.first_seen.localeCompare(a.first_seen));
+  &&(!st.skiOnly||(skiOf(j)&&skiOf(j).h<=st.hrs))
+  &&(st.cert==="any"||(st.cert==="nocert"&&["obtain","trainee","preferred"].includes(certOf(j)))||(st.cert==="required"&&certOf(j)==="required")||(st.cert==="unknown"&&!certOf(j)))
+  &&(!+st.age||now-new Date(j.first_seen+"Z")<st.age*day)
+  &&(!st.payKnown||j.pay)
+  &&(!+st.minPay||j.pay_max==null||j.pay_max>=+st.minPay));
+ const sk=j=>(skiOf(j)||{h:99}).h;
+ L.sort(st.sort==="ski"?(a,b)=>sk(a)-sk(b):st.sort==="emp"?(a,b)=>a.employer.localeCompare(b.employer):st.sort==="pay"?(a,b)=>(b.pay_max||0)-(a.pay_max||0):(a,b)=>b.first_seen.localeCompare(a.first_seen));
  $("list").innerHTML=L.length?L.map(j=>{const g=j.geo||{};const isNew=now-new Date(j.first_seen+"Z")<3*day;
-  const skiP=g.ski_hours!=null?`<span class="pill ${g.ski_hours<=st.hrs?"ski":"unk"}" title="${esc((g.ski_in_range||[]).join(", "))}">~${g.ski_hours} h to ${esc(g.nearest_ski)}</span>`:`<span class="pill unk">location not recognized</span>`;
+  const s=skiOf(j);
+  const skiP=s?`<span class="pill ${s.h<=st.hrs?"ski":"unk"}" title="${esc(["S","M","L","XL"].filter(t=>(g.by_size||{})[t]).map(t=>SIZE[t]+"+: ~"+g.by_size[t].hours+" h, "+g.by_size[t].name).join("\n"))}">~${s.h} h to ${esc(s.name)}${s.size?" · "+SIZE[s.size]:""}</span>`:`<span class="pill unk">location not recognized</span>`;
+  const c=j.cert||{};const certP=c.label?`<span class="pill ${c.status==="required"?"unk":"new"}">${esc(c.label)}</span>`:"";
   return `<div class="job"><div>${isNew?'<span class="pill new">new</span>':""}${j.active?"":'<span class="pill closed">closed</span>'}<a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
-  <div class="meta">${esc(j.employer)} · ${esc(j.location||"location not listed")}</div><div class="meta">${skiP}${g.ski_count_in_range?g.ski_count_in_range+" ski areas in range":""}</div></div>
+  <div class="meta">${esc(j.employer)} · ${esc(j.location||"location not listed")}</div>
+  ${j.pay||certP?`<div class="meta">${j.pay?`<span class="pill pay">${esc(j.pay)}</span>`:""}${certP}</div>`:""}<div class="meta">${skiP}</div></div>
   <div class="right">first seen ${ago(j.first_seen)}${j.posted?"<br>"+esc(j.posted):""}</div></div>`}).join(""):'<div class="empty">No jobs match these filters.</div>';
  $("htable").innerHTML=`<table><tr><th>Board</th><th>Status</th><th>Jobs read</th><th>Matched</th><th>Last OK</th><th>Detail</th></tr>${D.health.map(h=>`<tr><td>${esc(h.name)}<br><span class="meta">${esc(h.type)}</span></td><td><span class="pill ${h.status==="ok"?"new":(h.status==="skipped"||h.status==="not found")?"unk":"closed"}">${esc(h.status)}</span></td><td>${h.fetched??""}</td><td>${h.matched??""}</td><td>${esc((h.last_ok||"").slice(0,10))}</td><td class="meta">${esc(h.error||h.resolved||"")}</td></tr>`).join("")}</table>`;
 }
 $("sub").textContent="Last checked "+ago(D.last_run)+" ("+D.last_run.slice(0,16).replace("T"," ")+" UTC)";
-for(const [id,k,ev] of [["q","q","input"],["skiOnly","skiOnly","change"],["hrs","hrs","input"],["age","age","change"],["showClosed","showClosed","change"],["sort","sort","change"]]){
+for(const [id,k,ev] of [["q","q","input"],["skiOnly","skiOnly","change"],["hrs","hrs","input"],["age","age","change"],["showClosed","showClosed","change"],["sort","sort","change"],["minPay","minPay","change"],["payKnown","payKnown","change"],["size","size","change"],["cert","cert","change"]]){
  const el=$(id); if(el.type==="checkbox")el.checked=st[k];else el.value=st[k];
  el.addEventListener(ev,()=>{st[k]=el.type==="checkbox"?el.checked:(el.type==="range"?+el.value:el.value);$("hrsv").textContent=st.hrs;save();render()});}
 $("hrsv").textContent=st.hrs;

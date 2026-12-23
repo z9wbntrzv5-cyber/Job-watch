@@ -32,8 +32,18 @@ def usajobs(cfg: dict, queries: list[str]) -> list[Job]:
                 f"{x.get('CityName', '').split(',')[0]}, {x.get('CountrySubDivisionCode', '')}"
                 for x in locs[:6]) or d.get("PositionLocationDisplay", "")
             pid = d.get("PositionID") or it.get("MatchedObjectId")
+            rem = (d.get("PositionRemuneration") or [{}])[0]
+            per = {"PH": "per hour", "PA": "per year", "PM": "per month"}.get(
+                rem.get("RateIntervalCode", ""), "")
+            pay_text = (f"Pay: ${float(rem['MinimumRange']):,.2f} to "
+                        f"${float(rem['MaximumRange']):,.2f} {per}"
+                        if rem.get("MinimumRange") and rem.get("MaximumRange") else "")
             out[pid] = Job(employer=d.get("OrganizationName", "Federal"),
                            title=d.get("PositionTitle", ""), url=d.get("PositionURI", ""),
                            location=loc, posted=(d.get("PublicationStartDate") or "")[:10],
-                           req_id=pid, source="usajobs")
+                           req_id=pid, source="usajobs",
+                           extra={"detail": {"kind": "text", "text": " ".join(filter(None, [
+                               pay_text, d.get("QualificationSummary", ""),
+                               " ".join((d.get("UserArea") or {}).get("Details", {})
+                                        .get("MajorDuties", []) or [])]))}})
     return list(out.values())

@@ -477,7 +477,8 @@ def directemployers_rss(cfg: dict, queries: list[str]) -> list[Job]:
             out[link] = Job(employer=company or cfg.get("label", "Get Into Energy listing"),
                             title=title, url=link, location=loc,
                             posted=_text(item.find("pubdate"))[:16], req_id=link,
-                            source="directemployers_rss")
+                            source="directemployers_rss",
+                            extra={"detail": {"kind": "text", "text": desc[:20000]}})
     if not out and err:
         raise SourceError(f"{base} feed: {err}")
     return list(out.values())

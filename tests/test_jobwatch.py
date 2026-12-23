@@ -309,3 +309,102 @@ def test_directemployers_rss(fake_http):
     j = jobs[0]
     assert (j.title, j.location, j.employer) == ("Systems Operator I, II or Senior",
                                                  "Rapid City, SD", "Black Hills Energy")
+
+
+# ---------------- pay ----------------
+from jobwatch.pay import parse_pay, from_jsonld  # noqa: E402
+
+
+@pytest.mark.parametrize("text,shown,lo", [
+    ("Salary: $ 71100 to $ 156250 Annually", "$71,100–$156,250/yr", 71100),
+    ("The hourly rate for this position is $45.52 .", "$45.52/hr", 94682),
+    ("Job Type: Skilled Trades & Craft Pay Range $65.15 Location", "$65.15/hr", 135512),
+    ("HOURLY RANGE: $65.61 - $66.61", "$65.61–$66.61/hr", 136469),
+    ("Wage: 103150 to 170200", "$103,150–$170,200/yr", 103150),
+    ("Salary3,319.68 Month", "$3,320/mo", 39836),
+    ("We offer a $5,000 sign-on bonus. Pay: $40.10 - $48.30 per hour", "$40.10–$48.30/hr", 83408),
+    ("$100K - $137K/yr", "$100,000–$137,000/yr", 100000),
+])
+def test_parse_pay(text, shown, lo):
+    got = parse_pay(text)
+    assert got["pay"].split(" (")[0] == shown and got["pay_min"] == lo
+
+
+@pytest.mark.parametrize("text", [
+    "a world leading $50 billion dollar electricity market",
+    "Deductible of $1,500 per year applies",
+    "Relocation assistance up to $10,000 is available",
+    "No pay information here.",
+])
+def test_parse_pay_ignores(text):
+    assert parse_pay(text) is None
+
+
+def test_pay_from_jsonld():
+    got = from_jsonld({"@type": "MonetaryAmount", "value": {"minValue": 38.5, "maxValue": 52,
+                                                            "unitText": "HOUR"}})
+    assert got["pay_min"] == 80080 and got["pay_max"] == 108160
+
+
+def test_details_greenhouse_pay_transparency(fake_http):
+    from jobwatch import details
+    from jobwatch.models import Job
+    fake_http("boards-api.greenhouse.io/v1/boards/nyiso/jobs/1", FakeResp(data={
+        "content": "&lt;p&gt;Shift work&lt;/p&gt;",
+        "pay_input_ranges": [{"min_cents": 9500000, "max_cents": 12500000}]}))
+    j = Job(employer="NYISO", title="System Operator", url="https://x",
+            extra={"detail": {"kind": "greenhouse",
+                              "api": "https://boards-api.greenhouse.io/v1/boards/nyiso/jobs/1"}})
+    pay, text = details.lookup(j)
+    assert pay["pay"] == "$95,000–$125,000/yr" and "Shift work" in text
+
+
+def test_details_page_jsonld(fake_http):
+    from jobwatch import details
+    from jobwatch.models import Job
+    page = ('<script type="application/ld+json">{"@type":"JobPosting","title":"x","baseSalary":'
+            '{"@type":"MonetaryAmount","currency":"USD","value":{"@type":"QuantitativeValue",'
+            '"minValue":110000,"maxValue":140000,"unitText":"YEAR"}}}</script>' + "x" * 3000)
+    fake_http("careers.pacificorp.com/job/1", FakeResp(page))
+    pay, _ = details.lookup(Job(employer="P", title="t", url="https://careers.pacificorp.com/job/1"))
+    assert pay["pay"] == "$110,000–$140,000/yr"
+
+
+# ---------------- NERC certification ----------------
+from jobwatch.cert import classify  # noqa: E402
+
+
+@pytest.mark.parametrize("title,text,status,creds,months", [
+    ("System Operator", "Must possess a current NERC Reliability Coordinator (RC) certification.",
+     "required", ["RC"], None),
+    ("Transmission Operator", "Must obtain NERC certification at the Transmission Operator level "
+     "within six (6) months of hire.", "obtain", ["TO"], 6),
+    ("Grid Operator IV", "NERC certification (RC, BT, or TO) preferred.", "preferred",
+     ["RC", "BT", "TO"], None),
+    ("System Operator Trainee", "", "trainee", [], None),
+    ("Load Serving Operator", "NERC System Operator Certification is required within 12 months "
+     "of employment.", "obtain", [], 12),
+    ("Operator", "Ability to obtain NERC certification within 1 year of hire.", "obtain", [], 12),
+    ("System Operator", "Supports NERC CIP compliance and FERC audits.", "", [], None),
+    ("Senior NERC Certified System Operator", "", "required", [], None),
+    ("Operator II", "Must hold NERC Balancing, Interchange and Transmission (BT) certification.",
+     "required", ["BT"], None),
+    ("x", "Report to the manager. NERC certification required, to be maintained.", "required",
+     [], None),
+])
+def test_cert(title, text, status, creds, months):
+    r = classify(title, text)
+    assert (r["status"], r["creds"], r["months"]) == (status, creds, months)
+
+
+# ---------------- mountain sizes ----------------
+def test_mountain_sizes(tmp_path):
+    g = Geo(tmp_path / "c.json", ROOT / "data/ski_areas.csv", SETTINGS["ski"])
+    bs = g.ski_info((42.99, -71.46))["by_size"]          # Manchester, NH
+    assert bs["S"]["hours"] <= bs["M"]["hours"] <= bs["L"]["hours"] <= bs["XL"]["hours"]
+    assert bs["L"]["size"] in ("L", "XL") and bs["XL"]["size"] == "XL"
+    g2 = Geo(tmp_path / "c.json", ROOT / "data/ski_areas.csv", dict(SETTINGS["ski"], min_size="XL"))
+    co = g2.ski_info((39.84, -105.04))                    # Westminster, CO
+    assert co["ski_friendly"] and co["nearest_size"] == "XL"
+    nh = g2.ski_info((42.99, -71.46))
+    assert not nh["ski_friendly"]                         # no XL resort within 3 h of NH
