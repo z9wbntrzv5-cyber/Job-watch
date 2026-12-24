@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-24T09:00:27 UTC. 85 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-24T13:10:54 UTC. 84 open jobs, 62 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,6 @@ Last run: 2026-12-24T09:00:27 UTC. 85 open jobs, 63 within 3 h of a ski area. Sk
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032510) | Eversource | Windsor, CT | $54.76/hr (~$114k/yr) |  | Ski Sundown (CT) (S) | 2026-12-21 |
 | ⛷️ ~2.4 h | [System Operations Planner / Planner Senior](https://careers.aps.com/job/PHOENIX-System-Operations-Planner-Planner-Senior-AZ-85021-1808/1451432800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 |  |  | Mt. Lemmon (AZ) (S) | 2026-12-21 |
 | ⛷️ ~2.4 h | [Engineer III / Senior - NERC/WECC](https://careers.aps.com/job/PHOENIX-Engineer-III-Senior-NERCWECC-AZ-85004-3903/1451476800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85004-3903 |  |  | Mt. Lemmon (AZ) (S) | 2026-12-21 |
-| ⛷️ ~2.6 h | [Utilities System Operator II](https://www.governmentjobs.com/jobs/5481102-0/utilities-system-operator-ii) | City of Pleasanton | Pleasanton, CA, CA, US | $109,512–$133,120/yr |  | Dodge Ridge (CA) (M) | 2026-12-20 |
 | ⛷️ ~0.1 h | [Engineer- Grid Operations Technology (Hybrid Schedule)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031606) | Eversource | Dorchester, MA | $100,490–$111,660/yr |  | Blue Hills (MA) (S) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Reno, NV, United States |  | NERC cert required | Mt. Rose (NV) (L) | 2026-12-19 |
 | ⛷️ ~0.5 h | [Associate System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-System-Operator_R-031612) | Eversource | Manchester, NH | $63.02/hr (~$131k/yr) | Get NERC cert after hire | Crotched Mountain (NH) (S) | 2026-12-19 |
