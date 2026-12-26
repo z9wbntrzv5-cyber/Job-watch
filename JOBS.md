@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-26T04:56:15 UTC. 83 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-26T08:53:22 UTC. 80 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -11,6 +11,7 @@ Last run: 2026-12-26T04:56:15 UTC. 83 open jobs, 61 within 3 h of a ski area. Sk
 | ⛷️ ~1.1 h | [Transmission System Operations Engineering (TSOE) - Modeling Engineer](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Tulsa-OK/Transmission-System-Operations-Engineering--TSOE----Modeling-Engineer_R20657) | AEP | Tulsa, OK / New Albany, OH | $87,633–$151,132/yr |  | Snow Trails (OH) (S) | 2026-12-21 |
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032210-1) | Eversource | Windsor, CT | $54.76/hr (~$114k/yr) |  | Ski Sundown (CT) (S) | 2026-12-21 |
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032510) | Eversource | Windsor, CT | $54.76/hr (~$114k/yr) |  | Ski Sundown (CT) (S) | 2026-12-21 |
+| ⛷️ ~0.2 h | [(Sr.) Lead System Operator Trainer I (II)](https://pjm.wd5.myworkdayjobs.com/en-US/pjmcareers/job/Audubon-PA/XMLNAME--Sr--Lead-System-Operator-Trainer-I--II-_REQ-2026-4288) | PJM Interconnection | Audubon, PA |  |  | Spring Mountain (PA) (S) | 2026-12-21 |
 | ⛷️ ~2.6 h | [Utilities System Operator II](https://www.governmentjobs.com/jobs/5481102-0/utilities-system-operator-ii) | City of Pleasanton | Pleasanton, CA, CA, US | $109,512–$133,120/yr |  | Dodge Ridge (CA) (M) | 2026-12-20 |
 | ⛷️ ~0.1 h | [Engineer- Grid Operations Technology (Hybrid Schedule)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031606) | Eversource | Dorchester, MA | $100,490–$111,660/yr |  | Blue Hills (MA) (S) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Reno, NV, United States |  | NERC cert required | Mt. Rose (NV) (L) | 2026-12-19 |
@@ -39,7 +40,6 @@ Last run: 2026-12-26T04:56:15 UTC. 83 open jobs, 61 within 3 h of a ski area. Sk
 | ⛷️ ~0.7 h | [Assoc/Distribution Operator](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Urbandale, IA, United States |  |  | Seven Oaks (IA) (S) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Supervisor, System Operations Center](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Supervisor--System-Operations-Center_R-032812) | Eversource | Windsor, CT | $130,990–$145,540/yr |  | Ski Sundown (CT) (S) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Senior Operator Readiness Advisor](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=37bb5dc4-0eba-4dbb-9bc6-5f361113e323) | MISO | Carmel, IN |  |  | Perfect North (IN) (S) | 2026-12-19 |
-| ⛷️ ~0.2 h | [(Sr.) Lead System Operator Trainer I (II)](https://pjm.wd5.myworkdayjobs.com/en-US/pjmcareers/job/Audubon-PA/XMLNAME--Sr--Lead-System-Operator-Trainer-I--II-_REQ-2026-4288) | PJM Interconnection | Audubon, PA |  |  | Spring Mountain (PA) (S) | 2026-12-19 |
 | ⛷️ ~0.7 h | [System Operator I, II or Senior](https://fa-exbd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/670) | Tri-State Generation & Transmission | Westminster, CO, United States | $109,000–$139,000/yr | NERC cert required | Echo Mountain (CO) (S) | 2026-12-19 |
 | ⛷️ ~2.1 h | [System Operator- Balancing Authority and Unit Dispatch](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=2d689bda-2056-48a5-b318-dbacb64fc5cd) | MISO | Carmel, IN |  |  | Perfect North (IN) (S) | 2026-12-19 |
 | ⛷️ ~1.0 h | [Collection System Operator](https://www.governmentjobs.com/jobs/5552035-0/collection-system-operator) | City of Janesville Wisconsin | Janesville, WI, WI, US | $44,449/yr |  | Wilmot Mountain (WI) (S) | 2026-12-19 |
@@ -76,21 +76,26 @@ Last run: 2026-12-26T04:56:15 UTC. 83 open jobs, 61 within 3 h of a ski area. Sk
 | ? | [Real-Time Operations Engineer Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-El-Disp-Cont-Ctr/Real-Time-Operations-Engineer-Job-Family_R00944267) | NiSource (NIPSCO) | Hammond IN-El Disp Cont Ctr | $69,900–$105,000/yr | Get NERC cert (RC) after hire |  | 2026-12-19 |
 | ~4.0 h | [Power System Operator/Dispatcher](https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/Power-System-Operator-Dispatcher_R26_444-1) | City Utilities of Springfield MO | Springfield, MO | $96,257/yr | NERC cert required (BT/TO) | Hidden Valley (MO) (S) | 2026-12-19 |
 | ~3.8 h | [Utility Distribution Operations Manager](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Hobbs-NM-88240/Utility-Distribution-Operations-Manager_JR117878-1) | Xcel Energy | Hobbs, NM, 88240 / Seminole Service Center | $112,200–$159,400/yr |  | Ski Apache (NM) (M) | 2026-12-19 |
-| ~3.1 h | [Expert Power Systems/NERC Regulatory Compliance Specialist - Location Flexible](https://careers.pge.com/job/Oakland-Expert-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396213900/) | PG&E | Oakland, CA, US, 94612 |  |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ~3.2 h | [Associate System Operator (DESC)/System Operator (DESC)](https://careers.dominionenergy.com/job/CAYCE-Associate-System-Operator-%28DESC%29System-Operator-%28DESC%29-SC-29033/1459696400/) | Dominion Energy | CAYCE, SC, US, 29033 | $73,200–$95,000/yr | Get NERC cert (RC) within 6 mo | Sapphire Valley (NC) (S) | 2026-12-19 |
 | ~14.5 h | [SYSTEM OPERATIONS MANAGER](https://www.governmentjobs.com/jobs/153957-1/system-operations-manager) | City of Lake Worth Beach | Lake Worth, FL, FL, US | $83,025–$110,700/yr | NERC cert required | Sapphire Valley (NC) (S) | 2026-12-19 |
 | ~3.2 h | [WWTP Operator in Training, Operator I, and Operator II](https://www.governmentjobs.com/jobs/154573-1/wwtp-operator-in-training-operator-i-and-operator-ii) | City of San Mateo | San Mateo, CA, CA, US | $85,009–$121,763/yr | Trainee role | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ~5.6 h | [Research Engineer – Grid Operations](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/23177) | Southern Company | Birmingham, AL, United States |  |  | Ober Mountain (TN) (S) | 2026-12-19 |
 | ? | [System Operator/Dispatcher](https://www.governmentjobs.com/jobs/5581438-0/system-operator-dispatcher) | Wallingford, Town of (CT) | Wallingford, US | $45.58–$53.32/hr (~$95k–111k/yr) |  |  | 2026-12-19 |
 | ~3.2 h | [Associate Distribution Operator / Distribution Operator (DESC)](https://careers.dominionenergy.com/job/CAYCE-Associate-Distribution-Operator-Distribution-Operator-%28DESC%29-SC-29033/1454855700/) | Dominion Energy | CAYCE, SC, US, 29033 | $58,700–$76,200/yr | Trainee role | Sapphire Valley (NC) (S) | 2026-12-19 |
-| ~13.2 h | [Distribution Operator I-Sr](https://jobs.entergy.com/job/Baton-Rouge-Distribution-Operator-I-Sr-Loui/1446632300/) | Entergy | Baton Rouge, Louisiana, United States |  |  | Hidden Valley (MO) (S) | 2026-12-19 |
 | ? | [Security Control Center Operator](https://jobs-ats.nationalgrid.com/job/Northboro-Security-Control-Center-Operator-MA-01532/1459346700/) | National Grid (US) | This position is located in Northboro, MA | $70,000–$82,000/yr |  |  | 2026-12-19 |
-| ~3.1 h | [Senior Power Systems/NERC Regulatory Compliance Specialist - Location Flexible](https://careers.pge.com/job/Oakland-Senior-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396214300/) | PG&E | Oakland, CA, US, 94612 |  |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ~5.5 h | [Associate Distribution Operator/Distribution Operator (DESC)](https://careers.dominionenergy.com/job/NORTH-CHARLESTON-Associate-Distribution-OperatorDistribution-Operator-%28DESC%29-SC-29406/1454857400/) | Dominion Energy | NORTH CHARLESTON, SC, US, 29406 | $58,700–$76,200/yr | Trainee role | Sapphire Valley (NC) (S) | 2026-12-19 |
 
 ## Sources that need a look
 
 | Source | Status | Detail |
 |---|---|---|
+| ERCOT | error | Workday https://ercot.wd1.myworkdayjobs.com/ercot_careers: page loaded but no job list was found |
+| Idaho Power | error | Workday https://idahopowercompany.wd1.myworkdayjobs.com/External: page loaded but no job list was found |
+| Xcel Energy | error | Workday https://xcelenergy.wd1.myworkdayjobs.com/External: page loaded but no job list was found |
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
-| Southern Company | error | Oracle emje.fa.us6.oraclecloud.com/SouthernCompanyJobs: HTTPSConnectionPool(host='emje.fa.us6.oraclecloud.com', port=443): Max retries exceeded with url: /hcmRe |
+| Eversource | error | Workday https://eversource.wd1.myworkdayjobs.com/ExternalSite: page loaded but no job list was found |
+| AES (AES Indiana / AES Ohio) | error | Workday https://aes.wd1.myworkdayjobs.com/AES_US: page loaded but no job list was found |
+| AEP | error | Workday https://aep.wd1.myworkdayjobs.com/AEPCareerSite: page loaded but no job list was found |
+| NiSource (NIPSCO) | error | Workday https://nisource.wd1.myworkdayjobs.com/NiSource: page loaded but no job list was found |
+| Associated Electric Cooperative (AECI) | error | Workday https://aeci.wd1.myworkdayjobs.com/AECI: page loaded but no job list was found |
+| Duke Energy | error | Workday https://dukeenergy.wd1.myworkdayjobs.com/search: page loaded but no job list was found |
