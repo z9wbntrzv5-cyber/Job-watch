@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-26T01:14:00 UTC. 83 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-26T04:56:15 UTC. 83 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -70,12 +70,12 @@ Last run: 2026-12-26T01:14:00 UTC. 83 open jobs, 61 within 3 h of a ski area. Sk
 | ? | [Transmission System Operator](https://gasoc.applicantpro.com/jobs/4161118) | Georgia System Operations Corp (GSOC) |  |  |  |  | 2026-12-22 |
 | ~6.5 h | [Sr. Engineer - Balancing Authority](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=64c2c05a-44fa-4f2b-9de6-81363405e27e) | Southwest Power Pool | Little Rock, AR |  |  | Hidden Valley (MO) (S) | 2026-12-21 |
 | ~11.1 h | [Supervisor Distribution System - EAST Distribution Operations Center (DOC)](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=c40357f1-7787-4076-93ef-0f1a2e587078) | Oncor | Irving, TX |  |  | Snow Creek (MO) (S) | 2026-12-21 |
-| ~12.3 h | [ERCOT System Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/ERCOT-System-Operations-Training-Instructor_R2530-1) | ERCOT | Austin, TX | $96,000–$132,000/yr | Get NERC cert (RC) within 12 mo | Ski Apache (NM) (M) | 2026-12-19 |
 | ~12.3 h | [Senior Grid Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Senior-Grid-Operations-Training-Instructor_R2564-1) | ERCOT | Austin, TX | $121,000–$166,000/yr | Get NERC cert (RC) within 12 mo | Ski Apache (NM) (M) | 2026-12-19 |
+| ~12.3 h | [ERCOT System Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/ERCOT-System-Operations-Training-Instructor_R2530-1) | ERCOT | Austin, TX | $96,000–$132,000/yr | Get NERC cert (RC) within 12 mo | Ski Apache (NM) (M) | 2026-12-19 |
+| ~12.5 h | [Power System Engineer - Grid Operations Modeling](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Taylor-TX/Power-System-Engineer---Grid-Operations-Modeling_R2580) | ERCOT | Taylor, TX | $110,000–$151,000/yr |  | Ski Apache (NM) (M) | 2026-12-19 |
 | ? | [Real-Time Operations Engineer Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-El-Disp-Cont-Ctr/Real-Time-Operations-Engineer-Job-Family_R00944267) | NiSource (NIPSCO) | Hammond IN-El Disp Cont Ctr | $69,900–$105,000/yr | Get NERC cert (RC) after hire |  | 2026-12-19 |
 | ~4.0 h | [Power System Operator/Dispatcher](https://cityutilities.wd5.myworkdayjobs.com/en-US/Careers/job/Springfield-MO/Power-System-Operator-Dispatcher_R26_444-1) | City Utilities of Springfield MO | Springfield, MO | $96,257/yr | NERC cert required (BT/TO) | Hidden Valley (MO) (S) | 2026-12-19 |
 | ~3.8 h | [Utility Distribution Operations Manager](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Hobbs-NM-88240/Utility-Distribution-Operations-Manager_JR117878-1) | Xcel Energy | Hobbs, NM, 88240 / Seminole Service Center | $112,200–$159,400/yr |  | Ski Apache (NM) (M) | 2026-12-19 |
-| ~12.5 h | [Power System Engineer - Grid Operations Modeling](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Taylor-TX/Power-System-Engineer---Grid-Operations-Modeling_R2580) | ERCOT | Taylor, TX | $110,000–$151,000/yr |  | Ski Apache (NM) (M) | 2026-12-19 |
 | ~3.1 h | [Expert Power Systems/NERC Regulatory Compliance Specialist - Location Flexible](https://careers.pge.com/job/Oakland-Expert-Power-SystemsNERC-Regulatory-Compliance-Specialist-Location-Flexible-CA-94612/1396213900/) | PG&E | Oakland, CA, US, 94612 |  |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ~3.2 h | [Associate System Operator (DESC)/System Operator (DESC)](https://careers.dominionenergy.com/job/CAYCE-Associate-System-Operator-%28DESC%29System-Operator-%28DESC%29-SC-29033/1459696400/) | Dominion Energy | CAYCE, SC, US, 29033 | $73,200–$95,000/yr | Get NERC cert (RC) within 6 mo | Sapphire Valley (NC) (S) | 2026-12-19 |
 | ~14.5 h | [SYSTEM OPERATIONS MANAGER](https://www.governmentjobs.com/jobs/153957-1/system-operations-manager) | City of Lake Worth Beach | Lake Worth, FL, FL, US | $83,025–$110,700/yr | NERC cert required | Sapphire Valley (NC) (S) | 2026-12-19 |
@@ -93,3 +93,4 @@ Last run: 2026-12-26T01:14:00 UTC. 83 open jobs, 61 within 3 h of a ski area. Sk
 | Source | Status | Detail |
 |---|---|---|
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
+| Southern Company | error | Oracle emje.fa.us6.oraclecloud.com/SouthernCompanyJobs: HTTPSConnectionPool(host='emje.fa.us6.oraclecloud.com', port=443): Max retries exceeded with url: /hcmRe |
