@@ -101,6 +101,14 @@
    "type": "successfactors"
   }
  },
+ "Duke Energy": {
+  "at": "2026-12-26T13:10:30",
+  "cfg": {
+   "host": "dukeenergy.wd1.myworkdayjobs.com",
+   "site": "search",
+   "type": "workday"
+  }
+ },
  "El Paso Electric": {
   "at": "2026-12-25T20:54:15",
   "cfg": null
@@ -156,6 +164,14 @@
    "lang": "en",
    "site": "ITCHOLDINGS",
    "type": "oracle"
+  }
+ },
+ "Idaho Power": {
+  "at": "2026-12-26T13:03:17",
+  "cfg": {
+   "host": "idahopowercompany.wd1.myworkdayjobs.com",
+   "site": "External",
+   "type": "workday"
   }
  },
  "LCRA": {
@@ -271,13 +287,6 @@
    "type": "successfactors"
   }
  },
- "Southern California Edison": {
-  "at": "2026-12-24T09:04:19",
-  "cfg": {
-   "base": "https://career8.successfactors.com",
-   "type": "successfactors"
-  }
- },
  "Southern Company": {
   "at": "2026-12-26T09:03:47",
   "cfg": {
@@ -328,6 +337,14 @@
   "cfg": {
    "base": "https://careers.wecenergygroup.com",
    "type": "successfactors"
+  }
+ },
+ "Xcel Energy": {
+  "at": "2026-12-26T13:03:37",
+  "cfg": {
+   "host": "xcelenergy.wd1.myworkdayjobs.com",
+   "site": "External",
+   "type": "workday"
   }
  }
 }
