@@ -1,9 +1,11 @@
 # Control-room job watch
 
-Last run: 2026-12-28T13:15:48 UTC. 83 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-28T17:00:54 UTC. 84 open jobs, 64 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
+| ⛷️ ~0.6 h | [System Operator Trainer](https://job-boards.greenhouse.io/nyiso/jobs/5233747007) | NYISO | Rensselaer, New York, United States | $80,800–$135,000/yr | Get NERC cert within 6 mo | Jiminy Peak (MA) (M) | 2026-12-28 |
+| ⛷️ ~1.1 h | [NERC Compliance Specialist (Spec - Prin) (TFS, Planning, and Engineering)](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/NERC-Compliance-Specialist--Spec---Prin---TFS--Planning--and-Engineering-_R21526) | AEP | New Albany, OH | $87,633–$177,503/yr |  | Snow Trails (OH) (S) | 2026-12-28 |
 | ⛷️ ~2.3 h | [Power Dispatcher PDO 1, 2, Senior](https://careers.srpnet.com/job/Scottsdale-Power-Dispatcher-PDO-1%2C-2%2C-Senior-AZ-85250/1461156000/) | Salt River Project (SRP) | Scottsdale, AZ |  | Get NERC cert within 6 mo | Mt. Lemmon (AZ) (S) | 2026-12-28 |
 | ⛷️ ~0.4 h | [Balancing Authority Operator or Senior Balancing Authority Operator](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Golden-CO-80401/Balancing-Authority-Operator-or-Senior-Balancing-Authority-Operator_JR116118) | Xcel Energy | Golden, CO, 80401 | $41.05–$61.09/hr (~$85k–127k/yr) | NERC cert required | Echo Mountain (CO) (S) | 2026-12-24 |
 | ⛷️ ~1.3 h | [NERC Compliance Lead](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Ft-Wayne-IN/NERC-Compliance-Lead_R21417) | AEP | Ft. Wayne, IN / Indianapolis, IN / Rockport, IN | $116,255–$177,503/yr | NERC cert preferred | Paoli Peaks (IN) (S) | 2026-12-23 |
@@ -63,7 +65,6 @@ Last run: 2026-12-28T13:15:48 UTC. 83 open jobs, 63 within 3 h of a ski area. Sk
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | NV Energy | Reno, NV, United States |  |  | Mt. Rose (NV) | 2026-12-19 |
 | ⛷️ ~0.7 h | [Assoc/Distribution Operator](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104) | BHE Montana / BHE Renewables | Urbandale, IA, United States |  |  | Seven Oaks (IA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Manager, System Operator Training](https://job-boards.greenhouse.io/nyiso/jobs/5236770007) | NYISO | Rensselaer, New York, United States | $117,900–$204,400/yr | NERC cert required | Jiminy Peak (MA) (M) | 2026-12-19 |
-| ⛷️ ~2.4 h | [Engineer II - Distribution Operations Engineering](https://careers.aps.com/job/PHOENIX-Engineer-II-Distribution-Operations-Engineering-AZ-85021-1808/1452069300/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 |  |  | Mt. Lemmon (AZ) (S) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | $68,037–$76,461/yr |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
