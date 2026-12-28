@@ -1,10 +1,10 @@
 {
  "Alliant Energy": {
-  "at": "2026-12-25T21:04:52",
+  "at": "2026-12-28T21:08:56",
   "cfg": null
  },
  "Ameren": {
-  "at": "2026-12-25T21:05:26",
+  "at": "2026-12-28T21:09:32",
   "cfg": null
  },
  "American Transmission Co (ATC)": {
@@ -16,7 +16,7 @@
   }
  },
  "Avangrid (CMP / NYSEG / RG&E / UI)": {
-  "at": "2026-12-25T20:59:16",
+  "at": "2026-12-28T21:03:18",
   "cfg": null
  },
  "Avista": {
@@ -45,7 +45,7 @@
   }
  },
  "Black Hills Energy": {
-  "at": "2026-12-25T20:53:03",
+  "at": "2026-12-28T20:56:47",
   "cfg": null
  },
  "CenterPoint Energy": {
@@ -56,11 +56,11 @@
   }
  },
  "Central Hudson": {
-  "at": "2026-12-25T20:59:38",
+  "at": "2026-12-28T21:03:39",
   "cfg": null
  },
  "Chelan County PUD": {
-  "at": "2026-12-25T20:54:35",
+  "at": "2026-12-28T20:58:20",
   "cfg": null
  },
  "Colorado Springs Utilities": {
@@ -91,7 +91,7 @@
   }
  },
  "Deseret Power": {
-  "at": "2026-12-25T20:55:26",
+  "at": "2026-12-28T20:59:17",
   "cfg": null
  },
  "Dominion Energy": {
@@ -110,7 +110,7 @@
   }
  },
  "El Paso Electric": {
-  "at": "2026-12-25T20:54:15",
+  "at": "2026-12-28T20:58:00",
   "cfg": null
  },
  "Entergy": {
@@ -121,15 +121,15 @@
   }
  },
  "Evergy": {
-  "at": "2026-12-25T21:05:40",
+  "at": "2026-12-28T21:09:46",
   "cfg": null
  },
  "Exelon (PECO / BGE / ComEd / Pepco)": {
-  "at": "2026-12-25T21:03:14",
+  "at": "2026-12-28T21:07:17",
   "cfg": null
  },
  "FirstEnergy": {
-  "at": "2026-12-25T21:00:44",
+  "at": "2026-12-28T21:04:46",
   "cfg": null
  },
  "Georgia System Operations Corp (GSOC)": {
@@ -150,7 +150,7 @@
   }
  },
  "Great River Energy": {
-  "at": "2026-12-25T21:04:41",
+  "at": "2026-12-28T21:08:45",
   "cfg": null
  },
  "Green Mountain Power": {
@@ -251,7 +251,7 @@
   }
  },
  "PNM / TXNM Energy": {
-  "at": "2026-12-25T20:54:08",
+  "at": "2026-12-28T20:57:52",
   "cfg": null
  },
  "PPL Electric": {
@@ -262,7 +262,7 @@
   }
  },
  "Platte River Power Authority": {
-  "at": "2026-12-25T20:53:18",
+  "at": "2026-12-28T20:57:02",
   "cfg": null
  },
  "Portland General Electric": {
@@ -287,6 +287,13 @@
    "type": "successfactors"
   }
  },
+ "Southern California Edison": {
+  "at": "2026-12-28T20:58:57",
+  "cfg": {
+   "base": "https://career8.successfactors.com",
+   "type": "successfactors"
+  }
+ },
  "Southern Company": {
   "at": "2026-12-26T09:03:47",
   "cfg": {
@@ -306,7 +313,7 @@
   }
  },
  "TVA": {
-  "at": "2026-12-25T21:06:22",
+  "at": "2026-12-28T21:10:15",
   "cfg": null
  },
  "Tacoma Public Utilities": {
@@ -317,19 +324,19 @@
   }
  },
  "Tucson Electric Power": {
-  "at": "2026-12-25T20:53:59",
+  "at": "2026-12-28T20:57:44",
   "cfg": null
  },
  "United Power (CO co-op)": {
-  "at": "2026-12-25T20:53:32",
+  "at": "2026-12-28T20:57:16",
   "cfg": null
  },
  "Unitil": {
-  "at": "2026-12-25T21:00:11",
+  "at": "2026-12-28T21:04:13",
   "cfg": null
  },
  "Versant Power (Maine)": {
-  "at": "2026-12-25T20:59:29",
+  "at": "2026-12-28T21:03:31",
   "cfg": null
  },
  "WEC Energy Group": {
