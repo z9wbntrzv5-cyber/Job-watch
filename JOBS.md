@@ -1,9 +1,10 @@
 # Control-room job watch
 
-Last run: 2026-12-28T05:20:01 UTC. 82 open jobs, 62 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-28T09:15:09 UTC. 83 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
+| ⛷️ ~2.3 h | [Power Dispatcher PDO 1, 2, Senior](https://careers.srpnet.com/job/Scottsdale-Power-Dispatcher-PDO-1%2C-2%2C-Senior-AZ-85250/1461156000/) | Salt River Project (SRP) | Scottsdale, AZ |  | Get NERC cert within 6 mo | Mt. Lemmon (AZ) (S) | 2026-12-28 |
 | ⛷️ ~0.4 h | [Balancing Authority Operator or Senior Balancing Authority Operator](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Golden-CO-80401/Balancing-Authority-Operator-or-Senior-Balancing-Authority-Operator_JR116118) | Xcel Energy | Golden, CO, 80401 | $41.05–$61.09/hr (~$85k–127k/yr) | NERC cert required | Echo Mountain (CO) (S) | 2026-12-24 |
 | ⛷️ ~1.3 h | [NERC Compliance Lead](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Ft-Wayne-IN/NERC-Compliance-Lead_R21417) | AEP | Ft. Wayne, IN / Indianapolis, IN / Rockport, IN | $116,255–$177,503/yr | NERC cert preferred | Paoli Peaks (IN) (S) | 2026-12-23 |
 | ⛷️ ~1.9 h | [Distribution Dispatcher](https://careers.wecenergygroup.com/Wisconsin_Public_Service/job/Green-Bay-Distribution-Dispatcher-WI-54307-9001/1461054900/) | WEC Energy Group | Green Bay, WI | $36.00/hr (~$75k/yr) |  | Little Switzerland (WI) (S) | 2026-12-23 |
