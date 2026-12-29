@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-28T20:53:17 UTC. 81 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-29T02:00:35 UTC. 81 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -70,7 +70,6 @@ Last run: 2026-12-28T20:53:17 UTC. 81 open jobs, 61 within 3 h of a ski area. Sk
 | ? | [Equipment Reliability Coordinator (Nuc)](https://jobs.entergy.com/job/St_-Francisville-Equipment-Reliability-Coordinator-%28Nuc%29-Loui/1439061900/) | Entergy | St. Francisville, Louisiana, United States |  |  |  | 2026-12-23 |
 | ? | [Transmission System Operator](https://gasoc.applicantpro.com/jobs/4161118) | Georgia System Operations Corp (GSOC) |  |  |  |  | 2026-12-22 |
 | ~6.5 h | [Sr. Engineer - Balancing Authority](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=64c2c05a-44fa-4f2b-9de6-81363405e27e) | Southwest Power Pool | Little Rock, AR |  |  | Hidden Valley (MO) (S) | 2026-12-21 |
-| ~11.1 h | [Supervisor Distribution System - EAST Distribution Operations Center (DOC)](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=c40357f1-7787-4076-93ef-0f1a2e587078) | Oncor | Irving, TX |  |  | Snow Creek (MO) (S) | 2026-12-21 |
 | ~12.3 h | [ERCOT System Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/ERCOT-System-Operations-Training-Instructor_R2530-1) | ERCOT | Austin, TX | $96,000–$132,000/yr | Get NERC cert (RC) within 12 mo | Ski Apache (NM) (M) | 2026-12-19 |
 | ~12.3 h | [Senior Grid Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Senior-Grid-Operations-Training-Instructor_R2564-1) | ERCOT | Austin, TX | $121,000–$166,000/yr | Get NERC cert (RC) within 12 mo | Ski Apache (NM) (M) | 2026-12-19 |
 | ? | [Real-Time Operations Engineer Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-El-Disp-Cont-Ctr/Real-Time-Operations-Engineer-Job-Family_R00944267) | NiSource (NIPSCO) | Hammond IN-El Disp Cont Ctr | $69,900–$105,000/yr | Get NERC cert (RC) after hire |  | 2026-12-19 |
@@ -83,6 +82,7 @@ Last run: 2026-12-28T20:53:17 UTC. 81 open jobs, 61 within 3 h of a ski area. Sk
 | ~5.6 h | [Research Engineer – Grid Operations](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/23177) | Southern Company | Birmingham, AL, United States |  |  | Ober Mountain (TN) (S) | 2026-12-19 |
 | ? | [System Operator/Dispatcher](https://www.governmentjobs.com/jobs/5581438-0/system-operator-dispatcher) | Wallingford, Town of (CT) | Wallingford, US | $45.58–$53.32/hr (~$95k–111k/yr) |  |  | 2026-12-19 |
 | ~3.2 h | [Associate Distribution Operator / Distribution Operator (DESC)](https://careers.dominionenergy.com/job/CAYCE-Associate-Distribution-Operator-Distribution-Operator-%28DESC%29-SC-29033/1454855700/) | Dominion Energy | CAYCE, SC, US, 29033 | $58,700–$76,200/yr | Trainee role | Sapphire Valley (NC) (S) | 2026-12-19 |
+| ~13.2 h | [Distribution Operator I-Sr](https://jobs.entergy.com/job/Baton-Rouge-Distribution-Operator-I-Sr-Loui/1446632300/) | Entergy | Baton Rouge, Louisiana, United States |  |  | Hidden Valley (MO) (S) | 2026-12-19 |
 | ? | [Security Control Center Operator](https://jobs-ats.nationalgrid.com/job/Northboro-Security-Control-Center-Operator-MA-01532/1459346700/) | National Grid (US) | This position is located in Northboro, MA | $70,000–$82,000/yr |  |  | 2026-12-19 |
 | ~5.5 h | [Associate Distribution Operator/Distribution Operator (DESC)](https://careers.dominionenergy.com/job/NORTH-CHARLESTON-Associate-Distribution-OperatorDistribution-Operator-%28DESC%29-SC-29406/1454857400/) | Dominion Energy | NORTH CHARLESTON, SC, US, 29406 | $58,700–$76,200/yr | Trainee role | Sapphire Valley (NC) (S) | 2026-12-19 |
 
