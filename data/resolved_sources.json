@@ -132,14 +132,6 @@
   "at": "2026-12-28T21:04:46",
   "cfg": null
  },
- "Georgia System Operations Corp (GSOC)": {
-  "at": "2026-12-27T08:55:41",
-  "cfg": {
-   "link_pattern": "applicantpro\\.com/jobs/\\d+",
-   "type": "generic",
-   "url": "https://gasoc.applicantpro.com/jobs/"
-  }
- },
  "Grant County PUD": {
   "at": "2026-12-21T20:57:16",
   "cfg": {
@@ -207,14 +199,6 @@
   "cfg": {
    "base": "https://careers.nypa.gov",
    "type": "successfactors"
-  }
- },
- "NorthWestern Energy": {
-  "at": "2026-12-27T08:57:34",
-  "cfg": {
-   "link_pattern": "applicantpro\\.com/jobs/\\d+",
-   "type": "generic",
-   "url": "https://northwesternenergy.applicantpro.com/jobs/"
   }
  },
  "Oncor": {

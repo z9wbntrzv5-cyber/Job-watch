@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-29T05:58:35 UTC. 81 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-29T09:07:20 UTC. 81 open jobs, 62 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -62,6 +62,7 @@ Last run: 2026-12-29T05:58:35 UTC. 81 open jobs, 61 within 3 h of a ski area. Sk
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | NV Energy | Reno, NV, United States |  |  | Mt. Rose (NV) | 2026-12-19 |
 | ⛷️ ~0.7 h | [Assoc/Distribution Operator](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104) | BHE Montana / BHE Renewables | Urbandale, IA, United States |  |  | Seven Oaks (IA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Manager, System Operator Training](https://job-boards.greenhouse.io/nyiso/jobs/5236770007) | NYISO | Rensselaer, New York, United States | $117,900–$204,400/yr | NERC cert required | Jiminy Peak (MA) (M) | 2026-12-19 |
+| ⛷️ ~2.4 h | [Engineer II - Distribution Operations Engineering](https://careers.aps.com/job/PHOENIX-Engineer-II-Distribution-Operations-Engineering-AZ-85021-1808/1452069300/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 |  |  | Mt. Lemmon (AZ) (S) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | $68,037–$76,461/yr |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
@@ -82,7 +83,6 @@ Last run: 2026-12-29T05:58:35 UTC. 81 open jobs, 61 within 3 h of a ski area. Sk
 | ~5.6 h | [Research Engineer – Grid Operations](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/SouthernCompanyJobs/job/23177) | Southern Company | Birmingham, AL, United States |  |  | Ober Mountain (TN) (S) | 2026-12-19 |
 | ? | [System Operator/Dispatcher](https://www.governmentjobs.com/jobs/5581438-0/system-operator-dispatcher) | Wallingford, Town of (CT) | Wallingford, US | $45.58–$53.32/hr (~$95k–111k/yr) |  |  | 2026-12-19 |
 | ~3.2 h | [Associate Distribution Operator / Distribution Operator (DESC)](https://careers.dominionenergy.com/job/CAYCE-Associate-Distribution-Operator-Distribution-Operator-%28DESC%29-SC-29033/1454855700/) | Dominion Energy | CAYCE, SC, US, 29033 | $58,700–$76,200/yr | Trainee role | Sapphire Valley (NC) (S) | 2026-12-19 |
-| ~13.2 h | [Distribution Operator I-Sr](https://jobs.entergy.com/job/Baton-Rouge-Distribution-Operator-I-Sr-Loui/1446632300/) | Entergy | Baton Rouge, Louisiana, United States |  |  | Hidden Valley (MO) (S) | 2026-12-19 |
 | ? | [Security Control Center Operator](https://jobs-ats.nationalgrid.com/job/Northboro-Security-Control-Center-Operator-MA-01532/1459346700/) | National Grid (US) | This position is located in Northboro, MA | $70,000–$82,000/yr |  |  | 2026-12-19 |
 | ~5.5 h | [Associate Distribution Operator/Distribution Operator (DESC)](https://careers.dominionenergy.com/job/NORTH-CHARLESTON-Associate-Distribution-OperatorDistribution-Operator-%28DESC%29-SC-29406/1454857400/) | Dominion Energy | NORTH CHARLESTON, SC, US, 29406 | $58,700–$76,200/yr | Trainee role | Sapphire Valley (NC) (S) | 2026-12-19 |
 
@@ -92,5 +92,9 @@ Last run: 2026-12-29T05:58:35 UTC. 81 open jobs, 61 within 3 h of a ski area. Sk
 |---|---|---|
 | Georgia System Operations Corp (GSOC) | error | generic https://gasoc.applicantpro.com/jobs/: HTTPSConnectionPool(host='gasoc.applicantpro.com', port=443): Max retries exceeded with url: /jobs/ (Caused by Res |
 | NorthWestern Energy | error | generic https://northwesternenergy.applicantpro.com/jobs/: HTTPSConnectionPool(host='northwesternenergy.applicantpro.com', port=443): Max retries exceeded with  |
+| Seattle City Light | error | governmentjobs seattle: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&keywords |
+| Tacoma Public Utilities | error | governmentjobs tacoma: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&keywords=o |
+| City of Redding (REU) | error | governmentjobs reddingca: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=reddingca&keyw |
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
 | Green Mountain Power | error | generic https://greenmountainpower.applicantpro.com/jobs/: HTTPSConnectionPool(host='greenmountainpower.applicantpro.com', port=443): Max retries exceeded with  |
+| GovernmentJobs.com (city & public utilities) | error | governmentjobs search: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=electric+system+operator&page= |
