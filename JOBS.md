@@ -1,9 +1,10 @@
 # Control-room job watch
 
-Last run: 2026-12-30T01:13:22 UTC. 85 open jobs, 62 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-30T05:07:10 UTC. 86 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
+| ⛷️ ~0.7 h | [Distribution Operator ECC](https://getintoenergy.jobs/85084758BBD64CA3A7BF499A783A41E525) | Ny State Electric & Gas Corp | Vestal, NY | $51.20–$57.54/hr (~$106k–120k/yr) |  | Greek Peak (NY) (M) | 2026-12-30 |
 | ⛷️ ~1.1 h | [NERC Compliance Specialist (Spec - Prin) (TFS, Planning, and Engineering)](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/NERC-Compliance-Specialist--Spec---Prin---TFS--Planning--and-Engineering-_R21526) | AEP | New Albany, OH | $87,633–$177,503/yr |  | Snow Trails (OH) (S) | 2026-12-28 |
 | ⛷️ ~0.6 h | [System Operator Trainer](https://job-boards.greenhouse.io/nyiso/jobs/5233747007) | NYISO | Rensselaer, New York, United States | $80,800–$135,000/yr | Get NERC cert within 6 mo | Jiminy Peak (MA) (M) | 2026-12-28 |
 | ⛷️ ~2.3 h | [Power Dispatcher PDO 1, 2, Senior](https://careers.srpnet.com/job/Scottsdale-Power-Dispatcher-PDO-1%2C-2%2C-Senior-AZ-85250/1461156000/) | Salt River Project (SRP) | Scottsdale, AZ |  | Get NERC cert within 6 mo | Mt. Lemmon (AZ) (S) | 2026-12-28 |
@@ -66,8 +67,8 @@ Last run: 2026-12-30T01:13:22 UTC. 85 open jobs, 62 within 3 h of a ski area. Sk
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | $68,037–$76,461/yr |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
-| ? | [System Operations Training Coordinator](https://gasoc.applicantpro.com/jobs/4321208) | Georgia System Operations Corp (GSOC) |  |  |  |  | 2026-12-30 |
 | ? | [Grid Mod Distribution Dispatching Coord](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Ft-Wayne-IN/Grid-Mod-Distribution-Dispatching-Coord_R21725) | AEP | Ft. Wayne, IN | $98,993–$128,688/yr |  |  | 2026-12-30 |
+| ? | [System Operations Training Coordinator](https://gasoc.applicantpro.com/jobs/4321208) | Georgia System Operations Corp (GSOC) |  |  |  |  | 2026-12-30 |
 | ~3.8 h | [Control Room Operator B Apprentice - Maddox Station - Hobbs, NM](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Hobbs-NM-88241/Control-Room-Operator-A-or-B---Maddox-Station---Hobbs--NM_JR117156-1) | Xcel Energy | Hobbs, NM, 88241 | $31.33/hr (~$65k/yr) | Trainee role | Ski Apache (NM) (M) | 2026-12-29 |
 | ~3.6 h | [Associate System Operator](https://dukeenergy.wd1.myworkdayjobs.com/en-US/search/job/Garner-NC/Associate-System-Operator_R42800) | Duke Energy | Garner, NC |  | Get NERC cert after hire | Wintergreen (VA) (M) | 2026-12-28 |
 | ? | [NERC Training Engineer/Specialist - Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-CISC/NERC-Training-Engineer-Specialist---Job-Family_R00943028-1) | NiSource (NIPSCO) | Hammond IN-CISC / Merrillville IN-SLC | $82,200–$123,200/yr |  |  | 2026-12-23 |
@@ -94,4 +95,7 @@ Last run: 2026-12-30T01:13:22 UTC. 85 open jobs, 62 within 3 h of a ski area. Sk
 
 | Source | Status | Detail |
 |---|---|---|
+| Georgia System Operations Corp (GSOC) | error | generic https://gasoc.applicantpro.com/jobs/: HTTPSConnectionPool(host='gasoc.applicantpro.com', port=443): Max retries exceeded with url: /jobs/ (Caused by Res |
+| NorthWestern Energy | error | generic https://northwesternenergy.applicantpro.com/jobs/: HTTPSConnectionPool(host='northwesternenergy.applicantpro.com', port=443): Max retries exceeded with  |
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
+| Green Mountain Power | error | generic https://greenmountainpower.applicantpro.com/jobs/: HTTPSConnectionPool(host='greenmountainpower.applicantpro.com', port=443): Max retries exceeded with  |
