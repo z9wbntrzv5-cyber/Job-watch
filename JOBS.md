@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-30T16:57:05 UTC. 90 open jobs, 65 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-30T20:53:43 UTC. 89 open jobs, 64 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -65,7 +65,6 @@ Last run: 2026-12-30T16:57:05 UTC. 90 open jobs, 65 within 3 h of a ski area. Sk
 | ⛷️ ~0.7 h | [Assoc/Distribution Operator](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104) | BHE Montana / BHE Renewables | Urbandale, IA, United States |  |  | Seven Oaks (IA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Manager, System Operator Training](https://job-boards.greenhouse.io/nyiso/jobs/5236770007) | NYISO | Rensselaer, New York, United States | $117,900–$204,400/yr | NERC cert required | Jiminy Peak (MA) (M) | 2026-12-19 |
 | ⛷️ ~2.0 h | [NERC Reliability Compliance Consultant](https://careers.dominionenergy.com/job/RICHMOND-NERC-Reliability-Compliance-Consultant-VA-23219/1457121000/) | Dominion Energy | RICHMOND, VA, US, 23219 | $116,300–$151,100/yr |  | Wintergreen (VA) (M) | 2026-12-19 |
-| ⛷️ ~2.4 h | [Engineer II - Distribution Operations Engineering](https://careers.aps.com/job/PHOENIX-Engineer-II-Distribution-Operations-Engineering-AZ-85021-1808/1452069300/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 |  |  | Mt. Lemmon (AZ) (S) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | $68,037–$76,461/yr |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
