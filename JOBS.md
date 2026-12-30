@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-29T21:02:26 UTC. 82 open jobs, 62 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-30T01:13:22 UTC. 85 open jobs, 62 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -66,12 +66,15 @@ Last run: 2026-12-29T21:02:26 UTC. 82 open jobs, 62 within 3 h of a ski area. Sk
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | $68,037–$76,461/yr |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
+| ? | [System Operations Training Coordinator](https://gasoc.applicantpro.com/jobs/4321208) | Georgia System Operations Corp (GSOC) |  |  |  |  | 2026-12-30 |
+| ? | [Grid Mod Distribution Dispatching Coord](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Ft-Wayne-IN/Grid-Mod-Distribution-Dispatching-Coord_R21725) | AEP | Ft. Wayne, IN | $98,993–$128,688/yr |  |  | 2026-12-30 |
 | ~3.8 h | [Control Room Operator B Apprentice - Maddox Station - Hobbs, NM](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Hobbs-NM-88241/Control-Room-Operator-A-or-B---Maddox-Station---Hobbs--NM_JR117156-1) | Xcel Energy | Hobbs, NM, 88241 | $31.33/hr (~$65k/yr) | Trainee role | Ski Apache (NM) (M) | 2026-12-29 |
 | ~3.6 h | [Associate System Operator](https://dukeenergy.wd1.myworkdayjobs.com/en-US/search/job/Garner-NC/Associate-System-Operator_R42800) | Duke Energy | Garner, NC |  | Get NERC cert after hire | Wintergreen (VA) (M) | 2026-12-28 |
 | ? | [NERC Training Engineer/Specialist - Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-CISC/NERC-Training-Engineer-Specialist---Job-Family_R00943028-1) | NiSource (NIPSCO) | Hammond IN-CISC / Merrillville IN-SLC | $82,200–$123,200/yr |  |  | 2026-12-23 |
 | ? | [Equipment Reliability Coordinator (Nuc)](https://jobs.entergy.com/job/St_-Francisville-Equipment-Reliability-Coordinator-%28Nuc%29-Loui/1439061900/) | Entergy | St. Francisville, Louisiana, United States |  |  |  | 2026-12-23 |
 | ? | [Transmission System Operator](https://gasoc.applicantpro.com/jobs/4161118) | Georgia System Operations Corp (GSOC) |  |  |  |  | 2026-12-22 |
 | ~6.5 h | [Sr. Engineer - Balancing Authority](https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=64c2c05a-44fa-4f2b-9de6-81363405e27e) | Southwest Power Pool | Little Rock, AR |  |  | Hidden Valley (MO) (S) | 2026-12-21 |
+| ~11.1 h | [Supervisor Distribution System - EAST Distribution Operations Center (DOC)](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=c40357f1-7787-4076-93ef-0f1a2e587078) | Oncor | Irving, TX |  |  | Snow Creek (MO) (S) | 2026-12-21 |
 | ~12.3 h | [ERCOT System Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/ERCOT-System-Operations-Training-Instructor_R2530-1) | ERCOT | Austin, TX | $96,000–$132,000/yr | Get NERC cert (RC) within 12 mo | Ski Apache (NM) (M) | 2026-12-19 |
 | ~12.3 h | [Senior Grid Operations Training Instructor](https://ercot.wd1.myworkdayjobs.com/en-US/ercot_careers/job/Austin-TX/Senior-Grid-Operations-Training-Instructor_R2564-1) | ERCOT | Austin, TX | $121,000–$166,000/yr | Get NERC cert (RC) within 12 mo | Ski Apache (NM) (M) | 2026-12-19 |
 | ? | [Real-Time Operations Engineer Job Family](https://nisource.wd1.myworkdayjobs.com/en-US/NiSource/job/Hammond-IN-El-Disp-Cont-Ctr/Real-Time-Operations-Engineer-Job-Family_R00944267) | NiSource (NIPSCO) | Hammond IN-El Disp Cont Ctr | $69,900–$105,000/yr | Get NERC cert (RC) after hire |  | 2026-12-19 |

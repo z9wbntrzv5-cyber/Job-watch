@@ -1,7 +1,7 @@
 [
  {
   "fetched": 57,
-  "last_ok": "2026-12-29T21:02:46",
+  "last_ok": "2026-12-30T01:13:41",
   "matched": 3,
   "name": "ERCOT",
   "status": "ok",
@@ -9,7 +9,7 @@
  },
  {
   "fetched": 8,
-  "last_ok": "2026-12-29T21:02:46",
+  "last_ok": "2026-12-30T01:13:42",
   "matched": 0,
   "name": "California ISO (incl. RC West)",
   "status": "ok",
@@ -17,7 +17,7 @@
  },
  {
   "fetched": 18,
-  "last_ok": "2026-12-29T21:02:47",
+  "last_ok": "2026-12-30T01:13:43",
   "matched": 2,
   "name": "NYISO",
   "status": "ok",
@@ -25,7 +25,7 @@
  },
  {
   "fetched": 41,
-  "last_ok": "2026-12-29T21:02:48",
+  "last_ok": "2026-12-30T01:13:44",
   "matched": 7,
   "name": "MISO",
   "status": "ok",
@@ -33,7 +33,7 @@
  },
  {
   "fetched": 26,
-  "last_ok": "2026-12-29T21:02:49",
+  "last_ok": "2026-12-30T01:13:45",
   "matched": 0,
   "name": "ISO New England",
   "status": "ok",
@@ -41,7 +41,7 @@
  },
  {
   "fetched": 22,
-  "last_ok": "2026-12-29T21:03:08",
+  "last_ok": "2026-12-30T01:14:50",
   "matched": 1,
   "name": "PJM Interconnection",
   "resolved": "auto-detected: host=pjm.wd5.myworkdayjobs.com, site=pjmcareers, type=workday",
@@ -50,7 +50,7 @@
  },
  {
   "fetched": 24,
-  "last_ok": "2026-12-29T21:03:09",
+  "last_ok": "2026-12-30T01:14:50",
   "matched": 1,
   "name": "Southwest Power Pool",
   "resolved": "auto-detected: board=bc99b5f0-ed6b-436e-b545-2196af0704de, host=recruiting2.ultipro.com, tenant=SOU1052SPPI, type=ultipro",
@@ -59,7 +59,7 @@
  },
  {
   "fetched": 6,
-  "last_ok": "2026-12-29T21:03:13",
+  "last_ok": "2026-12-30T01:14:55",
   "matched": 0,
   "name": "VELCO (Vermont transmission)",
   "status": "ok",
@@ -67,7 +67,7 @@
  },
  {
   "fetched": 24,
-  "last_ok": "2026-12-29T21:03:17",
+  "last_ok": "2026-12-30T01:14:58",
   "matched": 1,
   "name": "Tri-State Generation & Transmission",
   "status": "ok",
@@ -75,7 +75,7 @@
  },
  {
   "fetched": 13,
-  "last_ok": "2026-12-29T21:03:38",
+  "last_ok": "2026-12-30T01:15:19",
   "matched": 0,
   "name": "American Transmission Co (ATC)",
   "resolved": "auto-detected: host=atcllc.wd5.myworkdayjobs.com, site=atcllc, type=workday",
@@ -84,7 +84,7 @@
  },
  {
   "fetched": 12,
-  "last_ok": "2026-12-29T21:03:42",
+  "last_ok": "2026-12-30T01:15:22",
   "matched": 1,
   "name": "ITC Holdings",
   "resolved": "auto-detected: host=edqo.fa.us2.oraclecloud.com, lang=en, site=ITCHOLDINGS, type=oracle",
@@ -92,17 +92,17 @@
   "type": "auto -> oracle"
  },
  {
-  "fetched": 10,
-  "last_ok": "2026-12-29T21:03:47",
-  "matched": 1,
+  "fetched": 11,
+  "last_ok": "2026-12-30T01:15:28",
+  "matched": 2,
   "name": "Georgia System Operations Corp (GSOC)",
   "resolved": "auto-detected: link_pattern=applicantpro\\.com/jobs/\\d+, type=generic, url=https://gasoc.applicantpro.com/jobs/",
   "status": "ok",
   "type": "auto -> generic"
  },
  {
-  "fetched": 68,
-  "last_ok": "2026-12-29T21:03:53",
+  "fetched": 70,
+  "last_ok": "2026-12-30T01:15:33",
   "matched": 2,
   "name": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
   "status": "ok",
@@ -110,7 +110,7 @@
  },
  {
   "fetched": 1,
-  "last_ok": "2026-12-29T21:04:12",
+  "last_ok": "2026-12-30T01:15:51",
   "matched": 0,
   "name": "Idaho Power",
   "resolved": "auto-detected: host=idahopowercompany.wd1.myworkdayjobs.com, site=External, type=workday",
@@ -118,8 +118,8 @@
   "type": "auto -> workday"
  },
  {
-  "fetched": 135,
-  "last_ok": "2026-12-29T21:04:47",
+  "fetched": 138,
+  "last_ok": "2026-12-30T01:16:26",
   "matched": 5,
   "name": "Xcel Energy",
   "resolved": "auto-detected: host=xcelenergy.wd1.myworkdayjobs.com, site=External, type=workday",
@@ -128,7 +128,7 @@
  },
  {
   "fetched": 33,
-  "last_ok": "2026-12-29T21:04:53",
+  "last_ok": "2026-12-30T01:16:31",
   "matched": 0,
   "name": "Puget Sound Energy",
   "status": "ok",
@@ -136,7 +136,7 @@
  },
  {
   "fetched": 14,
-  "last_ok": "2026-12-29T21:04:54",
+  "last_ok": "2026-12-30T01:16:32",
   "matched": 0,
   "name": "Avista",
   "resolved": "auto-detected: board=362abf68-95c3-4b17-a39d-76a6efe5ff18, host=recruiting2.ultipro.com, tenant=AVI1000AMAST, type=ultipro",
@@ -145,7 +145,7 @@
  },
  {
   "fetched": 22,
-  "last_ok": "2026-12-29T21:05:17",
+  "last_ok": "2026-12-30T01:16:51",
   "matched": 0,
   "name": "Portland General Electric",
   "resolved": "auto-detected: host=portlandgeneral.wd5.myworkdayjobs.com, site=pgn, type=workday",
@@ -154,7 +154,7 @@
  },
  {
   "fetched": 122,
-  "last_ok": "2026-12-29T21:05:22",
+  "last_ok": "2026-12-30T01:16:55",
   "matched": 2,
   "name": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
   "status": "ok",
@@ -162,7 +162,7 @@
  },
  {
   "fetched": 19,
-  "last_ok": "2026-12-29T21:05:28",
+  "last_ok": "2026-12-30T01:17:00",
   "matched": 0,
   "name": "NorthWestern Energy",
   "resolved": "auto-detected: link_pattern=applicantpro\\.com/jobs/\\d+, type=generic, url=https://northwesternenergy.applicantpro.com/jobs/",
@@ -180,7 +180,7 @@
  },
  {
   "fetched": 9,
-  "last_ok": "2026-12-29T21:05:28",
+  "last_ok": "2026-12-30T01:17:01",
   "matched": 0,
   "name": "Colorado Springs Utilities",
   "status": "ok",
@@ -206,7 +206,7 @@
  },
  {
   "fetched": 36,
-  "last_ok": "2026-12-29T21:05:37",
+  "last_ok": "2026-12-30T01:17:10",
   "matched": 2,
   "name": "Arizona Public Service (APS)",
   "status": "ok",
@@ -214,7 +214,7 @@
  },
  {
   "fetched": 14,
-  "last_ok": "2026-12-29T21:05:43",
+  "last_ok": "2026-12-30T01:17:16",
   "matched": 1,
   "name": "Salt River Project (SRP)",
   "status": "ok",
@@ -249,7 +249,7 @@
  },
  {
   "fetched": 11,
-  "last_ok": "2026-12-29T21:05:49",
+  "last_ok": "2026-12-30T01:17:21",
   "matched": 1,
   "name": "Snohomish County PUD",
   "resolved": "auto-detected: base=https://careers.snopud.com, type=successfactors",
@@ -267,7 +267,7 @@
  },
  {
   "fetched": 9,
-  "last_ok": "2026-12-29T21:05:50",
+  "last_ok": "2026-12-30T01:17:22",
   "matched": 0,
   "name": "Grant County PUD",
   "resolved": "auto-detected: board=ab2dad24-7911-4792-a444-fc8e7f128834, host=recruiting2.ultipro.com, tenant=PUB1006PUBL, type=ultipro",
@@ -275,8 +275,8 @@
   "type": "auto -> ultipro"
  },
  {
-  "fetched": 10,
-  "last_ok": "2026-12-29T21:05:54",
+  "fetched": 20,
+  "last_ok": "2026-12-30T01:17:27",
   "matched": 0,
   "name": "Seattle City Light",
   "status": "ok",
@@ -284,7 +284,7 @@
  },
  {
   "fetched": 17,
-  "last_ok": "2026-12-29T21:05:58",
+  "last_ok": "2026-12-30T01:17:30",
   "matched": 0,
   "name": "Tacoma Public Utilities",
   "resolved": "auto-detected: agency=tacoma, type=governmentjobs",
@@ -293,15 +293,15 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2026-12-29T21:06:02",
+  "last_ok": "2026-12-30T01:17:34",
   "matched": 0,
   "name": "City of Redding (REU)",
   "status": "ok",
   "type": "governmentjobs"
  },
  {
-  "fetched": 12,
-  "last_ok": "2026-12-29T21:06:07",
+  "fetched": 14,
+  "last_ok": "2026-12-30T01:17:40",
   "matched": 0,
   "name": "SMUD (Sacramento)",
   "resolved": "auto-detected: base=https://careers.smud.org, type=successfactors",
@@ -309,8 +309,8 @@
   "type": "auto -> successfactors"
  },
  {
-  "fetched": 80,
-  "last_ok": "2026-12-29T21:06:17",
+  "fetched": 83,
+  "last_ok": "2026-12-30T01:17:51",
   "matched": 0,
   "name": "PG&E",
   "resolved": "auto-detected: base=https://careers.pge.com, type=successfactors",
@@ -338,7 +338,7 @@
  },
  {
   "fetched": 24,
-  "last_ok": "2026-12-29T21:06:33",
+  "last_ok": "2026-12-30T01:18:07",
   "matched": 0,
   "name": "Basin Electric",
   "resolved": "auto-detected: base=https://careers.basinelectric.com, type=successfactors",
@@ -347,15 +347,15 @@
  },
  {
   "fetched": 195,
-  "last_ok": "2026-12-29T21:07:24",
+  "last_ok": "2026-12-30T01:18:55",
   "matched": 11,
   "name": "Eversource",
   "status": "ok",
   "type": "workday"
  },
  {
-  "fetched": 167,
-  "last_ok": "2026-12-29T21:07:49",
+  "fetched": 161,
+  "last_ok": "2026-12-30T01:19:24",
   "matched": 1,
   "name": "National Grid (US)",
   "status": "ok",
@@ -363,7 +363,7 @@
  },
  {
   "fetched": 1,
-  "last_ok": "2026-12-29T21:07:54",
+  "last_ok": "2026-12-30T01:19:29",
   "matched": 0,
   "name": "Green Mountain Power",
   "status": "ok",
@@ -398,7 +398,7 @@
  },
  {
   "fetched": 101,
-  "last_ok": "2026-12-29T21:08:03",
+  "last_ok": "2026-12-30T01:19:38",
   "matched": 0,
   "name": "New York Power Authority",
   "resolved": "auto-detected: base=https://careers.nypa.gov, type=successfactors",
@@ -407,7 +407,7 @@
  },
  {
   "fetched": 45,
-  "last_ok": "2026-12-29T21:08:09",
+  "last_ok": "2026-12-30T01:19:43",
   "matched": 0,
   "name": "Con Edison / O&R",
   "resolved": "auto-detected: host=ejcu.fa.us6.oraclecloud.com, lang=en, site=CX_1033, type=oracle",
@@ -425,7 +425,7 @@
  },
  {
   "fetched": 75,
-  "last_ok": "2026-12-29T21:08:22",
+  "last_ok": "2026-12-30T01:19:53",
   "matched": 0,
   "name": "Liberty Utilities",
   "resolved": "auto-detected: base=https://jobs.libertyenergyandwater.com, type=successfactors",
@@ -434,7 +434,7 @@
  },
  {
   "fetched": 5,
-  "last_ok": "2026-12-29T21:08:29",
+  "last_ok": "2026-12-30T01:20:01",
   "matched": 0,
   "name": "PPL Electric",
   "resolved": "auto-detected: base=https://careers.pplweb.com, type=successfactors",
@@ -461,23 +461,23 @@
  },
  {
   "fetched": 22,
-  "last_ok": "2026-12-29T21:08:52",
+  "last_ok": "2026-12-30T01:20:22",
   "matched": 2,
   "name": "AES (AES Indiana / AES Ohio)",
   "status": "ok",
   "type": "workday"
  },
  {
-  "fetched": 168,
-  "last_ok": "2026-12-29T21:09:27",
-  "matched": 6,
+  "fetched": 169,
+  "last_ok": "2026-12-30T01:21:06",
+  "matched": 7,
   "name": "AEP",
   "status": "ok",
   "type": "workday"
  },
  {
   "fetched": 9,
-  "last_ok": "2026-12-29T21:09:33",
+  "last_ok": "2026-12-30T01:21:23",
   "matched": 2,
   "name": "NiSource (NIPSCO)",
   "status": "ok",
@@ -494,7 +494,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2026-12-29T21:09:34",
+  "last_ok": "2026-12-30T01:21:24",
   "matched": 0,
   "name": "Minnesota Power (ALLETE) - non-union jobs",
   "status": "ok",
@@ -502,7 +502,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2026-12-29T21:09:35",
+  "last_ok": "2026-12-30T01:21:24",
   "matched": 0,
   "name": "Minnesota Power (ALLETE) - union jobs",
   "status": "ok",
@@ -510,7 +510,7 @@
  },
  {
   "fetched": 13,
-  "last_ok": "2026-12-29T21:09:36",
+  "last_ok": "2026-12-30T01:21:25",
   "matched": 0,
   "name": "Otter Tail Power",
   "resolved": "auto-detected: board=4ccffa1c-fd6d-4414-9251-11d4fd5e00a3, host=recruiting2.ultipro.com, tenant=OTT1000OTTR, type=ultipro",
@@ -528,7 +528,7 @@
  },
  {
   "fetched": 43,
-  "last_ok": "2026-12-29T21:09:44",
+  "last_ok": "2026-12-30T01:21:36",
   "matched": 1,
   "name": "WEC Energy Group",
   "resolved": "auto-detected: base=https://careers.wecenergygroup.com, type=successfactors",
@@ -537,7 +537,7 @@
  },
  {
   "fetched": 95,
-  "last_ok": "2026-12-29T21:09:56",
+  "last_ok": "2026-12-30T01:21:50",
   "matched": 1,
   "name": "DTE Energy",
   "resolved": "auto-detected: base=https://careers.dteenergy.com, type=successfactors",
@@ -546,7 +546,7 @@
  },
  {
   "fetched": 20,
-  "last_ok": "2026-12-29T21:10:04",
+  "last_ok": "2026-12-30T01:21:55",
   "matched": 0,
   "name": "Consumers Energy",
   "resolved": "auto-detected: base=https://careers.consumersenergy.com, type=successfactors",
@@ -573,7 +573,7 @@
  },
  {
   "fetched": 6,
-  "last_ok": "2026-12-29T21:10:22",
+  "last_ok": "2026-12-30T01:22:15",
   "matched": 0,
   "name": "Associated Electric Cooperative (AECI)",
   "status": "ok",
@@ -581,7 +581,7 @@
  },
  {
   "fetched": 3,
-  "last_ok": "2026-12-29T21:10:39",
+  "last_ok": "2026-12-30T01:22:19",
   "matched": 1,
   "name": "City Utilities of Springfield MO",
   "status": "ok",
@@ -598,7 +598,7 @@
  },
  {
   "fetched": 13,
-  "last_ok": "2026-12-29T21:10:44",
+  "last_ok": "2026-12-30T01:22:36",
   "matched": 1,
   "name": "Duke Energy",
   "resolved": "auto-detected: host=dukeenergy.wd1.myworkdayjobs.com, site=search, type=workday",
@@ -607,7 +607,7 @@
  },
  {
   "fetched": 66,
-  "last_ok": "2026-12-29T21:10:52",
+  "last_ok": "2026-12-30T01:22:46",
   "matched": 5,
   "name": "Dominion Energy",
   "resolved": "auto-detected: base=https://careers.dominionenergy.com, type=successfactors",
@@ -616,7 +616,7 @@
  },
  {
   "fetched": 66,
-  "last_ok": "2026-12-29T21:10:56",
+  "last_ok": "2026-12-30T01:22:50",
   "matched": 1,
   "name": "Southern Company",
   "resolved": "auto-detected: host=emje.fa.us6.oraclecloud.com, lang=en, site=SouthernCompanyJobs, type=oracle",
@@ -624,8 +624,8 @@
   "type": "auto -> oracle"
  },
  {
-  "fetched": 212,
-  "last_ok": "2026-12-29T21:11:11",
+  "fetched": 211,
+  "last_ok": "2026-12-30T01:23:08",
   "matched": 1,
   "name": "Entergy",
   "resolved": "auto-detected: base=https://jobs.entergy.com, type=successfactors",
@@ -633,9 +633,9 @@
   "type": "auto -> successfactors"
  },
  {
-  "fetched": 27,
-  "last_ok": "2026-12-29T21:11:12",
-  "matched": 0,
+  "fetched": 25,
+  "last_ok": "2026-12-30T01:23:08",
+  "matched": 1,
   "name": "Oncor",
   "resolved": "auto-detected: board=de43ded3-2d19-4562-a2bc-bc2c9b595f44, host=recruiting2.ultipro.com, tenant=ONC1003OEDC, type=ultipro",
   "status": "ok",
@@ -643,7 +643,7 @@
  },
  {
   "fetched": 25,
-  "last_ok": "2026-12-29T21:11:18",
+  "last_ok": "2026-12-30T01:23:15",
   "matched": 0,
   "name": "CenterPoint Energy",
   "resolved": "auto-detected: base=https://careers.centerpointenergy.com, type=successfactors",
@@ -670,7 +670,7 @@
  },
  {
   "fetched": 87,
-  "last_ok": "2026-12-29T21:11:28",
+  "last_ok": "2026-12-30T01:23:24",
   "matched": 8,
   "name": "GovernmentJobs.com (city & public utilities)",
   "status": "ok",
@@ -678,7 +678,7 @@
  },
  {
   "fetched": 376,
-  "last_ok": "2026-12-29T21:11:39",
+  "last_ok": "2026-12-30T01:23:35",
   "matched": 2,
   "name": "Get Into Energy (energy-industry job feed; covers Avangrid, Black Hills, GRE, DTE and many more)",
   "status": "ok",
