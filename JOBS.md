@@ -1,15 +1,17 @@
 # Control-room job watch
 
-Last run: 2026-12-30T20:53:43 UTC. 89 open jobs, 64 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-31T01:10:59 UTC. 91 open jobs, 66 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
+| ⛷️ ~1.6 h | [Transmission System Operation Specialist](https://careers.centerpointenergy.com/job/Evansville-Transmission-System-Operation-Specialist-IN-47711/1461980100/) | CenterPoint Energy | Evansville, IN, US, 47711 |  | Get NERC cert (RC) after hire | Paoli Peaks (IN) (S) | 2026-12-31 |
 | ⛷️ ~1.0 h | [Control Room Operator/Technician I, II, III, IV, or Journey Level](https://fa-exbd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/795) | Tri-State Generation & Transmission | Fort Lupton, CO, United States | $61.28–$64.15/hr (~$127k–133k/yr) |  | Eldora (CO) (M) | 2026-12-30 |
 | ⛷️ ~0.7 h | [Distribution Operator ECC](https://getintoenergy.jobs/85084758BBD64CA3A7BF499A783A41E525) | Ny State Electric & Gas Corp | Vestal, NY | $51.20–$57.54/hr (~$106k–120k/yr) |  | Greek Peak (NY) (M) | 2026-12-30 |
 | ⛷️ ~1.1 h | [NERC Compliance Specialist (Spec - Prin) (TFS, Planning, and Engineering)](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/NERC-Compliance-Specialist--Spec---Prin---TFS--Planning--and-Engineering-_R21526) | AEP | New Albany, OH | $87,633–$177,503/yr |  | Snow Trails (OH) (S) | 2026-12-28 |
 | ⛷️ ~0.6 h | [System Operator Trainer](https://job-boards.greenhouse.io/nyiso/jobs/5233747007) | NYISO | Rensselaer, New York, United States | $80,800–$135,000/yr | Get NERC cert within 6 mo | Jiminy Peak (MA) (M) | 2026-12-28 |
 | ⛷️ ~2.3 h | [Power Dispatcher PDO 1, 2, Senior](https://careers.srpnet.com/job/Scottsdale-Power-Dispatcher-PDO-1%2C-2%2C-Senior-AZ-85250/1461156000/) | Salt River Project (SRP) | Scottsdale, AZ |  | Get NERC cert within 6 mo | Mt. Lemmon (AZ) (S) | 2026-12-28 |
 | ⛷️ ~0.4 h | [Balancing Authority Operator or Senior Balancing Authority Operator](https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Golden-CO-80401/Balancing-Authority-Operator-or-Senior-Balancing-Authority-Operator_JR116118) | Xcel Energy | Golden, CO, 80401 | $41.05–$61.09/hr (~$85k–127k/yr) | NERC cert required | Echo Mountain (CO) (S) | 2026-12-24 |
+| ⛷️ ~2.4 h | [Transmission Operations Engineer III/Senior](https://careers.aps.com/job/PHOENIX-Transmission-Operations-Engineer-IIISenior-AZ-85021-1808/1461078400/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 |  | Get NERC cert (RC) within 6 mo | Mt. Lemmon (AZ) (S) | 2026-12-23 |
 | ⛷️ ~1.0 h | [NERC Compliance Lead](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Ft-Wayne-IN/NERC-Compliance-Lead_R21417) | AEP | Ft. Wayne, IN / Columbus, OH / Rockport, IN / Indianapolis, IN | $116,255–$177,503/yr | NERC cert preferred | Mad River Mountain (OH) (S) | 2026-12-23 |
 | ⛷️ ~1.9 h | [Distribution Dispatcher](https://careers.wecenergygroup.com/Wisconsin_Public_Service/job/Green-Bay-Distribution-Dispatcher-WI-54307-9001/1461054900/) | WEC Energy Group | Green Bay, WI | $36.00/hr (~$75k/yr) |  | Little Switzerland (WI) (S) | 2026-12-23 |
 | ⛷️ ~1.0 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006260) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Lebanon, OH, United States |  |  | Perfect North (IN) (S) | 2026-12-23 |
