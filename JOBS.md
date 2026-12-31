@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2026-12-31T01:10:59 UTC. 91 open jobs, 66 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2026-12-31T05:06:13 UTC. 89 open jobs, 65 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -18,6 +18,7 @@ Last run: 2026-12-31T01:10:59 UTC. 91 open jobs, 66 within 3 h of a ski area. Sk
 | ⛷️ ~1.1 h | [Transmission System Operations Engineering (TSOE) - Modeling Engineer](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Tulsa-OK/Transmission-System-Operations-Engineering--TSOE----Modeling-Engineer_R20657) | AEP | Tulsa, OK / New Albany, OH | $87,633–$151,132/yr |  | Snow Trails (OH) (S) | 2026-12-21 |
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032210-1) | Eversource | Windsor, CT | $54.76/hr (~$114k/yr) |  | Ski Sundown (CT) (S) | 2026-12-21 |
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032510) | Eversource | Windsor, CT | $54.76/hr (~$114k/yr) |  | Ski Sundown (CT) (S) | 2026-12-21 |
+| ⛷️ ~2.4 h | [System Operations Planner / Planner Senior](https://careers.aps.com/job/PHOENIX-System-Operations-Planner-Planner-Senior-AZ-85021-1808/1451432800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 |  |  | Mt. Lemmon (AZ) (S) | 2026-12-21 |
 | ⛷️ ~2.6 h | [Utilities System Operator II](https://www.governmentjobs.com/jobs/5481102-0/utilities-system-operator-ii) | City of Pleasanton | Pleasanton, CA, CA, US | $109,512–$133,120/yr |  | Dodge Ridge (CA) (M) | 2026-12-20 |
 | ⛷️ ~0.1 h | [Engineer- Grid Operations Technology (Hybrid Schedule)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031606) | Eversource | Dorchester, MA | $100,490–$111,660/yr |  | Blue Hills (MA) (S) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Reno, NV, United States |  | NERC cert required | Mt. Rose (NV) (L) | 2026-12-19 |
@@ -62,11 +63,9 @@ Last run: 2026-12-31T01:10:59 UTC. 91 open jobs, 66 within 3 h of a ski area. Sk
 | ⛷️ ~0.4 h | [Security Command Operator](https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ITCHOLDINGS/job/501252) | ITC Holdings | Novi, MI, United States |  |  | Pine Knob (MI) (S) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Control Room Operator - Multi Unit](https://careers.pacificorp.com/job/SALT-LAKE-CITY-Control-Room-Operator-Multi-Unit-UT-84116/1444974600/) | PacifiCorp (Rocky Mountain Power / Pacific Power) | SALT LAKE CITY, UT, US, 84116 | $59.80/hr (~$124k/yr) |  | Snowbird (UT) (XL) | 2026-12-19 |
 | ⛷️ ~3.0 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5535266-0/distribution-system-operator) | Imperial Irrigation District | El Centro, CA (System Operations Center), CA, US | $93,024–$118,715/yr |  | Big Bear Mountain (CA) (M) | 2026-12-19 |
-| ⛷️ ~2.0 h | [Power Generation Outage Coordinator](https://careers.dominionenergy.com/job/RICHMOND-Power-Generation-Outage-Coordinator-VA-23219/1414093500/) | Dominion Energy | RICHMOND, VA, US, 23219 | $102,300–$132,800/yr |  | Wintergreen (VA) (M) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | NV Energy | Reno, NV, United States |  |  | Mt. Rose (NV) | 2026-12-19 |
 | ⛷️ ~0.7 h | [Assoc/Distribution Operator](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006104) | BHE Montana / BHE Renewables | Urbandale, IA, United States |  |  | Seven Oaks (IA) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Manager, System Operator Training](https://job-boards.greenhouse.io/nyiso/jobs/5236770007) | NYISO | Rensselaer, New York, United States | $117,900–$204,400/yr | NERC cert required | Jiminy Peak (MA) (M) | 2026-12-19 |
-| ⛷️ ~2.0 h | [NERC Reliability Compliance Consultant](https://careers.dominionenergy.com/job/RICHMOND-NERC-Reliability-Compliance-Consultant-VA-23219/1457121000/) | Dominion Energy | RICHMOND, VA, US, 23219 | $116,300–$151,100/yr |  | Wintergreen (VA) (M) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | $68,037–$76,461/yr |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
@@ -93,11 +92,13 @@ Last run: 2026-12-31T01:10:59 UTC. 91 open jobs, 66 within 3 h of a ski area. Sk
 | ? | [System Operator/Dispatcher](https://www.governmentjobs.com/jobs/5581438-0/system-operator-dispatcher) | Wallingford, Town of (CT) | Wallingford, US | $45.58–$53.32/hr (~$95k–111k/yr) |  |  | 2026-12-19 |
 | ~3.2 h | [Associate Distribution Operator / Distribution Operator (DESC)](https://careers.dominionenergy.com/job/CAYCE-Associate-Distribution-Operator-Distribution-Operator-%28DESC%29-SC-29033/1454855700/) | Dominion Energy | CAYCE, SC, US, 29033 | $58,700–$76,200/yr | Trainee role | Sapphire Valley (NC) (S) | 2026-12-19 |
 | ~13.2 h | [Distribution Operator I-Sr](https://jobs.entergy.com/job/Baton-Rouge-Distribution-Operator-I-Sr-Loui/1446632300/) | Entergy | Baton Rouge, Louisiana, United States |  |  | Hidden Valley (MO) (S) | 2026-12-19 |
-| ? | [Security Control Center Operator](https://jobs-ats.nationalgrid.com/job/Northboro-Security-Control-Center-Operator-MA-01532/1459346700/) | National Grid (US) | This position is located in Northboro, MA | $70,000–$82,000/yr |  |  | 2026-12-19 |
 | ~5.5 h | [Associate Distribution Operator/Distribution Operator (DESC)](https://careers.dominionenergy.com/job/NORTH-CHARLESTON-Associate-Distribution-OperatorDistribution-Operator-%28DESC%29-SC-29406/1454857400/) | Dominion Energy | NORTH CHARLESTON, SC, US, 29406 | $58,700–$76,200/yr | Trainee role | Sapphire Valley (NC) (S) | 2026-12-19 |
 
 ## Sources that need a look
 
 | Source | Status | Detail |
 |---|---|---|
+| Georgia System Operations Corp (GSOC) | error | generic https://gasoc.applicantpro.com/jobs/: HTTPSConnectionPool(host='gasoc.applicantpro.com', port=443): Max retries exceeded with url: /jobs/ (Caused by Res |
+| NorthWestern Energy | error | generic https://northwesternenergy.applicantpro.com/jobs/: HTTPSConnectionPool(host='northwesternenergy.applicantpro.com', port=443): Max retries exceeded with  |
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
+| Green Mountain Power | error | generic https://greenmountainpower.applicantpro.com/jobs/: HTTPSConnectionPool(host='greenmountainpower.applicantpro.com', port=443): Max retries exceeded with  |
