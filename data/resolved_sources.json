@@ -1,10 +1,10 @@
 {
  "Alliant Energy": {
-  "at": "2026-12-28T21:08:56",
+  "at": "2027-01-01T05:24:42",
   "cfg": null
  },
  "Ameren": {
-  "at": "2026-12-28T21:09:32",
+  "at": "2027-01-01T05:25:16",
   "cfg": null
  },
  "American Transmission Co (ATC)": {
@@ -16,7 +16,7 @@
   }
  },
  "Avangrid (CMP / NYSEG / RG&E / UI)": {
-  "at": "2026-12-28T21:03:18",
+  "at": "2027-01-01T05:19:08",
   "cfg": null
  },
  "Avista": {
@@ -56,7 +56,7 @@
   }
  },
  "Central Hudson": {
-  "at": "2026-12-28T21:03:39",
+  "at": "2027-01-01T05:19:29",
   "cfg": null
  },
  "Chelan County PUD": {
@@ -91,7 +91,7 @@
   }
  },
  "Deseret Power": {
-  "at": "2026-12-28T20:59:17",
+  "at": "2027-01-01T05:14:56",
   "cfg": null
  },
  "Dominion Energy": {
@@ -121,16 +121,24 @@
   }
  },
  "Evergy": {
-  "at": "2026-12-28T21:09:46",
+  "at": "2027-01-01T05:25:30",
   "cfg": null
  },
  "Exelon (PECO / BGE / ComEd / Pepco)": {
-  "at": "2026-12-28T21:07:17",
+  "at": "2027-01-01T05:23:06",
   "cfg": null
  },
  "FirstEnergy": {
-  "at": "2026-12-28T21:04:46",
+  "at": "2027-01-01T05:20:36",
   "cfg": null
+ },
+ "Georgia System Operations Corp (GSOC)": {
+  "at": "2027-01-01T05:11:15",
+  "cfg": {
+   "link_pattern": "applicantpro\\.com/jobs/\\d+",
+   "type": "generic",
+   "url": "https://gasoc.applicantpro.com/jobs/"
+  }
  },
  "Grant County PUD": {
   "at": "2026-12-21T20:57:16",
@@ -142,7 +150,7 @@
   }
  },
  "Great River Energy": {
-  "at": "2026-12-28T21:08:45",
+  "at": "2027-01-01T05:24:31",
   "cfg": null
  },
  "Green Mountain Power": {
@@ -167,7 +175,7 @@
   }
  },
  "LCRA": {
-  "at": "2026-12-29T02:15:35",
+  "at": "2027-01-01T05:33:07",
   "cfg": null
  },
  "Liberty Utilities": {
@@ -199,6 +207,14 @@
   "cfg": {
    "base": "https://careers.nypa.gov",
    "type": "successfactors"
+  }
+ },
+ "NorthWestern Energy": {
+  "at": "2027-01-01T05:13:10",
+  "cfg": {
+   "link_pattern": "applicantpro\\.com/jobs/\\d+",
+   "type": "generic",
+   "url": "https://northwesternenergy.applicantpro.com/jobs/"
   }
  },
  "Oncor": {
@@ -297,7 +313,7 @@
   }
  },
  "TVA": {
-  "at": "2026-12-28T21:10:15",
+  "at": "2027-01-01T05:25:59",
   "cfg": null
  },
  "Tacoma Public Utilities": {
@@ -320,11 +336,11 @@
   "cfg": null
  },
  "Unitil": {
-  "at": "2026-12-28T21:04:13",
+  "at": "2027-01-01T05:19:57",
   "cfg": null
  },
  "Versant Power (Maine)": {
-  "at": "2026-12-28T21:03:31",
+  "at": "2027-01-01T05:19:21",
   "cfg": null
  },
  "WEC Energy Group": {

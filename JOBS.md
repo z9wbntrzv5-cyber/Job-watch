@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2027-01-01T01:20:41 UTC. 88 open jobs, 64 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2027-01-01T05:09:56 UTC. 88 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -36,7 +36,6 @@ Last run: 2027-01-01T01:20:41 UTC. 88 open jobs, 64 within 3 h of a ski area. Sk
 | ⛷️ ~1.1 h | [Electric System Operator](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Gahanna-OH/Electric-System-Operator_R21467-1) | AEP | Gahanna, OH | $63,496–$109,543/yr |  | Mad River Mountain (OH) (S) | 2026-12-19 |
 | ⛷️ ~1.1 h | [Distribution System Operations Real-Time Reliability Coordinator](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/Coordinator_R20995) | AEP | New Albany, OH | $87,633–$128,688/yr | NERC cert required | Snow Trails (OH) (S) | 2026-12-19 |
 | ⛷️ ~0.4 h | [NERC Operations Sr Analyst, Central](https://aes.wd1.myworkdayjobs.com/en-US/AES_US/job/US-Indianapolis-IN/NERC-Operations-Sr-Analyst--Central_R1063478-1) | AES (AES Indiana / AES Ohio) | US, Indianapolis, IN / US, Dayton, OH / US, Arlington, VA / US, Salt Lake City, UT / US, Louisville, CO | $83,000–$99,450/yr | NERC cert preferred (RC) | Snowbird (UT) (XL) | 2026-12-19 |
-| ⛷️ ~1.1 h | [Energy Delivery System Operator Assc/ System operator/ Sytem operator Sr](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/New-Albany-OH/Eng-Del-System-Operator-Assc_R19434-1) | AEP | New Albany, OH | $74,551–$128,688/yr | Get NERC cert (RC/TO) after hire | Snow Trails (OH) (S) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Operator Readiness Advisor](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=5386dbd3-76dc-4ee4-8980-1f8291398db2) | MISO | Carmel, IN |  |  | Perfect North (IN) (S) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Senior/Principal Reliability Coordinator Operator Training Liaison](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=d690574f-e7b1-4d10-a3ec-9139bfcf1bc8) | MISO | Carmel, IN |  |  | Perfect North (IN) (S) | 2026-12-19 |
 | ⛷️ ~0.1 h | [Engineer, Grid Operations Technology (Hybrid Schedule))](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Engineer--Grid-Operations-Technology--Hybrid-_R-032112) | Eversource | Manchester, NH / Westwood, MA / Berlin, CT | $100,490–$111,660/yr |  | Blue Hills (MA) (S) | 2026-12-19 |
@@ -68,6 +67,7 @@ Last run: 2027-01-01T01:20:41 UTC. 88 open jobs, 64 within 3 h of a ski area. Sk
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | BHE Montana / BHE Renewables | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
 | ⛷️ ~1.3 h | [Distribution System Operator](https://www.governmentjobs.com/jobs/5585656-0/distribution-system-operator) | Oakdale Irrigation District | Oakdale, CA, CA, US | $68,037–$76,461/yr |  | Dodge Ridge (CA) (M) | 2026-12-19 |
 | ⛷️ ~0.6 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006044) | NV Energy | Renovo, PA, United States |  |  | Ski Sawmill (PA) | 2026-12-19 |
+| ? | [Control Center Operator](https://jobs-ats.nationalgrid.com/job/Liverpool-Control-Center-Operator-NY-13088/1460988000/) | National Grid (US) | Control Center department in Liverpool, NY | $98,000–$120,000/yr |  |  | 2027-01-01 |
 | ? | [Transmission System Operator](https://gasoc.applicantpro.com/jobs/4324826) | Georgia System Operations Corp (GSOC) |  |  |  |  | 2026-12-31 |
 | ~11.1 h | [Distribution System Operator thru Sr.](https://recruiting2.ultipro.com/ONC1003OEDC/JobBoard/de43ded3-2d19-4562-a2bc-bc2c9b595f44/OpportunityDetail?opportunityId=69d23305-2341-4edb-ad58-54fdb7c0d8fb) | Oncor | Irving, TX |  |  | Snow Creek (MO) (S) | 2026-12-30 |
 | ? | [Grid Mod Distribution Dispatching Coord](https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Ft-Wayne-IN/Grid-Mod-Distribution-Dispatching-Coord_R21725) | AEP | Ft. Wayne, IN | $98,993–$128,688/yr |  |  | 2026-12-30 |
@@ -99,9 +99,5 @@ Last run: 2027-01-01T01:20:41 UTC. 88 open jobs, 64 within 3 h of a ski area. Sk
 |---|---|---|
 | Georgia System Operations Corp (GSOC) | error | generic https://gasoc.applicantpro.com/jobs/: HTTPSConnectionPool(host='gasoc.applicantpro.com', port=443): Max retries exceeded with url: /jobs/ (Caused by Res |
 | NorthWestern Energy | error | generic https://northwesternenergy.applicantpro.com/jobs/: HTTPSConnectionPool(host='northwesternenergy.applicantpro.com', port=443): Max retries exceeded with  |
-| Seattle City Light | error | governmentjobs seattle: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=seattle&keywords |
-| Tacoma Public Utilities | error | governmentjobs tacoma: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=tacoma&keywords=o |
-| City of Redding (REU) | error | governmentjobs reddingca: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /careers/home/index?agency=reddingca&keyw |
 | Southern California Edison | error | SuccessFactors https://career8.successfactors.com: 404 Client Error: Not Found for url: https://career8.successfactors.com/search/?q=operator&sortColumn=referen |
 | Green Mountain Power | error | generic https://greenmountainpower.applicantpro.com/jobs/: HTTPSConnectionPool(host='greenmountainpower.applicantpro.com', port=443): Max retries exceeded with  |
-| GovernmentJobs.com (city & public utilities) | error | governmentjobs search: HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=electric+system+operator&page= |
