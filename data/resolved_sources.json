@@ -45,7 +45,7 @@
   }
  },
  "Black Hills Energy": {
-  "at": "2026-12-28T20:56:47",
+  "at": "2027-01-01T01:24:23",
   "cfg": null
  },
  "CenterPoint Energy": {
@@ -60,7 +60,7 @@
   "cfg": null
  },
  "Chelan County PUD": {
-  "at": "2026-12-28T20:58:20",
+  "at": "2027-01-01T01:26:05",
   "cfg": null
  },
  "Colorado Springs Utilities": {
@@ -110,7 +110,7 @@
   }
  },
  "El Paso Electric": {
-  "at": "2026-12-28T20:58:00",
+  "at": "2027-01-01T01:25:45",
   "cfg": null
  },
  "Entergy": {
@@ -131,14 +131,6 @@
  "FirstEnergy": {
   "at": "2026-12-28T21:04:46",
   "cfg": null
- },
- "Georgia System Operations Corp (GSOC)": {
-  "at": "2026-12-29T13:11:11",
-  "cfg": {
-   "link_pattern": "applicantpro\\.com/jobs/\\d+",
-   "type": "generic",
-   "url": "https://gasoc.applicantpro.com/jobs/"
-  }
  },
  "Grant County PUD": {
   "at": "2026-12-21T20:57:16",
@@ -209,14 +201,6 @@
    "type": "successfactors"
   }
  },
- "NorthWestern Energy": {
-  "at": "2026-12-29T13:12:49",
-  "cfg": {
-   "link_pattern": "applicantpro\\.com/jobs/\\d+",
-   "type": "generic",
-   "url": "https://northwesternenergy.applicantpro.com/jobs/"
-  }
- },
  "Oncor": {
   "at": "2026-12-21T21:03:49",
   "cfg": {
@@ -251,7 +235,7 @@
   }
  },
  "PNM / TXNM Energy": {
-  "at": "2026-12-28T20:57:52",
+  "at": "2027-01-01T01:25:37",
   "cfg": null
  },
  "PPL Electric": {
@@ -262,7 +246,7 @@
   }
  },
  "Platte River Power Authority": {
-  "at": "2026-12-28T20:57:02",
+  "at": "2027-01-01T01:24:38",
   "cfg": null
  },
  "Portland General Electric": {
@@ -324,11 +308,15 @@
   }
  },
  "Tucson Electric Power": {
-  "at": "2026-12-28T20:57:44",
-  "cfg": null
+  "at": "2027-01-01T01:25:10",
+  "cfg": {
+   "host": "tep.wd1.myworkdayjobs.com",
+   "site": "TEP",
+   "type": "workday"
+  }
  },
  "United Power (CO co-op)": {
-  "at": "2026-12-28T20:57:16",
+  "at": "2027-01-01T01:24:52",
   "cfg": null
  },
  "Unitil": {
