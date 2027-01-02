@@ -8,7 +8,7 @@
   "cfg": null
  },
  "American Transmission Co (ATC)": {
-  "at": "2026-12-19T15:15:29",
+  "at": "2027-01-02T16:48:03",
   "cfg": {
    "host": "atcllc.wd5.myworkdayjobs.com",
    "site": "atcllc",
@@ -38,7 +38,7 @@
   }
  },
  "Basin Electric": {
-  "at": "2026-12-19T15:20:35",
+  "at": "2027-01-02T16:52:27",
   "cfg": {
    "base": "https://careers.basinelectric.com",
    "type": "successfactors"
@@ -49,7 +49,7 @@
   "cfg": null
  },
  "CenterPoint Energy": {
-  "at": "2026-12-19T15:32:10",
+  "at": "2027-01-02T16:57:59",
   "cfg": {
    "base": "https://careers.centerpointenergy.com",
    "type": "successfactors"
@@ -68,7 +68,7 @@
   "cfg": null
  },
  "Con Edison / O&R": {
-  "at": "2026-12-19T15:24:31",
+  "at": "2027-01-02T16:54:15",
   "cfg": {
    "host": "ejcu.fa.us6.oraclecloud.com",
    "lang": "en",
@@ -77,14 +77,14 @@
   }
  },
  "Consumers Energy": {
-  "at": "2026-12-19T15:30:18",
+  "at": "2027-01-02T16:56:17",
   "cfg": {
    "base": "https://careers.consumersenergy.com",
    "type": "successfactors"
   }
  },
  "DTE Energy": {
-  "at": "2026-12-19T15:30:07",
+  "at": "2027-01-02T16:56:04",
   "cfg": {
    "base": "https://careers.dteenergy.com",
    "type": "successfactors"
@@ -95,7 +95,7 @@
   "cfg": null
  },
  "Dominion Energy": {
-  "at": "2026-12-19T15:31:23",
+  "at": "2027-01-02T16:57:17",
   "cfg": {
    "base": "https://careers.dominionenergy.com",
    "type": "successfactors"
@@ -114,7 +114,7 @@
   "cfg": null
  },
  "Entergy": {
-  "at": "2026-12-19T15:31:44",
+  "at": "2027-01-02T16:57:34",
   "cfg": {
    "base": "https://jobs.entergy.com",
    "type": "successfactors"
@@ -158,7 +158,7 @@
   "cfg": null
  },
  "ITC Holdings": {
-  "at": "2026-12-19T15:16:22",
+  "at": "2027-01-02T16:49:14",
   "cfg": {
    "host": "edqo.fa.us2.oraclecloud.com",
    "lang": "en",
@@ -179,7 +179,7 @@
   "cfg": null
  },
  "Liberty Utilities": {
-  "at": "2026-12-19T15:24:52",
+  "at": "2027-01-02T16:54:24",
   "cfg": {
    "base": "https://jobs.libertyenergyandwater.com",
    "type": "successfactors"
@@ -203,7 +203,7 @@
   }
  },
  "New York Power Authority": {
-  "at": "2026-12-19T15:24:19",
+  "at": "2027-01-02T16:54:02",
   "cfg": {
    "base": "https://careers.nypa.gov",
    "type": "successfactors"
@@ -236,14 +236,14 @@
   }
  },
  "PG&E": {
-  "at": "2026-12-19T15:20:01",
+  "at": "2027-01-02T16:52:04",
   "cfg": {
    "base": "https://careers.pge.com",
    "type": "successfactors"
   }
  },
  "PJM Interconnection": {
-  "at": "2026-12-19T15:15:17",
+  "at": "2027-01-02T16:47:34",
   "cfg": {
    "host": "pjm.wd5.myworkdayjobs.com",
    "site": "pjmcareers",
@@ -266,7 +266,7 @@
   "cfg": null
  },
  "Portland General Electric": {
-  "at": "2026-12-19T15:17:11",
+  "at": "2027-01-02T16:50:31",
   "cfg": {
    "host": "portlandgeneral.wd5.myworkdayjobs.com",
    "site": "pgn",
@@ -274,14 +274,14 @@
   }
  },
  "SMUD (Sacramento)": {
-  "at": "2026-12-19T15:19:55",
+  "at": "2027-01-02T16:51:56",
   "cfg": {
    "base": "https://careers.smud.org",
    "type": "successfactors"
   }
  },
  "Snohomish County PUD": {
-  "at": "2026-12-19T15:19:15",
+  "at": "2027-01-02T16:51:36",
   "cfg": {
    "base": "https://careers.snopud.com",
    "type": "successfactors"
@@ -344,7 +344,7 @@
   "cfg": null
  },
  "WEC Energy Group": {
-  "at": "2026-12-19T15:30:00",
+  "at": "2027-01-02T16:55:56",
   "cfg": {
    "base": "https://careers.wecenergygroup.com",
    "type": "successfactors"
