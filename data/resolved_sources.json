@@ -287,6 +287,13 @@
    "type": "successfactors"
   }
  },
+ "Southern California Edison": {
+  "at": "2027-01-02T13:03:02",
+  "cfg": {
+   "base": "https://career8.successfactors.com",
+   "type": "successfactors"
+  }
+ },
  "Southern Company": {
   "at": "2026-12-26T09:03:47",
   "cfg": {

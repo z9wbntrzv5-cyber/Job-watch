@@ -1,7 +1,7 @@
 [
  {
   "fetched": 57,
-  "last_ok": "2027-01-02T08:53:59",
+  "last_ok": "2027-01-02T12:58:34",
   "matched": 3,
   "name": "ERCOT",
   "status": "ok",
@@ -9,7 +9,7 @@
  },
  {
   "fetched": 8,
-  "last_ok": "2027-01-02T08:54:00",
+  "last_ok": "2027-01-02T12:58:34",
   "matched": 0,
   "name": "California ISO (incl. RC West)",
   "status": "ok",
@@ -17,7 +17,7 @@
  },
  {
   "fetched": 17,
-  "last_ok": "2027-01-02T08:54:01",
+  "last_ok": "2027-01-02T12:58:35",
   "matched": 2,
   "name": "NYISO",
   "status": "ok",
@@ -25,7 +25,7 @@
  },
  {
   "fetched": 42,
-  "last_ok": "2027-01-02T08:54:02",
+  "last_ok": "2027-01-02T12:58:36",
   "matched": 7,
   "name": "MISO",
   "status": "ok",
@@ -33,15 +33,15 @@
  },
  {
   "fetched": 26,
-  "last_ok": "2027-01-02T08:54:02",
+  "last_ok": "2027-01-02T12:58:37",
   "matched": 0,
   "name": "ISO New England",
   "status": "ok",
   "type": "greenhouse"
  },
  {
-  "fetched": 21,
-  "last_ok": "2027-01-02T08:55:08",
+  "fetched": 22,
+  "last_ok": "2027-01-02T12:58:42",
   "matched": 1,
   "name": "PJM Interconnection",
   "resolved": "auto-detected: host=pjm.wd5.myworkdayjobs.com, site=pjmcareers, type=workday",
@@ -50,7 +50,7 @@
  },
  {
   "fetched": 24,
-  "last_ok": "2027-01-02T08:55:08",
+  "last_ok": "2027-01-02T12:58:43",
   "matched": 1,
   "name": "Southwest Power Pool",
   "resolved": "auto-detected: board=bc99b5f0-ed6b-436e-b545-2196af0704de, host=recruiting2.ultipro.com, tenant=SOU1052SPPI, type=ultipro",
@@ -59,7 +59,7 @@
  },
  {
   "fetched": 6,
-  "last_ok": "2027-01-02T08:55:12",
+  "last_ok": "2027-01-02T12:58:47",
   "matched": 0,
   "name": "VELCO (Vermont transmission)",
   "status": "ok",
@@ -67,7 +67,7 @@
  },
  {
   "fetched": 24,
-  "last_ok": "2027-01-02T08:55:16",
+  "last_ok": "2027-01-02T12:58:51",
   "matched": 2,
   "name": "Tri-State Generation & Transmission",
   "status": "ok",
@@ -75,7 +75,7 @@
  },
  {
   "fetched": 13,
-  "last_ok": "2027-01-02T08:55:37",
+  "last_ok": "2027-01-02T12:59:21",
   "matched": 0,
   "name": "American Transmission Co (ATC)",
   "resolved": "auto-detected: host=atcllc.wd5.myworkdayjobs.com, site=atcllc, type=workday",
@@ -84,7 +84,7 @@
  },
  {
   "fetched": 12,
-  "last_ok": "2027-01-02T08:55:40",
+  "last_ok": "2027-01-02T12:59:24",
   "matched": 1,
   "name": "ITC Holdings",
   "resolved": "auto-detected: host=edqo.fa.us2.oraclecloud.com, lang=en, site=ITCHOLDINGS, type=oracle",
@@ -92,18 +92,17 @@
   "type": "auto -> oracle"
  },
  {
-  "error": "generic https://gasoc.applicantpro.com/jobs/: HTTPSConnectionPool(host='gasoc.applicantpro.com', port=443): Max retries exceeded with url: /jobs/ (Caused by ResponseError('too many 503 error responses'))",
-  "fetched": 0,
-  "last_ok": "2026-12-31T20:52:28",
-  "matched": 0,
+  "fetched": 11,
+  "last_ok": "2027-01-02T12:59:29",
+  "matched": 2,
   "name": "Georgia System Operations Corp (GSOC)",
   "resolved": "auto-detected: link_pattern=applicantpro\\.com/jobs/\\d+, type=generic, url=https://gasoc.applicantpro.com/jobs/",
-  "status": "error",
+  "status": "ok",
   "type": "auto -> generic"
  },
  {
   "fetched": 72,
-  "last_ok": "2027-01-02T08:56:08",
+  "last_ok": "2027-01-02T12:59:35",
   "matched": 2,
   "name": "PacifiCorp (Rocky Mountain Power / Pacific Power)",
   "status": "ok",
@@ -111,7 +110,7 @@
  },
  {
   "fetched": 1,
-  "last_ok": "2027-01-02T08:56:29",
+  "last_ok": "2027-01-02T12:59:52",
   "matched": 0,
   "name": "Idaho Power",
   "resolved": "auto-detected: host=idahopowercompany.wd1.myworkdayjobs.com, site=External, type=workday",
@@ -120,7 +119,7 @@
  },
  {
   "fetched": 100,
-  "last_ok": "2027-01-02T08:57:00",
+  "last_ok": "2027-01-02T13:00:21",
   "matched": 4,
   "name": "Xcel Energy",
   "resolved": "auto-detected: host=xcelenergy.wd1.myworkdayjobs.com, site=External, type=workday",
@@ -129,7 +128,7 @@
  },
  {
   "fetched": 35,
-  "last_ok": "2027-01-02T08:57:08",
+  "last_ok": "2027-01-02T13:00:26",
   "matched": 0,
   "name": "Puget Sound Energy",
   "status": "ok",
@@ -137,7 +136,7 @@
  },
  {
   "fetched": 13,
-  "last_ok": "2027-01-02T08:57:09",
+  "last_ok": "2027-01-02T13:00:27",
   "matched": 0,
   "name": "Avista",
   "resolved": "auto-detected: board=362abf68-95c3-4b17-a39d-76a6efe5ff18, host=recruiting2.ultipro.com, tenant=AVI1000AMAST, type=ultipro",
@@ -146,7 +145,7 @@
  },
  {
   "fetched": 21,
-  "last_ok": "2027-01-02T08:57:28",
+  "last_ok": "2027-01-02T13:00:50",
   "matched": 0,
   "name": "Portland General Electric",
   "resolved": "auto-detected: host=portlandgeneral.wd5.myworkdayjobs.com, site=pgn, type=workday",
@@ -155,20 +154,19 @@
  },
  {
   "fetched": 121,
-  "last_ok": "2027-01-02T08:57:32",
+  "last_ok": "2027-01-02T13:00:54",
   "matched": 3,
   "name": "Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S)",
   "status": "ok",
   "type": "oracle"
  },
  {
-  "error": "generic https://northwesternenergy.applicantpro.com/jobs/: HTTPSConnectionPool(host='northwesternenergy.applicantpro.com', port=443): Max retries exceeded with url: /jobs/ (Caused by ResponseError('too many 503 error responses'))",
-  "fetched": 0,
-  "last_ok": "2026-12-31T20:53:43",
+  "fetched": 19,
+  "last_ok": "2027-01-02T13:01:42",
   "matched": 0,
   "name": "NorthWestern Energy",
   "resolved": "auto-detected: link_pattern=applicantpro\\.com/jobs/\\d+, type=generic, url=https://northwesternenergy.applicantpro.com/jobs/",
-  "status": "error",
+  "status": "ok",
   "type": "auto -> generic"
  },
  {
@@ -182,7 +180,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2027-01-02T08:57:51",
+  "last_ok": "2027-01-02T13:01:42",
   "matched": 0,
   "name": "Colorado Springs Utilities",
   "status": "ok",
@@ -208,7 +206,7 @@
  },
  {
   "fetched": 35,
-  "last_ok": "2027-01-02T08:58:01",
+  "last_ok": "2027-01-02T13:01:52",
   "matched": 4,
   "name": "Arizona Public Service (APS)",
   "status": "ok",
@@ -216,7 +214,7 @@
  },
  {
   "fetched": 13,
-  "last_ok": "2027-01-02T08:58:07",
+  "last_ok": "2027-01-02T13:01:58",
   "matched": 1,
   "name": "Salt River Project (SRP)",
   "status": "ok",
@@ -224,7 +222,7 @@
  },
  {
   "fetched": 27,
-  "last_ok": "2027-01-02T08:58:27",
+  "last_ok": "2027-01-02T13:02:19",
   "matched": 0,
   "name": "Tucson Electric Power",
   "resolved": "auto-detected: host=tep.wd1.myworkdayjobs.com, site=TEP, type=workday",
@@ -251,7 +249,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2027-01-02T08:58:34",
+  "last_ok": "2027-01-02T13:02:24",
   "matched": 1,
   "name": "Snohomish County PUD",
   "resolved": "auto-detected: base=https://careers.snopud.com, type=successfactors",
@@ -269,7 +267,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2027-01-02T08:58:35",
+  "last_ok": "2027-01-02T13:02:25",
   "matched": 0,
   "name": "Grant County PUD",
   "resolved": "auto-detected: board=ab2dad24-7911-4792-a444-fc8e7f128834, host=recruiting2.ultipro.com, tenant=PUB1006PUBL, type=ultipro",
@@ -277,16 +275,16 @@
   "type": "auto -> ultipro"
  },
  {
-  "fetched": 20,
-  "last_ok": "2027-01-02T08:58:39",
+  "fetched": 10,
+  "last_ok": "2027-01-02T13:02:29",
   "matched": 0,
   "name": "Seattle City Light",
   "status": "ok",
   "type": "governmentjobs"
  },
  {
-  "fetched": 10,
-  "last_ok": "2027-01-02T08:58:43",
+  "fetched": 17,
+  "last_ok": "2027-01-02T13:02:33",
   "matched": 0,
   "name": "Tacoma Public Utilities",
   "resolved": "auto-detected: agency=tacoma, type=governmentjobs",
@@ -295,7 +293,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2027-01-02T08:58:47",
+  "last_ok": "2027-01-02T13:02:37",
   "matched": 0,
   "name": "City of Redding (REU)",
   "status": "ok",
@@ -303,7 +301,7 @@
  },
  {
   "fetched": 29,
-  "last_ok": "2027-01-02T08:58:54",
+  "last_ok": "2027-01-02T13:02:44",
   "matched": 0,
   "name": "SMUD (Sacramento)",
   "resolved": "auto-detected: base=https://careers.smud.org, type=successfactors",
@@ -312,7 +310,7 @@
  },
  {
   "fetched": 82,
-  "last_ok": "2027-01-02T08:59:06",
+  "last_ok": "2027-01-02T13:02:56",
   "matched": 0,
   "name": "PG&E",
   "resolved": "auto-detected: base=https://careers.pge.com, type=successfactors",
@@ -325,7 +323,7 @@
   "last_ok": "",
   "matched": 0,
   "name": "Southern California Edison",
-  "resolved": "auto-detected: base=https://career8.successfactors.com, type=successfactors",
+  "resolved": "auto-detected: type=successfactors, base=https://career8.successfactors.com",
   "status": "error",
   "type": "auto -> successfactors"
  },
@@ -340,7 +338,7 @@
  },
  {
   "fetched": 24,
-  "last_ok": "2027-01-02T08:59:23",
+  "last_ok": "2027-01-02T13:03:17",
   "matched": 0,
   "name": "Basin Electric",
   "resolved": "auto-detected: base=https://careers.basinelectric.com, type=successfactors",
@@ -349,7 +347,7 @@
  },
  {
   "fetched": 186,
-  "last_ok": "2027-01-02T09:00:57",
+  "last_ok": "2027-01-02T13:04:04",
   "matched": 10,
   "name": "Eversource",
   "status": "ok",
@@ -357,19 +355,18 @@
  },
  {
   "fetched": 153,
-  "last_ok": "2027-01-02T09:01:22",
+  "last_ok": "2027-01-02T13:04:26",
   "matched": 1,
   "name": "National Grid (US)",
   "status": "ok",
   "type": "successfactors"
  },
  {
-  "error": "generic https://greenmountainpower.applicantpro.com/jobs/: HTTPSConnectionPool(host='greenmountainpower.applicantpro.com', port=443): Max retries exceeded with url: /jobs/ (Caused by ResponseError('too many 503 error responses'))",
-  "fetched": 0,
-  "last_ok": "2026-12-31T20:56:41",
+  "fetched": 1,
+  "last_ok": "2027-01-02T13:05:14",
   "matched": 0,
   "name": "Green Mountain Power",
-  "status": "error",
+  "status": "ok",
   "type": "generic"
  },
  {
@@ -401,7 +398,7 @@
  },
  {
   "fetched": 73,
-  "last_ok": "2027-01-02T09:01:55",
+  "last_ok": "2027-01-02T13:05:24",
   "matched": 0,
   "name": "New York Power Authority",
   "resolved": "auto-detected: base=https://careers.nypa.gov, type=successfactors",
@@ -410,7 +407,7 @@
  },
  {
   "fetched": 32,
-  "last_ok": "2027-01-02T09:02:01",
+  "last_ok": "2027-01-02T13:05:29",
   "matched": 0,
   "name": "Con Edison / O&R",
   "resolved": "auto-detected: host=ejcu.fa.us6.oraclecloud.com, lang=en, site=CX_1033, type=oracle",
@@ -428,7 +425,7 @@
  },
  {
   "fetched": 84,
-  "last_ok": "2027-01-02T09:02:15",
+  "last_ok": "2027-01-02T13:05:44",
   "matched": 0,
   "name": "Liberty Utilities",
   "resolved": "auto-detected: base=https://jobs.libertyenergyandwater.com, type=successfactors",
@@ -437,7 +434,7 @@
  },
  {
   "fetched": 5,
-  "last_ok": "2027-01-02T09:02:23",
+  "last_ok": "2027-01-02T13:05:51",
   "matched": 0,
   "name": "PPL Electric",
   "resolved": "auto-detected: base=https://careers.pplweb.com, type=successfactors",
@@ -464,7 +461,7 @@
  },
  {
   "fetched": 23,
-  "last_ok": "2027-01-02T09:02:45",
+  "last_ok": "2027-01-02T13:06:22",
   "matched": 2,
   "name": "AES (AES Indiana / AES Ohio)",
   "status": "ok",
@@ -472,7 +469,7 @@
  },
  {
   "fetched": 134,
-  "last_ok": "2027-01-02T09:03:10",
+  "last_ok": "2027-01-02T13:06:49",
   "matched": 5,
   "name": "AEP",
   "status": "ok",
@@ -480,7 +477,7 @@
  },
  {
   "fetched": 8,
-  "last_ok": "2027-01-02T09:03:26",
+  "last_ok": "2027-01-02T13:07:04",
   "matched": 2,
   "name": "NiSource (NIPSCO)",
   "status": "ok",
@@ -497,7 +494,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2027-01-02T09:03:26",
+  "last_ok": "2027-01-02T13:07:05",
   "matched": 0,
   "name": "Minnesota Power (ALLETE) - non-union jobs",
   "status": "ok",
@@ -505,7 +502,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2027-01-02T09:03:27",
+  "last_ok": "2027-01-02T13:07:05",
   "matched": 0,
   "name": "Minnesota Power (ALLETE) - union jobs",
   "status": "ok",
@@ -513,7 +510,7 @@
  },
  {
   "fetched": 12,
-  "last_ok": "2027-01-02T09:03:28",
+  "last_ok": "2027-01-02T13:07:06",
   "matched": 0,
   "name": "Otter Tail Power",
   "resolved": "auto-detected: board=4ccffa1c-fd6d-4414-9251-11d4fd5e00a3, host=recruiting2.ultipro.com, tenant=OTT1000OTTR, type=ultipro",
@@ -531,7 +528,7 @@
  },
  {
   "fetched": 38,
-  "last_ok": "2027-01-02T09:03:35",
+  "last_ok": "2027-01-02T13:07:14",
   "matched": 1,
   "name": "WEC Energy Group",
   "resolved": "auto-detected: base=https://careers.wecenergygroup.com, type=successfactors",
@@ -540,7 +537,7 @@
  },
  {
   "fetched": 86,
-  "last_ok": "2027-01-02T09:03:47",
+  "last_ok": "2027-01-02T13:07:28",
   "matched": 1,
   "name": "DTE Energy",
   "resolved": "auto-detected: base=https://careers.dteenergy.com, type=successfactors",
@@ -549,7 +546,7 @@
  },
  {
   "fetched": 13,
-  "last_ok": "2027-01-02T09:03:54",
+  "last_ok": "2027-01-02T13:07:33",
   "matched": 0,
   "name": "Consumers Energy",
   "resolved": "auto-detected: base=https://careers.consumersenergy.com, type=successfactors",
@@ -576,7 +573,7 @@
  },
  {
   "fetched": 5,
-  "last_ok": "2027-01-02T09:04:12",
+  "last_ok": "2027-01-02T13:07:51",
   "matched": 0,
   "name": "Associated Electric Cooperative (AECI)",
   "status": "ok",
@@ -584,7 +581,7 @@
  },
  {
   "fetched": 3,
-  "last_ok": "2027-01-02T09:04:29",
+  "last_ok": "2027-01-02T13:08:07",
   "matched": 1,
   "name": "City Utilities of Springfield MO",
   "status": "ok",
@@ -601,7 +598,7 @@
  },
  {
   "fetched": 10,
-  "last_ok": "2027-01-02T09:04:45",
+  "last_ok": "2027-01-02T13:08:23",
   "matched": 1,
   "name": "Duke Energy",
   "resolved": "auto-detected: host=dukeenergy.wd1.myworkdayjobs.com, site=search, type=workday",
@@ -610,7 +607,7 @@
  },
  {
   "fetched": 60,
-  "last_ok": "2027-01-02T09:04:54",
+  "last_ok": "2027-01-02T13:08:32",
   "matched": 4,
   "name": "Dominion Energy",
   "resolved": "auto-detected: base=https://careers.dominionenergy.com, type=successfactors",
@@ -619,7 +616,7 @@
  },
  {
   "fetched": 55,
-  "last_ok": "2027-01-02T09:04:58",
+  "last_ok": "2027-01-02T13:08:36",
   "matched": 1,
   "name": "Southern Company",
   "resolved": "auto-detected: host=emje.fa.us6.oraclecloud.com, lang=en, site=SouthernCompanyJobs, type=oracle",
@@ -628,7 +625,7 @@
  },
  {
   "fetched": 254,
-  "last_ok": "2027-01-02T09:05:22",
+  "last_ok": "2027-01-02T13:08:56",
   "matched": 2,
   "name": "Entergy",
   "resolved": "auto-detected: base=https://jobs.entergy.com, type=successfactors",
@@ -637,7 +634,7 @@
  },
  {
   "fetched": 26,
-  "last_ok": "2027-01-02T09:05:24",
+  "last_ok": "2027-01-02T13:08:57",
   "matched": 2,
   "name": "Oncor",
   "resolved": "auto-detected: board=de43ded3-2d19-4562-a2bc-bc2c9b595f44, host=recruiting2.ultipro.com, tenant=ONC1003OEDC, type=ultipro",
@@ -646,7 +643,7 @@
  },
  {
   "fetched": 19,
-  "last_ok": "2027-01-02T09:05:29",
+  "last_ok": "2027-01-02T13:09:03",
   "matched": 1,
   "name": "CenterPoint Energy",
   "resolved": "auto-detected: base=https://careers.centerpointenergy.com, type=successfactors",
@@ -672,8 +669,8 @@
   "type": "usajobs"
  },
  {
-  "fetched": 88,
-  "last_ok": "2027-01-02T09:05:39",
+  "fetched": 87,
+  "last_ok": "2027-01-02T13:09:13",
   "matched": 8,
   "name": "GovernmentJobs.com (city & public utilities)",
   "status": "ok",
@@ -681,7 +678,7 @@
  },
  {
   "fetched": 328,
-  "last_ok": "2027-01-02T09:05:48",
+  "last_ok": "2027-01-02T13:09:24",
   "matched": 3,
   "name": "Get Into Energy (energy-industry job feed; covers Avangrid, Black Hills, GRE, DTE and many more)",
   "status": "ok",
