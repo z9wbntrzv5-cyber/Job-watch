@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2027-01-01T20:50:45 UTC. 86 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2027-01-02T01:10:41 UTC. 86 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
