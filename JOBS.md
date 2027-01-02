@@ -1,6 +1,6 @@
 # Control-room job watch
 
-Last run: 2027-01-02T04:56:05 UTC. 86 open jobs, 61 within 3 h of a ski area. Ski-friendly jobs are listed first.
+Last run: 2027-01-02T08:53:36 UTC. 88 open jobs, 63 within 3 h of a ski area. Ski-friendly jobs are listed first.
 
 | Ski | Job | Employer | Location | Pay | NERC cert | Nearest ski area | First seen |
 |---|---|---|---|---|---|---|---|
@@ -18,6 +18,9 @@ Last run: 2027-01-02T04:56:05 UTC. 86 open jobs, 61 within 3 h of a ski area. Sk
 | ⛷️ ~1.0 h | [Supv, Gas Transmission Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006260) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Lebanon, OH, United States |  |  | Perfect North (IN) (S) | 2026-12-23 |
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032210-1) | Eversource | Windsor, CT | $54.76/hr (~$114k/yr) |  | Ski Sundown (CT) (S) | 2026-12-21 |
 | ⛷️ ~0.4 h | [Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Windsor-CT/Distribution-System-Operator_R-032510) | Eversource | Windsor, CT | $54.76/hr (~$114k/yr) |  | Ski Sundown (CT) (S) | 2026-12-21 |
+| ⛷️ ~2.4 h | [System Operations Planner / Planner Senior](https://careers.aps.com/job/PHOENIX-System-Operations-Planner-Planner-Senior-AZ-85021-1808/1451432800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85021-1808 |  |  | Mt. Lemmon (AZ) (S) | 2026-12-21 |
+| ⛷️ ~2.4 h | [Engineer III / Senior - NERC/WECC](https://careers.aps.com/job/PHOENIX-Engineer-III-Senior-NERCWECC-AZ-85004-3903/1451476800/) | Arizona Public Service (APS) | PHOENIX, AZ, US, 85004-3903 |  |  | Mt. Lemmon (AZ) (S) | 2026-12-21 |
+| ⛷️ ~0.2 h | [(Sr.) Lead System Operator Trainer I (II)](https://pjm.wd5.myworkdayjobs.com/en-US/pjmcareers/job/Audubon-PA/XMLNAME--Sr--Lead-System-Operator-Trainer-I--II-_REQ-2026-4288) | PJM Interconnection | Audubon, PA |  |  | Spring Mountain (PA) (S) | 2026-12-21 |
 | ⛷️ ~2.6 h | [Utilities System Operator II](https://www.governmentjobs.com/jobs/5481102-0/utilities-system-operator-ii) | City of Pleasanton | Pleasanton, CA, CA, US | $109,512–$133,120/yr |  | Dodge Ridge (CA) (M) | 2026-12-20 |
 | ⛷️ ~0.1 h | [Engineer- Grid Operations Technology (Hybrid Schedule)](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Dorchester-MA/Engineer--Grid-Operations-Technology--Hybrid-Schedule-_R-031606) | Eversource | Dorchester, MA | $100,490–$111,660/yr |  | Blue Hills (MA) (S) | 2026-12-19 |
 | ⛷️ ~0.4 h | [Sr Trainer - System Operations](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10005166) | Berkshire Hathaway Energy (NV Energy, MidAmerican, BHE Montana, BHE GT&S) | Reno, NV, United States |  | NERC cert required | Mt. Rose (NV) (L) | 2026-12-19 |
@@ -40,7 +43,6 @@ Last run: 2027-01-02T04:56:05 UTC. 86 open jobs, 61 within 3 h of a ski area. Sk
 | ⛷️ ~0.5 h | [Supervisor, NH System Operations](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Supervisor--NH-System-Operations_R-029059) | Eversource | Manchester, NH | $139,050–$154,500/yr | Get NERC cert (TO) within 6 mo | Crotched Mountain (NH) (S) | 2026-12-19 |
 | ⛷️ ~0.5 h | [Associate Distribution System Operator](https://eversource.wd1.myworkdayjobs.com/en-US/ExternalSite/job/Manchester-NH/Associate-Distribution-System-Operator_R-031594) | Eversource | Manchester, NH | $52.19/hr (~$109k/yr) | Trainee role | Crotched Mountain (NH) (S) | 2026-12-19 |
 | ⛷️ ~2.1 h | [Senior Operator Readiness Advisor](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=37bb5dc4-0eba-4dbb-9bc6-5f361113e323) | MISO | Carmel, IN |  |  | Perfect North (IN) (S) | 2026-12-19 |
-| ⛷️ ~0.2 h | [(Sr.) Lead System Operator Trainer I (II)](https://pjm.wd5.myworkdayjobs.com/en-US/pjmcareers/job/Audubon-PA/XMLNAME--Sr--Lead-System-Operator-Trainer-I--II-_REQ-2026-4288) | PJM Interconnection | Audubon, PA |  |  | Spring Mountain (PA) (S) | 2026-12-19 |
 | ⛷️ ~0.7 h | [System Operator I, II or Senior](https://fa-exbd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/670) | Tri-State Generation & Transmission | Westminster, CO, United States | $109,000–$139,000/yr | NERC cert required | Echo Mountain (CO) (S) | 2026-12-19 |
 | ⛷️ ~2.1 h | [System Operator- Balancing Authority and Unit Dispatch](https://recruiting.ultipro.com/MID1029MISO/JobBoard/362b6b1d-f1c3-46f5-9554-4aa90e2bda64/OpportunityDetail?opportunityId=2d689bda-2056-48a5-b318-dbacb64fc5cd) | MISO | Carmel, IN |  |  | Perfect North (IN) (S) | 2026-12-19 |
 | ⛷️ ~1.0 h | [Collection System Operator](https://www.governmentjobs.com/jobs/5552035-0/collection-system-operator) | City of Janesville Wisconsin | Janesville, WI, WI, US | $44,449/yr |  | Wilmot Mountain (WI) (S) | 2026-12-19 |
